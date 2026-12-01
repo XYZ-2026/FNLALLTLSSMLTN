@@ -145,7 +145,7 @@ ${data}
 <script src="/firebase_config.js"></script>
 <script src="/shared_auth.js"></script>
 <script>initAuth({ requireLogin: false });</script>
-<script id="cs-assistant-widget" src="/cs-assistant-widget.js?v=4" defer></script>
+<script id="cs-assistant-widget" src="/cs-assistant-widget.js?v=5" defer></script>
 </body>
 </html>`;
   return { html, complete };

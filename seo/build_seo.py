@@ -105,6 +105,7 @@ PAGES = {
 }
 NOINDEX = {  # not in the sitemap
  'auth': ('Sign In or Register', 'Sign in to College Simplified or create a free account.', 'noindex, follow'),
+ 'onboarding': ('Welcome', 'Tell us a little about you so we can show the right exams, colleges and dates.', 'noindex, follow'),
  'results': ('Prediction Results', 'Your college prediction results.', 'noindex, follow'),
  'dse_results': ('DSE Prediction Results', 'Your DSE college prediction results.', 'noindex, follow'),
  'coming-soon': ('Coming Soon', 'New features are on the way.', 'noindex, follow'),
@@ -577,6 +578,9 @@ state = json.load(open(STATE)) if os.path.exists(STATE) else {}
 today = datetime.date.today().isoformat()
 items = [(url_of(n), n + '.html') for n in PAGES] + [(BASE + '/ai-counsellor', 'netlify/functions/ai-counsellor-page/ai-counsellor-page.mjs')]
 items += [(BASE + p, f) for p, f, index, q in pages if index] + [(BASE + '/methodology', 'methodology.html'), (BASE + '/about', 'about.html')]
+# Entrance exam pages are rendered by a function from the exams sheet; the seed CSV stands in for their content hash
+_exams = [r['slug'] for r in csv.DictReader(open('data/exams/exams.csv', encoding='utf-8')) if r.get('slug') and r.get('show', 'yes').strip().lower() in ('yes', 'y', 'true', '1', '')]
+items += [(BASE + '/exams', 'data/exams/dates.csv'), (BASE + '/exams/prep', 'data/exams/exams.csv')] + [(BASE + '/exams/' + s, 'data/exams/exams.csv') for s in _exams]
 new, xml = {}, ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for u, f in items:
     t = open(f, encoding='utf8').read()

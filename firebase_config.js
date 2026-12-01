@@ -242,7 +242,7 @@ async function fireApi(action, payload) {
           const session = {
             id: doc.id, name: user.name, email: user.email,
             phone: user.phone || '', state: user.state || '', city: user.city || '',
-            role: user.role || 'user',
+            role: user.role || 'user', onboardedAt: user.onboardedAt || null,
             acceptedTermsAt: user.acceptedTermsAt ? (user.acceptedTermsAt.toDate ? user.acceptedTermsAt.toDate().toISOString() : user.acceptedTermsAt) : null
           };
           return { ok: true, data: session };
@@ -266,7 +266,7 @@ async function fireApi(action, payload) {
               const session = {
                 id: doc.id, name: user.name, email: user.email,
                 phone: user.phone || '', state: user.state || '', city: user.city || '',
-                role: user.role || 'user',
+                role: user.role || 'user', onboardedAt: user.onboardedAt || null,
                 acceptedTermsAt: user.acceptedTermsAt ? (user.acceptedTermsAt.toDate ? user.acceptedTermsAt.toDate().toISOString() : user.acceptedTermsAt) : null
               };
               return { ok: true, data: session };

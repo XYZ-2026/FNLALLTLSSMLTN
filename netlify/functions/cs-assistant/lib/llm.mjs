@@ -1,6 +1,6 @@
 // OpenRouter client: ordered fallback across free models, streamed.
 
-const BASE = 'https://openrouter.ai/api/v1';
+export const BASE = 'https://openrouter.ai/api/v1';
 
 // Chat models in priority order. Override with OPENROUTER_CHAT_MODELS (comma-separated).
 // Super-VL leads because it answers a grounded prompt in ~3–7 s; Ultra is the
@@ -18,13 +18,13 @@ export const CHAT_MODELS = (process.env.OPENROUTER_CHAT_MODELS || [
 // Per-model request tweaks, measured against the grounded prompt:
 // - Nemotron chat models spend the whole token budget "thinking" unless reasoning is off.
 // - ERNIE rejects any attempt to disable/limit reasoning, so it gets headroom instead.
-function modelOptions(model, maxTokens) {
+export function modelOptions(model, maxTokens) {
   if (model.startsWith('nvidia/')) return { reasoning: { enabled: false }, max_tokens: maxTokens };
   if (model.startsWith('baidu/')) return { max_tokens: maxTokens + 4000 };
   return { reasoning: { effort: 'low', exclude: true }, max_tokens: maxTokens + 1500 };
 }
 // How long a model may stay silent before we try the next one.
-function firstTokenWindow(model, i) {
+export function firstTokenWindow(model, i) {
   if (model.startsWith('baidu/')) return 15000; // reasons before answering
   if (model.includes('ultra')) return 9000;
   return i === 0 ? +(process.env.CS_PRIMARY_TTFT_MS || 7000) : 6000;
@@ -33,7 +33,7 @@ function firstTokenWindow(model, i) {
 export const RERANK_MODEL = process.env.OPENROUTER_RERANK_MODEL || 'nvidia/nemotron-3.5-rerank-8b:free';
 export const EMBED_MODELS = ['nvidia/nemotron-3.5-embed-1b:free', 'nvidia/nemotron-3.5-embed-8b:free'];
 
-function headers() {
+export function headers() {
   const key = process.env.OPENROUTER_API_KEY;
   if (!key) throw new Error('OPENROUTER_API_KEY is not configured');
   return {

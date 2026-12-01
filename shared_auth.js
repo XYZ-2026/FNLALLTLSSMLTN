@@ -853,7 +853,12 @@ function injectGlobalUI() {
         <div class="sidebar-label">Navigation</div>
         <a href="/" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> Home</a>
         <a href="/ai-counsellor" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12Z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg> AI Counsellor</a>
-        
+
+        <div class="sidebar-label">Explore</div>
+        <a href="/exams" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> Entrance Exams</a>
+        <a href="/colleges/" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg> Explore Colleges</a>
+        <a href="/exams/prep" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> Entrance Prep</a>
+
         <div class="sidebar-label">Counselling</div>
         <div class="sidebar-dropdown">
           <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('cet')">
@@ -1150,6 +1155,8 @@ function injectGlobalUI() {
   // Dynamic Sidebar Link Activation based on current page pathname
   try {
     var path = csPageSlug();
+    // a single exam page (/exams/jee-main) lights up "Entrance Exams"
+    if (/^\/exams\/(?!prep\/?$)[^/]+\/?$/.test(window.location.pathname)) path = 'exams';
 
     // 1. Activate and highlight dropdown sub-links
     var subLinks = document.querySelectorAll('.sidebar-sub-link');
@@ -2092,7 +2099,7 @@ window.logUserPortalActivity = async function (action, details) {
     if (document.getElementById('cs-assistant-widget')) return;
     var s = document.createElement('script');
     s.id = 'cs-assistant-widget';
-    s.src = '/cs-assistant-widget.js?v=4';
+    s.src = '/cs-assistant-widget.js?v=5';
     s.async = true;
     document.body.appendChild(s);
   }

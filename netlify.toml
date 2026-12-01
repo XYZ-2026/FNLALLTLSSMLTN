@@ -25,12 +25,38 @@
     "percentile vs rank jee mains.json",
   ]
 
+# Public MCP endpoint (/api/mcp): same tools and datasets as the chatbot.
+[functions."mcp"]
+  included_files = [
+    "CUTOFFS 2026/mhtcet_round*.json",
+    "CUTOFFS 2026/round*_all_india.json",
+    "CUTOFFS 2026/MHT_CET_2026_Seat_Matrix.json",
+    "DSE 2026/DSE_CAP_*_2026_cutoffs.json",
+    "JOSAA/JOSAA_CUTOFF_CONSOLIDATED_2026.json",
+    "JOSAA/CSAB_CUTOFF_CONSOLIDATED_2026.json",
+    "JOSAA/IIT_ROUND_*_2026.json",
+    "COMEDK/*.json",
+    "MANIPAL/MANIPAL_CUTOFF.json",
+    "REGION_WISE_RANKING/*.json",
+    "placement/*.json",
+    "ALL_CLG_PLACEMENT_TIER.json",
+    "college-data.json",
+    "MHT CET marks vs percentile.json",
+    "MHT CET percentile vs rank.json",
+    "percentile vs rank jee mains.json",
+  ]
+
 # AI Counsellor page (server-rendered at /ai-counsellor.html)
 [functions."ai-counsellor-page"]
   included_files = [
     "CUTOFFS 2026/mhtcet_round1.json",
     "JOSAA/JOSAA_CUTOFF_CONSOLIDATED_2026.json",
   ]
+
+# Entrance exam pages (/exams, /exams/<slug>, /exams/prep, /api/exams), filled from the
+# exams Google Sheet. These CSVs are the fallback when the sheet is not set or unreachable.
+[functions."exams-page"]
+  included_files = ["data/exams/*.csv"]
 
 # ── Files that live in the repo but are not part of the site ──
 [[redirects]]
@@ -187,3 +213,47 @@
   for = "/CUTOFFS 2026/*"
   [headers.values]
     Cache-Control = "public, max-age=3600, stale-while-revalidate=86400"
+
+# ── Edge caching for generated pages ──
+# Netlify clears its cache on every deploy, so pages can stay cached until the next one.
+# "durable" shares one cached copy across Netlify's edge locations, so Googlebot gets fast responses.
+
+[[headers]]
+  for = "/"
+  [headers.values]
+    Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/colleges/*"
+  [headers.values]
+    Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/josaa-cutoff/*"
+  [headers.values]
+    Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/comedk-cutoff/*"
+  [headers.values]
+    Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/mht-cet-cutoff/*"
+  [headers.values]
+    Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/mht-cet-colleges/*"
+  [headers.values]
+    Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/counselling-2027/*"
+  [headers.values]
+    Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/sitemap.xml"
+  [headers.values]
+    Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"

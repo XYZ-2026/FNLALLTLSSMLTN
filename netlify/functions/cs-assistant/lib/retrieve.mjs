@@ -14,7 +14,7 @@ function wantsShortlist(p) {
 }
 const lookup = (p, names) => (wantsShortlist(p) ? Promise.resolve([]) : matchColleges(p.lastMessage, names, { max: 3 }));
 
-const TOOLS = {
+export const SITE_TOOLS = {
   MHTCET: [['MHT-CET College Predictor', 'mht_cet_college_predictor.html'], ['College Explorer & Cutoffs', 'college_explorer.html'], ['Compare Colleges', 'compare_colleges.html']],
   MHT_AI: [['JEE Main AIR → Maharashtra College Predictor', 'air.html']],
   DSE: [['DSE College Predictor', 'dse_college_predictor.html'], ['DSE Cutoff Explorer', 'dse_cutoff_checker.html']],
@@ -116,7 +116,7 @@ function mhtProfileLine(p, estPct) {
 }
 
 /* ───────── Conversions ───────── */
-function mhtConvert(p) {
+export function mhtConvert(p) {
   const blocks = [];
   let estPct = null;
   if (p.marks != null) {
@@ -134,7 +134,7 @@ function mhtConvert(p) {
   }
   return { blocks, estPct };
 }
-function jeeConvert(p) {
+export function jeeConvert(p) {
   if (p.percentile == null) return [];
   const t = D.jeePctToRank();
   const r = t.reduce((best, x) => (Math.abs(x.pct - p.percentile) < Math.abs(best.pct - p.percentile) ? x : best), t[0]);
@@ -179,7 +179,7 @@ function placementBlocks(colleges, exam, ctx) {
   addChart(ctx, () => barChart({ title: 'Average package', unit: ' LPA', rows: bars }));
   return out;
 }
-function regionRankingBlock(p, out) {
+export function regionRankingBlock(p, out) {
   const map = { 6: 'PUNE', 3: 'MUMBAI', 4: 'NAGPUR', 5: 'NASHIK', 2: 'AURANGABAD', 1: 'AMRAVATI' };
   const regs = p.regions.length ? p.regions : [];
   if (!regs.length) {
@@ -539,7 +539,7 @@ export async function retrieve(p) {
     return out;
   }
   out.examExplicit = p.examExplicit;
-  out.tools = (TOOLS[exam] || []).map(([label, href]) => ({ label, href }));
+  out.tools = (SITE_TOOLS[exam] || []).map(([label, href]) => ({ label, href }));
   if (exam === 'MHTCET') await mhtcet(p, out);
   else if (exam === 'MHT_AI') await mhtAllIndia(p, out);
   else if (exam === 'DSE') await dse(p, out);

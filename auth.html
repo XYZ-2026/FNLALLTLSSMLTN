@@ -694,10 +694,9 @@
       setSession(res.data);
       toast('Welcome back, ' + res.data.name + '!', 'ok');
 
-      // Redirect
-      var redirect = new URLSearchParams(window.location.search).get('redirect');
+      // Redirect (first sign-in since onboarding launched → the short sign-up journey first)
       setTimeout(function () {
-        window.location.href = redirect || AUTH_CONFIG.HOME_PAGE;
+        window.location.href = nextPage(res.data);
       }, 600);
     }
 
@@ -735,10 +734,17 @@
       setSession(res.data);
       toast('Account created! Welcome, ' + res.data.name + '!', 'ok');
 
-      var redirect = new URLSearchParams(window.location.search).get('redirect');
       setTimeout(function () {
-        window.location.href = redirect || AUTH_CONFIG.HOME_PAGE;
+        window.location.href = nextPage(res.data);
       }, 600);
+    }
+
+    // Where to go after sign-in: the sign-up journey (onboarding) until it is done, then the page they came from
+    function nextPage(user) {
+      var r = new URLSearchParams(window.location.search).get('redirect') || '';
+      var back = /^\/(?![\/\\])/.test(r) ? r : AUTH_CONFIG.HOME_PAGE; // same-site paths only
+      if (user && !user.onboardedAt) return '/onboarding?redirect=' + encodeURIComponent(back);
+      return back;
     }
 
     // Reset Password - Request Reset

@@ -94,6 +94,8 @@
     '.csai-chip{border:1px solid var(--csai-ring);background:var(--csai-soft);color:var(--csai-brand);font:600 12.2px/1.25 Inter,sans-serif;padding:7px 11px;border-radius:999px;cursor:pointer;text-align:left;transition:all .2s}' +
     '.csai-chip:hover{background:var(--csai-brand);color:#fff;border-color:var(--csai-brand)}.csai-chip:focus-visible{outline:2px solid var(--csai-brand);outline-offset:2px}' +
     'a.csai-chip{text-decoration:none;display:inline-flex;align-items:center;gap:5px}' +
+    '.csai-src{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:-6px 0 14px;font-size:11.2px;color:var(--csai-muted)}.csai-src b{font-weight:700;margin-right:2px}' +
+    '.csai-src a{max-width:210px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border:1px solid var(--csai-stroke);background:var(--csai-card);color:var(--csai-ink);text-decoration:none;padding:4px 9px;border-radius:999px}.csai-src a:hover{border-color:var(--csai-brand);color:var(--csai-brand)}' +
     '.csai-typing{display:inline-flex;gap:4px;padding:4px 2px}.csai-typing i{width:7px;height:7px;border-radius:50%;background:var(--csai-brand);opacity:.35;animation:csai-dot 1.2s infinite}' +
     '.csai-typing i:nth-child(2){animation-delay:.15s}.csai-typing i:nth-child(3){animation-delay:.3s}' +
     '.csai-status{font-size:11.5px;color:var(--csai-muted);margin-left:8px}' +
@@ -552,6 +554,17 @@
     var frag = document.createDocumentFragment();
     frag.appendChild(wrap);
     if (m.gate === 'purchase') frag.appendChild(purchaseCard(m.url));
+    if (m.role !== 'user' && Array.isArray(m.sources) && m.sources.length) {
+      var src = el('div', 'csai-src', '<b>Sources</b>');
+      m.sources.slice(0, 4).forEach(function (s) {
+        var h = safeHref(s.url); if (!h || !/^https?:/i.test(h)) return;
+        var host = h.replace(/^https?:\/\/(www\.)?/i, '').split('/')[0];
+        var a = el('a', ''); a.href = h; a.target = '_blank'; a.rel = 'noopener nofollow';
+        a.textContent = host; a.title = s.title || h;
+        src.appendChild(a);
+      });
+      if (src.children.length > 1) frag.appendChild(src);
+    }
     if (m.role !== 'user' && Array.isArray(m.charts)) {
       m.charts.slice(0, 2).forEach(function (c) { var n = chartCard(c); if (n) frag.appendChild(n); });
     }
@@ -646,7 +659,7 @@
 
     setBusy(true);
     ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
-    var slow = setTimeout(function () { if (!text) { var s = bub.querySelector('.csai-status'); if (s) s.textContent = 'Thinking through your options…'; } }, 6000);
+    var slow = setTimeout(function () { if (!text) { var s = bub.querySelector('.csai-status'); if (s && /Checking 2026 cutoffs/.test(s.textContent)) s.textContent = 'Thinking through your options…'; } }, 6000);
 
     var payload = {
       messages: history.filter(function (m) { return !m.gate || m.gate === 'purchase'; }).slice(-10).map(function (m) { return { role: m.role, content: m.content }; }),
@@ -666,6 +679,12 @@
           if (ev === 'delta') { text += d.text || ''; if (!raf) raf = requestAnimationFrame(paint); }
           else if (ev === 'meta') { answer.tools = d.tools || []; }
           else if (ev === 'charts') { if (Array.isArray(d.charts)) answer.charts = d.charts; }
+          else if (ev === 'status') { var st = bub.querySelector('.csai-status'); if (st && d.text) st.textContent = String(d.text); }
+          else if (ev === 'extras') {
+            if (Array.isArray(d.charts) && d.charts.length) answer.charts = d.charts;
+            if (Array.isArray(d.tools) && d.tools.length) answer.tools = d.tools;
+            if (Array.isArray(d.sources) && d.sources.length) answer.sources = d.sources;
+          }
           else if (ev === 'gate') {
             gated = true;
             if (d.gate === 'signin') { answer.gate = 'signin'; }

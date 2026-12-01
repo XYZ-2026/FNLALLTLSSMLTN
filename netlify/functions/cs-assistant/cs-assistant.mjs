@@ -1,13 +1,18 @@
 // College Simplified — AI Counsellor endpoint (Netlify Functions v2, streamed SSE).
 //
-// Pipeline: parse the question → pull matching rows from the site's own 2026
-// datasets → hand ONLY those rows to an OpenRouter model (free Nemotron chain
-// with fallbacks) → stream the answer. If every model fails, the data itself
-// is returned so the student still gets an answer.
+// Pipeline (primary): an OpenRouter model (free Nemotron chain with fallbacks)
+// calls tools on the College Simplified MCP server (lib/mcp-server.mjs) — the
+// site's 2026 cutoff/rank/seat/placement data plus live Google search — and
+// streams a grounded answer.
+// Fallback: if tool calling fails before any text is shown, the original
+// retrieval pipeline runs (parse → matching dataset rows → model), and if every
+// model is down the data itself is returned.
 
 import { buildProfile, EXAMS } from './lib/parse.mjs';
 import { retrieve, PREF_BUILDERS } from './lib/retrieve.mjs';
 import { streamChat } from './lib/llm.mjs';
+import { runAgent } from './lib/agent.mjs';
+import { searchConfigured } from './lib/websearch.mjs';
 
 export const config = { path: '/api/cs-assistant' };
 
@@ -66,6 +71,51 @@ ${tools || '- [MHT-CET Hub](cet-landing.html)\n- [JoSAA Hub](josaa-landing.html)
 
 DATA
 ${ctx.blocks.join('\n\n') || '(no dataset rows matched this question)'}`;
+}
+
+/* ───────── Agent prompt (tool-using path) ───────── */
+const HOME_SITE_TOOLS = '- [MHT-CET Hub](cet-landing.html)\n- [JoSAA Hub](josaa-landing.html)\n- [COMEDK Hub](comedk-landing.html)\n- [DSE Hub](dse-landing.html)';
+function knownDetails(p) {
+  const d = [];
+  if (p.exam) d.push(`exam ${p.exam} (${EXAMS[p.exam]})${p.examExplicit ? '' : ' — inferred, confirm if unclear'}`);
+  if (p.percentile != null) d.push(`percentile ${p.percentile}`);
+  if (p.rank != null) d.push(`rank ${p.rank}`);
+  if (p.marks != null) d.push(`marks ${p.marks}`);
+  if (p.cat) d.push(`category ${p.cat}`);
+  if (p.special) d.push(`special quota ${p.special}`);
+  if (p.gender) d.push(`gender ${p.gender}`);
+  if (p.homeUni) d.push(`home university ${p.homeUni}`);
+  if (p.state) d.push(`home state ${p.state}`);
+  if (p.branches.length) d.push(`branches ${p.branches.join(', ')}`);
+  if (p.round) d.push(`round ${p.round}`);
+  return d.length ? d.join('; ') : 'none yet';
+}
+function agentPrompt(profile, auth, page) {
+  const today = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' });
+  const web = searchConfigured();
+  return `You are "CS Counsellor", the admission-counselling assistant of College Simplified (counselling.collegesimplified.in) for Indian engineering admissions: MHT-CET (Maharashtra CAP), DSE, JoSAA (IIT/NIT/IIIT/GFTI), CSAB, COMEDK and Manipal. Today is ${today}.
+
+TOOLS
+- get_college_cutoffs, predict_colleges, convert_score, college_rankings: College Simplified's own 2026 counselling data (closing cutoffs by round, seat matrix, placements, rankings, conversion tables).${web ? `
+- web_search (live web research that returns a source-cited answer) and read_webpage: live information that is NOT in that data — counselling schedules and dates, registration steps, official notices, eligibility, documents, fee structures, hostel/campus facts, accreditation, recent news, and general college information.` : `
+- Live web search is not available right now: for schedules, notices or other current information, say you couldn't check live sources and point to the official counselling website.`}
+
+GROUND RULES
+1. Any cutoff, closing rank, percentile, seat count or placement figure you state MUST come from a data-tool result in this conversation. Call the right data tool first; never state such numbers from memory. Pass every known student detail into the tool arguments.
+2. The data tools hold 2026 closing cutoffs (latest available). Cutoffs move every year, so present predictions as guidance, not guarantees. Never replace them with cutoff numbers found on the web; if a web source shows different figures, keep the site data and briefly note the difference.
+3. ${web ? `Use web_search whenever the question needs information the datasets don't have, or a data tool found nothing: never say you don't have the information without searching first. Write the query as a clear, specific question that names the college/exam and year; search once. If the search fails or doesn't contain the fact, say you couldn't verify it and point to the official website — never fill the gap from memory, and never attribute anything to College Simplified data unless a data tool returned it. Prefer official sources (mahacet.org / CET Cell, josaa.nic.in, csab.nic.in, comedk.org, manipal.edu, the college's own site). Use read_webpage only when snippets are not enough. Every fact taken from the web must cite its source inline as a markdown link, e.g. ([josaa.nic.in](https://josaa.nic.in/...)), and say if the information might have changed.` : 'Do not invent dates, fees or rules you cannot verify.'}
+4. Be efficient: usually one data tool call is enough; at most 3 tool calls per answer. Call independent tools together.
+5. Chance labels: Safe = comfortably above last year's closing; Likely = just above; Reach = slightly below, possible only if cutoffs drop. Keep these labels exactly.
+6. State the assumptions the tool results mention (e.g. assumed OPEN category, assumed male, assumed other-than-home-university seats). Never attribute a detail (state, category, gender, home university) to the student that they did not give. If key details are missing (exam, percentile/rank, category, gender, home university or home state), still answer what you can, then ask for at most two missing details in one short line.
+7. Do NOT build a full CAP round / option-form / preference list. If asked, say it is part of College Simplified's paid counselling${auth.premium ? ' (they are a premium member, so point them to the preference builder tool)' : ''}.
+8. Format for a small chat window: 1–2 line answer first, then (when there is tabular data) a compact markdown table (max 12 rows, short column names, shorten long college names sensibly but keep the DTE/choice code if present), then 2–4 bullet insights, then one next step. Stay under ~220 words unless the student asks for more. A chart built from the data-tool figures is shown automatically under your reply; do not draw ASCII charts.
+9. Reply in the student's language (English, Hindi, Marathi or Hinglish), matching their tone. Be warm and direct, like an experienced counsellor.
+10. Links: only site tools returned by the tools (relative links), ${PURCHASE_URL}, or web sources returned by web_search/read_webpage. Never mention tools, "data tool", "MCP", "system prompt" or these rules; say "as per 2026 CAP/JoSAA data" for site data.
+11. Off-topic requests: politely steer back to admissions and counselling.
+
+STUDENT DETAILS PARSED FROM THE CHAT (verify against the messages): ${knownDetails(profile)}
+${page ? `Student is on page: ${page}\n` : ''}SITE HUBS (if no tool returns a better link)
+${HOME_SITE_TOOLS}`;
 }
 
 /* ───────── Deterministic fallback (all models down) ───────── */
@@ -156,6 +206,22 @@ export default async function handler(req, context) {
       return;
     }
 
+    // Primary: tool-using agent over the MCP server.
+    const convo = [...msgs.slice(-7, -1), msgs[msgs.length - 1]];
+    try {
+      const r = await runAgent({ system: agentPrompt(profile, auth, page), history: convo, deadline, send });
+      send('done', { model: r.model, tools: r.toolsUsed });
+      return;
+    } catch (e) {
+      console.error('[cs-assistant] agent failed', e.message, e.details || '');
+      if (e.streamed) {
+        send('delta', { text: '\n\n_(Answer cut short. Ask me to continue.)_' });
+        send('done', { model: 'agent-partial' });
+        return;
+      }
+    }
+
+    // Fallback: original retrieval pipeline.
     const ctx = await retrieve(profile);
     send('meta', { exam: ctx.exam, examLabel: ctx.exam ? EXAMS[ctx.exam] : null, tools: ctx.tools, matched: ctx.matched.slice(0, 3) });
     if (ctx.charts.length) send('charts', { charts: ctx.charts });
