@@ -1480,7 +1480,7 @@
                 chances, expected cutoff ranks, and percentile metrics with high-precision analytical tools.</p>
         </section>
 
-        <!-- Journey: prep → exams → colleges → branches → calendar -->
+        <!-- Journey: exams → colleges → branches → prep -->
         <style>
             .journey { max-width: 1200px; margin: 0 auto 48px; padding: 0 20px; }
             .journey h2 {
@@ -1488,7 +1488,7 @@
                 font-size: clamp(1.5rem, 3.2vw, 2.25rem); line-height: 1.15; color: var(--ink); margin: 0 0 24px;
             }
             .journey h2 span { display: block; color: var(--brand); }
-            .journey-grid { display: grid; grid-template-columns: 1.5fr repeat(4, 1fr); gap: 16px; }
+            .journey-grid { display: grid; grid-template-columns: 1.5fr repeat(3, 1fr); gap: 16px; }
             .jcard {
                 position: relative; display: flex; flex-direction: column; gap: 6px; min-height: 176px;
                 padding: 18px 18px 20px; border-radius: 20px; text-decoration: none; color: var(--ink);
@@ -1535,12 +1535,12 @@
         <section class="journey" aria-labelledby="journey-title">
             <h2 id="journey-title">Everything from Class 12 <span>to your first day of engineering college.</span></h2>
             <div class="journey-grid">
-                <a class="jcard jc-feature" href="/exams/prep">
-                    <span class="jc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+                <a class="jcard jc-feature" href="/exams">
+                    <span class="jc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
                     <svg class="jc-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                    <h3>Entrance Prep</h3>
-                    <p>Section weightage, exam pattern and practice for JEE, MHT-CET, COMEDK and more</p>
-                    <span class="jc-tag">Plan your preparation →</span>
+                    <h3>Entrance Exams</h3>
+                    <p>Dates, pattern and which colleges take each exam: JEE, MHT-CET, COMEDK and more</p>
+                    <span class="jc-tag">See 2027 exam dates →</span>
                 </a>
                 <a class="jcard jc-rose" href="/colleges/">
                     <span class="jc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg></span>
@@ -1554,17 +1554,11 @@
                     <h3>Branches</h3>
                     <p>Explore engineering branches and the careers they lead to</p>
                 </a>
-                <a class="jcard jc-warm" href="/exams">
-                    <span class="jc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+                <a class="jcard jc-warm" href="/exams/prep">
+                    <span class="jc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
                     <svg class="jc-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                    <h3>Entrance Exams</h3>
-                    <p>Dates, pattern and which colleges take each exam</p>
-                </a>
-                <a class="jcard jc-slate" href="/calendar">
-                    <span class="jc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
-                    <svg class="jc-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                    <h3>Calendar</h3>
-                    <p>Every form, exam and counselling date</p>
+                    <h3>Entrance Prep</h3>
+                    <p>Section weightage, exam pattern and practice for each exam</p>
                 </a>
             </div>
         </section>
@@ -1776,24 +1770,6 @@
                         for all admission rounds.</p>
                 </div>
                 <div class="card-footer">View MET Predictor <span>→</span></div>
-            </a>
-
-            <a href="/calendar" class="choice-card">
-                <div class="card-icon">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2.5">
-                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
-                        <line x1="16" y1="2" x2="16" y2="6" />
-                        <line x1="8" y1="2" x2="8" y2="6" />
-                        <line x1="3" y1="10" x2="21" y2="10" />
-                    </svg>
-                </div>
-                <div>
-                    <h2>Counselling Event Calendar</h2>
-                    <p>Stay updated with all important MHT-CET, COMEDK, and JoSAA counselling dates, CAP rounds, and
-                        deadlines.</p>
-                </div>
-                <div class="card-footer">View Calendar <span>→</span></div>
             </a>
 
             <a href="/non-cap-admissions" class="choice-card">
