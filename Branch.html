@@ -18,13 +18,13 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://counselling.collegesimplified.in/branch", "url": "https://counselling.collegesimplified.in/branch", "name": "Engineering Branch Prediction Test 2027 | College Simplified", "description": "Choosing a branch for 2027? Take a 60-question engineering aptitude and interest test to see which branches suit you.", "inLanguage": "en-IN", "isPartOf": {"@id": "https://counselling.collegesimplified.in/#website"}, "publisher": {"@id": "https://counselling.collegesimplified.in/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://counselling.collegesimplified.in/"}, {"@type": "ListItem", "position": 2, "name": "Branch Test", "item": "https://counselling.collegesimplified.in/branch"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://counselling.collegesimplified.in/branch", "url": "https://counselling.collegesimplified.in/branch", "name": "Engineering Branch Prediction Test 2027 | College Simplified", "description": "Choosing a branch for 2027? Take a 60-question engineering aptitude and interest test to see which branches suit you.", "inLanguage": "en-IN", "dateModified": "2026-12-03", "isPartOf": {"@id": "https://counselling.collegesimplified.in/#website"}, "publisher": {"@id": "https://counselling.collegesimplified.in/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://counselling.collegesimplified.in/"}, {"@type": "ListItem", "position": 2, "name": "Branch Test", "item": "https://counselling.collegesimplified.in/branch"}]}]}</script>
 <link rel="stylesheet" href="/seo/seo.css">
 <!--/seo:head-->
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lexend:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lexend:wght@400;500;600;700;800&display=swap"></noscript>
 <script>
 (function(){var t=localStorage.getItem('cs_theme')||'light';document.documentElement.setAttribute('data-theme',t)})();
 </script>
@@ -2219,13 +2219,8 @@ async function generatePDF(isSample = false, customDate = null) {
 
 /* ========== INIT ========== */
 document.addEventListener('DOMContentLoaded',()=>{
-  const session = initAuth({
-    requireLogin: true,
-    requirePremium: true,
-    premiumTitle: "Branch Predictor Locked",
-    premiumDescription: "This engineering DNA branch prediction assessment is reserved for Premium members. Upgrade your account or link your purchase to discover the engineering branch you are truly built for and download your premium PDF report.",
-    toolContainerId: 'toolArea'
-  });
+  // Free for everyone; signed-in students also get their results saved and a test history.
+  const session = initAuth({ requireLogin: false, toolContainerId: 'toolArea' });
   if (!session) return;
   renderHomepage();
   if (new URLSearchParams(window.location.search).get('autofill') === 'true') {

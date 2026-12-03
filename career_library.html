@@ -18,7 +18,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://counselling.collegesimplified.in/career_library", "url": "https://counselling.collegesimplified.in/career_library", "name": "Career Library for Engineering Students | College Simplified", "description": "Browse engineering careers by cluster: what the work involves, the skills needed and the branches that lead there.", "inLanguage": "en-IN", "isPartOf": {"@id": "https://counselling.collegesimplified.in/#website"}, "publisher": {"@id": "https://counselling.collegesimplified.in/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://counselling.collegesimplified.in/"}, {"@type": "ListItem", "position": 2, "name": "Career Library", "item": "https://counselling.collegesimplified.in/career_library"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://counselling.collegesimplified.in/career_library", "url": "https://counselling.collegesimplified.in/career_library", "name": "Career Library for Engineering Students | College Simplified", "description": "Browse engineering careers by cluster: what the work involves, the skills needed and the branches that lead there.", "inLanguage": "en-IN", "dateModified": "2026-12-03", "isPartOf": {"@id": "https://counselling.collegesimplified.in/#website"}, "publisher": {"@id": "https://counselling.collegesimplified.in/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://counselling.collegesimplified.in/"}, {"@type": "ListItem", "position": 2, "name": "Career Library", "item": "https://counselling.collegesimplified.in/career_library"}]}]}</script>
 <link rel="stylesheet" href="/seo/seo.css">
 <!--/seo:head-->
     
@@ -27,7 +27,7 @@
     
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700;800&family=Lexend:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700;800&family=Lexend:wght@500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700;800&family=Lexend:wght@500;600;700;800&display=swap"></noscript>
     
     <script>
         (function(){var t=localStorage.getItem('cs_theme')||'light';document.documentElement.setAttribute('data-theme',t)})();
@@ -1384,28 +1384,11 @@
 
     document.addEventListener('DOMContentLoaded', async () => {
       // 1. Guard with Authentication. This checks Firestore for acceptedTermsAt and displays modal.
-      const session = initAuth({ requireLogin: true, toolContainerId: 'toolArea' });
-      if (!session) return; // members only: nothing is loaded for signed-out visitors
-      
-      if (session) {
-        const isPremium = session.role === 'premium' || session.role === 'admin';
-        if (!isPremium) {
-          document.getElementById('toolArea').innerHTML = `
-            <div style="text-align:center;padding:100px 20px">
-              <div style="color:#fbbf24;margin-bottom:24px;filter:drop-shadow(0 0 8px rgba(251,191,36,0.3))">
-                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-                  <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-                </svg>
-              </div>
-              <h2 style="font-family:Lexend,sans-serif;font-weight:800;font-size:28px;margin-bottom:12px;color:var(--ink)">Premium Access Required</h2>
-              <p style="color:var(--muted);max-width:480px;margin:0 auto 32px;line-height:1.6">This tool is reserved for premium and admin accounts. Upgrade your account today to access the full career library, detailed academic roadmaps, project ideas, salary projections, and industry future trends for every engineering specialization.</p>
-              <a href="https://www.conceptsimplified.in/courses" target="_blank" style="display:inline-flex;align-items:center;gap:10px;padding:16px 32px;background:linear-gradient(135deg,#fbbf24,#d97706);color:#fff;text-decoration:none;border-radius:14px;font-weight:800;box-shadow:0 8px 20px rgba(217,119,6,0.3)">Upgrade to Premium →</a>
-            </div>
-          `;
-          return;
-        }
+      const session = initAuth({ requireLogin: false, toolContainerId: 'toolArea' });
+      if (!session) return;
 
+      // The library is free for everyone; signed-in students also get match scores from their test report.
+      if (session.id) {
         try {
           // 2. Load user's psychometric test results to calculate match percentage
           const res = await authApi('getPsychometricReport', { userId: session.id });

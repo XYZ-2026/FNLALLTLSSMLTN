@@ -249,6 +249,21 @@
     Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
 
 [[headers]]
+  for = "/dse-cutoff/*"
+  [headers.values]
+    Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/compare/*"
+  [headers.values]
+    Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/sitemaps/*"
+  [headers.values]
+    Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
+
+[[headers]]
   for = "/counselling-2027/*"
   [headers.values]
     Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
