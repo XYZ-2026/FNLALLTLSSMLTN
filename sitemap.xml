@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap><loc>https://counselling.collegesimplified.in/sitemaps/colleges.xml</loc><lastmod>2026-12-06</lastmod></sitemap>
-  <sitemap><loc>https://counselling.collegesimplified.in/sitemaps/comedk.xml</loc><lastmod>2026-12-06</lastmod></sitemap>
-  <sitemap><loc>https://counselling.collegesimplified.in/sitemaps/josaa.xml</loc><lastmod>2026-12-06</lastmod></sitemap>
+  <sitemap><loc>https://counselling.collegesimplified.in/sitemaps/colleges.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://counselling.collegesimplified.in/sitemaps/comedk.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://counselling.collegesimplified.in/sitemaps/compare.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://counselling.collegesimplified.in/sitemaps/dse.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://counselling.collegesimplified.in/sitemaps/josaa.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
   <sitemap><loc>https://counselling.collegesimplified.in/sitemaps/mht-cet.xml</loc><lastmod>2026-12-03</lastmod></sitemap>
   <sitemap><loc>https://counselling.collegesimplified.in/sitemaps/pages.xml</loc><lastmod>2026-12-03</lastmod></sitemap>
 </sitemapindex>

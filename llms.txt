@@ -10,6 +10,8 @@
 - [Colleges by MHT-CET percentile](https://counselling.collegesimplified.in/mht-cet-colleges/): CAP 2026
 - [JoSAA and CSAB closing ranks](https://counselling.collegesimplified.in/josaa-cutoff/): 2026
 - [COMEDK cutoffs and fees](https://counselling.collegesimplified.in/comedk-cutoff/): By college
+- [DSE cutoffs by college](https://counselling.collegesimplified.in/dse-cutoff/): Direct Second Year CAP 2026
+- [College comparisons](https://counselling.collegesimplified.in/compare/): MHT-CET colleges side by side
 - [JoSAA Cutoff 2026 & 2027: Closing Rank Checker](https://counselling.collegesimplified.in/josaa_cutoff): Check JoSAA closing ranks for 2027 admission: 2026 round-wise ranks for IITs, NITs, IIITs and GFTIs by branch, category, quota and gender.
 - [IIT College Predictor 2027](https://counselling.collegesimplified.in/josaa_iit): IIT college predictor 2027: branches for your JEE Advanced rank, from JoSAA 2026 closing ranks for every round.
 - [CSAB College Predictor 2027](https://counselling.collegesimplified.in/csab): CSAB college predictor 2027: NIT, IIIT and GFTI seats in the special rounds for your JEE Main rank, category and quota.

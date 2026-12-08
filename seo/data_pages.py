@@ -161,6 +161,19 @@ def build(ctx, dry=False):
     order = {c: i for i, c in enumerate(g.top)}
     n_ranked = sum(1 for c in g.top if open_rows(c) and any(g.open_val(e) for _, e in open_rows(c)))
     hub_trail = [home, ('Colleges', BASE + '/colleges/')]
+    import csv, json
+    tier = {}
+    for r in csv.DictReader(open('mhtcet_colleges_with_codes.csv', encoding='utf8')):
+        c = clean(r.get('College Code')).zfill(5)
+        if c in g.short and clean(r.get('Tier')).startswith('Tier'): tier.setdefault(c, clean(r['Tier']))
+    region_rank = {}
+    for f in sorted(glob.glob('REGION_WISE_RANKING/*_RANKING.json')):
+        rows = load(f)
+        reg = os.path.basename(f).split('_')[0].title().replace('Aurangabad', 'Chhatrapati Sambhajinagar')
+        for n, r in enumerate(rows, 1): region_rank.setdefault(clean(r.get('College Code')).zfill(5), (reg, n, len(rows)))
+    seat_total = lambda c, k: sum(int(r[k]) for r in g.seats.get(c, {}).values() if str(r[k]).isdigit())
+    UPDATES = [('Nov 2026', f'MHT-CET {NEXT} PCM exam dates reported: 16–26 April (first attempt) and 10–15 May (second attempt). Confirm on cetcell.mahacet.org.'),
+               ('Dec 2026', f'CAP {DATA} Round 1 to 4 cutoffs, All India seat cutoffs, DSE cutoffs and the {DATA} seat matrix are on this page.')]
     for code in g.top:
         nm, facts = g.name_of(code), g.inst[code]
         es = open_rows(code)
@@ -175,37 +188,78 @@ def build(ctx, dry=False):
             desc = f'{nm} cutoff for MHT-CET {NEXT} admission: CAP {DATA} closing percentiles by branch and category, with seats.'
         inner.append(f'<p>CAP institute code: <strong>{code}</strong>. Type: {esc(facts["status"])}. Home university: {esc(facts["uni"])}. Region: {esc(region_of(code))}.' + (f' Name in CAP lists: {esc(facts["name"])}.' if facts['name'] != nm else '') + '</p>')
         if code in g.package: inner.append(f'<p>Average package listed by College Simplified: <strong>{esc(g.package[code])} LPA</strong>. Check the latest placement report with the college.</p>')
+        town = nm.rsplit(',', 1)[1].strip() if ',' in nm else region_of(code)
+        if code in SHORT: inner.insert(2, f'<p>Also known as <strong>{esc(SHORT[code])}</strong>.</p>')
+        n_br = len(g.by_inst[code])
+        facts_rows = [['Location', f'{town}, {region_of(code)} region, Maharashtra'], ['Type', facts['status']], ['Home university', facts['uni']], ['CAP institute code', code]]
+        if code in g.seats: facts_rows += [['Sanctioned intake (B.E./B.Tech)', num(seat_total(code, 1))], ['All India (JEE Main) seats', num(seat_total(code, 3))], ['TFWS seats', num(seat_total(code, 4))]]
+        facts_rows.append(['Branches in CAP ' + str(DATA), n_br])
+        if es and g.open_val(es[0][1]): facts_rows.append(['Highest Round 1 cutoff (open)', f'{pct(g.open_val(es[0][1])[0])} ({es[0][1]["branch"]})'])
+        facts_rows.append(['Exams accepted', 'MHT-CET' + (', JEE Main (All India seats)' if code in g.ai else '') + (', Diploma for Direct Second Year' if code in dse else '')])
+        if code in g.package: facts_rows.append(['Average package (College Simplified)', f'{g.package[code]} LPA'])
+        if code in tier: facts_rows.append(['Placement tier (College Simplified)', tier[code]])
+        if code in region_rank: facts_rows.append([f'{region_rank[code][0]} region list position', f'#{region_rank[code][1]} of {region_rank[code][2]}'])
+        facts_rows.append(['Demand rank by open cutoff', f'#{order[code] + 1} of {n_ranked}'])
+        if code in g.site: facts_rows.append(['Official website', f'<a href="{esc(g.site[code])}" rel="noopener" target="_blank">{esc(re.sub(r"^https?://(www\.)?", "", g.site[code]).rstrip("/"))}</a>'])
+        inner.append(f'<h2 id="facts">{esc(SHORT.get(code, nm))} at a glance, {NEXT}</h2>' + table(f'{nm}: quick facts', ['', ''], facts_rows))
+        inner.append('<div class="seo-review"><h2>Key updates</h2><ul>' + ''.join(f'<li><strong>{esc(d)}:</strong> {esc(t)}</li>' for d, t in UPDATES) + '</ul></div>')
+        toc = [('cutoff', 'Cutoff 2026'), ('category', 'Category-wise cutoff')] + ([('jee', 'JEE Main cutoff')] if code in g.ai else []) + ([('dse', 'DSE cutoff')] if code in dse else []) + ([('courses', 'Courses and seats')] if code in g.seats else []) + [('admission', f'Admission {NEXT}'), ('fees', 'Fees'), ('placements', 'Placements and ranking'), ('review', 'Review and FAQs')]
+        inner.append('<nav class="seo-crumb" aria-label="On this page">On this page: ' + ' · '.join(f'<a href="#{a}">{esc(t)}</a>' for a, t in toc) + '</nav>')
         if es:
             rows = []
             for c, e in es:
                 cat = g.open_cat(e)
                 rows.append([e['branch'], cat] + [(f'{pct(e["cats"][cat][r][0])} ({num(e["cats"][cat][r][1])})' if r in e['cats'][cat] else '–') for r in (1, 2, 3, 4)])
-            inner += [f'<h2>Open-category cutoff by branch, CAP {DATA} Rounds 1 to 4</h2><p>Closing percentile with merit rank in brackets. A dash means no open-category entry for that round.</p>',
+            inner += [f'<h2 id="cutoff">Open-category cutoff by branch, CAP {DATA} Rounds 1 to 4</h2><p>Closing percentile with merit rank in brackets. A dash means no open-category entry for that round.</p>',
                       table(f'{nm}: MHT-CET CAP {DATA} open-category cutoffs', ['Branch', 'Seat type', 'Round 1', 'Round 2', 'Round 3', 'Round 4'], rows)]
         allb = sorted(g.by_inst[code], key=lambda x: -max((v[0] for c in x[1]['cats'].values() for v in c.values()), default=0))
-        inner.append('<h2>Category-wise cutoff for every branch</h2><p>OBC, SC, ST, SEBC, EWS, NT, TFWS and ladies seats. Open a branch to see each round.</p>')
+        inner.append('<h2 id="category">Category-wise cutoff for every branch</h2><p>OBC, SC, ST, SEBC, EWS, NT, TFWS and ladies seats. Open a branch to see each round.</p>')
         for c, e in allb:
             rows = [[cat_label(k)] + [(f'{pct(v[r][0])} ({num(v[r][1])})' if r in v else '–') for r in (1, 2, 3, 4)] for k, v in sorted(e['cats'].items(), key=lambda kv: -max(x[0] for x in kv[1].values()))]
             inner.append(f'<details class="seo-d"><summary>{esc(e["branch"])} (choice code {esc(c)})</summary>' + table(f'{e["branch"]}: CAP {DATA} closing percentile (merit rank)', ['Category', 'Round 1', 'Round 2', 'Round 3', 'Round 4'], rows) + '</details>')
         if code in g.ai:
             ar = sorted(g.ai[code].values(), key=lambda x: min(v[0] for v in x[1].values()))
-            inner += ['<h2>JEE Main All India cutoff</h2>', table(f'{nm}: All India seats, CAP {DATA} (JEE Main percentile, All India merit in brackets)', ['Branch', 'Round 1', 'Round 2', 'Round 3', 'Round 4'],
+            inner += ['<h2 id="jee">JEE Main All India cutoff</h2>', table(f'{nm}: All India seats, CAP {DATA} (JEE Main percentile, All India merit in brackets)', ['Branch', 'Round 1', 'Round 2', 'Round 3', 'Round 4'],
                       [[br] + [(f'{pct(v[r][1])} ({num(v[r][0])})' if r in v else '–') for r in (1, 2, 3, 4)] for br, v in ar])]
         if code in dse:
             dr = sorted(((b, s['GOPEN']) for b, s in dse[code].values() if 'GOPEN' in s), key=lambda x: -max(v[0] for v in x[1].values()))
-            if dr: inner += ['<h2>Direct Second Year (DSE) cutoff</h2>', table(f'{nm}: DSE CAP {DATA}, open category (percentile, merit rank in brackets)', ['Branch', 'Round 1', 'Round 2'], [[b] + [(f'{pct(v[r][0])} ({num(v[r][1])})' if r in v else '–') for r in (1, 2)] for b, v in dr])]
+            if dr: inner += ['<h2 id="dse">Direct Second Year (DSE) cutoff</h2>', table(f'{nm}: DSE CAP {DATA}, open category (percentile, merit rank in brackets)', ['Branch', 'Round 1', 'Round 2'], [[b] + [(f'{pct(v[r][0])} ({num(v[r][1])})' if r in v else '–') for r in (1, 2)] for b, v in dr])]
             if code in dslug: inner.append(f'<p>Every category and round: {link("/dse-cutoff/" + dslug[code], f"DSE cutoff {DATA} for {nm}")}.</p>')
         if code in g.seats:
-            inner += [f'<h2>Seats, {DATA}</h2>', table(f'{nm}: seat matrix, MHT-CET {DATA}', ['Branch', 'Sanctioned intake', 'CAP seats', 'All India seats', 'TFWS seats'], sorted(g.seats[code].values()))]
+            inner += [f'<h2 id="courses">Courses offered and seats, {DATA}</h2><p>{esc(nm)} admits B.E./B.Tech students in {len(g.seats[code])} branches through CAP, with a sanctioned intake of {num(seat_total(code, 1))}: {num(seat_total(code, 2))} CAP seats, {num(seat_total(code, 3))} All India seats and {num(seat_total(code, 4))} TFWS seats.</p>', table(f'{nm}: seat matrix, MHT-CET {DATA}', ['Branch', 'Sanctioned intake', 'CAP seats', 'All India seats', 'TFWS seats'], sorted(g.seats[code].values()))]
         i = order[code]
-        inner.append(reviews.mhtcet(g, code, nm, region_of(code), i + 1, max(n_ranked, i + 1), code in dse, link))
+        inner.append(f'<h2 id="admission">{esc(SHORT.get(code, nm))} admission {NEXT}: eligibility and process</h2>'
+            f'<p>First-year B.E./B.Tech seats at {esc(nm)} are filled through the MHT-CET Centralised Admission Process (CAP) run by the State CET Cell'
+            + (', with All India seats on JEE Main percentile' if code in g.ai else '') + (', and second-year seats for diploma holders through DSE CAP' if code in dse else '') + '.</p>'
+            '<p><strong>Eligibility (as in the 2026 rules; confirm in the 2027 brochure):</strong> Class 12 (HSC) with Physics and Mathematics, plus Chemistry, Biotechnology, Biology or a technical vocational subject; at least 45% in these subjects (40% for reserved-category and PwD candidates from Maharashtra); and a non-zero score in MHT-CET (PCM) or JEE Main.</p>'
+            f'<ol><li>Register for CAP and complete document verification. See the {link("/document_checklist", "document checklist")}.</li><li>Check the provisional and final merit lists.</li>'
+            f'<li>Fill the option form with this college’s choice codes (listed in the category-wise table above), best choice first.</li><li>Accept the allotted seat and report to the college with original documents.</li></ol>'
+            f'<p>Dates and steps: {link("/counselling-2027/mht-cet", f"MHT-CET counselling {NEXT} guide")}.</p>')
+        aided = bool(re.match(r'Government|University', facts['status'])) or ('Aided' in facts['status'] and 'Un-Aided' not in facts['status'])
+        inner.append(f'<h2 id="fees">{esc(SHORT.get(code, nm))} fees</h2>'
+            f'<p>{esc(nm)} is a {esc(facts["status"])} institute. ' + ('Fees at government, university and grant-in-aid institutes are usually much lower than at unaided private colleges. ' if aided else 'Tuition fees at unaided colleges are approved each year by the Fee Regulating Authority (FRA), Maharashtra. ')
+            + (f'It has {num(seat_total(code, 4))} Tuition Fee Waiver (TFWS) seats, for which eligible students with a family income up to ₹8 lakh pay no tuition fee. ' if code in g.seats and seat_total(code, 4) else '')
+            + 'Check the current fee on the college website or the FRA list before you pay.</p>')
+        pl = []
+        if code in g.package: pl.append(f'College Simplified lists an average package of <strong>{esc(g.package[code])} LPA</strong>' + (f' and places it in <strong>{esc(tier[code])}</strong> for placements' if code in tier else '') + '. Ask the college for its latest branch-wise placement report.')
+        if code in region_rank: pl.append(f'It is <strong>#{region_rank[code][1]} of {region_rank[code][2]}</strong> in our {esc(region_rank[code][0])} region college list.')
+        pl.append(f'By open-category CAP {DATA} cutoffs it ranks <strong>#{i + 1} of {n_ranked}</strong> Maharashtra engineering colleges in our data.')
+        inner.append(f'<h2 id="placements">{esc(SHORT.get(code, nm))} placements and ranking</h2><p>' + ' '.join(pl) + '</p>')
+        ld = {'@context': 'https://schema.org', '@type': 'CollegeOrUniversity', 'name': nm, 'address': {'@type': 'PostalAddress', 'addressLocality': town, 'addressRegion': 'Maharashtra', 'addressCountry': 'IN'}}
+        alt = [x for x in (SHORT.get(code), facts['name'] if facts['name'] != nm else None) if x]
+        if alt: ld['alternateName'] = alt
+        if code in g.site: ld['url'] = g.site[code]; ld['sameAs'] = [g.site[code]]
+        inner.append('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>')
+        inner.append('<div id="review"></div>' + reviews.mhtcet(g, code, nm, region_of(code), i + 1, max(n_ranked, i + 1), code in dse, link))
         near = [c for c in g.top[max(0, i - 4):i + 5] if c != code]
         if code in compares_of: inner.append('<h2>Compare with similar colleges</h2>' + ul(link(f'/compare/{cslug(a, b)}', f'{SHORT[a]} vs {SHORT[b]}') for a, b in compares_of[code]))
         inner += ['<h2>Colleges with similar cutoffs</h2>' + ul(g.college_link(c) for c in near),
                   '<h2>Next steps</h2>' + ul([link('/mht_cet_college_predictor', f'MHT-CET {NEXT} college predictor'), link('/mht-cet-cutoff/', f'MHT-CET cutoffs by branch and region'), link('/counselling-2027/mht-cet', f'MHT-CET counselling {NEXT} guide'), link('/compare_colleges', 'Compare two colleges')]
                   + ([f'<a href="{esc(g.site[code])}" rel="noopener" target="_blank">Official website</a>'] if code in g.site else []))]
         n_rows = len(es)
-        emit('colleges', g.slug_of[code], fit(nm, [f'MHT-CET Cutoff {DATA} (for {NEXT})', f'Cutoff {DATA} (for {NEXT})', f'MHT-CET Cutoff {DATA}', f'Cutoff {DATA}']), desc, 'mht-cet', trail, inner, SRC, index=sum(len(e['cats']) for _, e in g.by_inst[code]) >= 6, prio=i)
+        ttl = next((t for t in (f'{SHORT[code]} Cutoff {DATA}: Branch-wise MHT-CET, Seats & Placements', f'{SHORT[code]} Cutoff {DATA}: MHT-CET, Seats & Placements', f'{SHORT[code]} MHT-CET Cutoff {DATA} (for {NEXT})') if len(t) <= 65 and t not in titles), None) if code in SHORT else None
+        if ttl: titles.add(ttl)
+        emit('colleges', g.slug_of[code], ttl or fit(nm, [f'MHT-CET Cutoff {DATA} (for {NEXT})', f'Cutoff {DATA} (for {NEXT})', f'MHT-CET Cutoff {DATA}', f'Cutoff {DATA}']), desc, 'mht-cet', trail, inner, SRC, index=sum(len(e['cats']) for _, e in g.by_inst[code]) >= 6, prio=i)
 
     by_region = {}
     for c in g.top: by_region.setdefault(region_of(c), []).append(c)
