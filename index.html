@@ -19,7 +19,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://counselling.collegesimplified.in/#organization", "name": "College Simplified", "alternateName": "Concept Simplified", "url": "https://counselling.collegesimplified.in/", "logo": {"@type": "ImageObject", "url": "https://counselling.collegesimplified.in/logo.png", "width": 512, "height": 512}, "sameAs": ["https://www.collegesimplified.in/", "https://www.conceptsimplified.in/", "https://play.google.com/store/apps/details?id=co.mark.vvzmn", "https://apps.apple.com/in/app/myinstitute/id1472483563", "https://www.instagram.com/college_simplified/", "https://youtube.com/@conceptsimplified"]}, {"@type": "WebSite", "@id": "https://counselling.collegesimplified.in/#website", "name": "College Simplified", "url": "https://counselling.collegesimplified.in/", "inLanguage": "en-IN", "publisher": {"@id": "https://counselling.collegesimplified.in/#organization"}}, {"@type": "WebPage", "@id": "https://counselling.collegesimplified.in/", "url": "https://counselling.collegesimplified.in/", "name": "Engineering Counselling 2027: Predictors & Cutoffs", "description": "Engineering counselling 2027: college predictors, cutoffs and guides for MHT-CET, JoSAA, CSAB, COMEDK, DSE and Manipal MET admissions.", "inLanguage": "en-IN", "dateModified": "2026-12-03", "isPartOf": {"@id": "https://counselling.collegesimplified.in/#website"}, "publisher": {"@id": "https://counselling.collegesimplified.in/#organization"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://counselling.collegesimplified.in/#organization", "name": "College Simplified", "alternateName": "Concept Simplified", "url": "https://counselling.collegesimplified.in/", "logo": {"@type": "ImageObject", "url": "https://counselling.collegesimplified.in/logo.png", "width": 512, "height": 512}, "sameAs": ["https://www.collegesimplified.in/", "https://www.conceptsimplified.in/", "https://play.google.com/store/apps/details?id=co.mark.vvzmn", "https://apps.apple.com/in/app/myinstitute/id1472483563", "https://www.instagram.com/college_simplified/", "https://youtube.com/@conceptsimplified"]}, {"@type": "WebSite", "@id": "https://counselling.collegesimplified.in/#website", "name": "College Simplified", "url": "https://counselling.collegesimplified.in/", "inLanguage": "en-IN", "publisher": {"@id": "https://counselling.collegesimplified.in/#organization"}}, {"@type": "WebPage", "@id": "https://counselling.collegesimplified.in/", "url": "https://counselling.collegesimplified.in/", "name": "Engineering Counselling 2027: Predictors & Cutoffs", "description": "Engineering counselling 2027: college predictors, cutoffs and guides for MHT-CET, JoSAA, CSAB, COMEDK, DSE and Manipal MET admissions.", "inLanguage": "en-IN", "dateModified": "2026-12-09", "isPartOf": {"@id": "https://counselling.collegesimplified.in/#website"}, "publisher": {"@id": "https://counselling.collegesimplified.in/#organization"}}]}</script>
 <link rel="stylesheet" href="/seo/seo.css">
 <!--/seo:head-->
     <meta name="google-site-verification" content="yeirvMDC7sVnbJpUDbLnR-iulQYchIZflW-TpoPCBSo" />
@@ -1478,87 +1478,47 @@
                 chances, expected cutoff ranks, and percentile metrics with high-precision analytical tools.</p>
         </section>
 
-        <!-- Journey: exams → colleges → branches → prep -->
+        <!-- Journey: exams → prep → colleges → branches -->
         <style>
-            .journey { max-width: 1200px; margin: 0 auto 48px; padding: 0 20px; }
+            .journey { max-width: 1200px; margin: 0 auto 56px; padding: 0 20px; }
             .journey h2 {
                 font-family: 'Lexend', sans-serif; font-weight: 800; letter-spacing: -0.02em;
                 font-size: clamp(1.5rem, 3.2vw, 2.25rem); line-height: 1.15; color: var(--ink); margin: 0 0 24px;
             }
             .journey h2 span { display: block; color: var(--brand); }
-            .journey-grid { display: grid; grid-template-columns: 1.5fr repeat(3, 1fr); gap: 16px; }
-            .jcard {
-                position: relative; display: flex; flex-direction: column; gap: 6px; min-height: 176px;
-                padding: 18px 18px 20px; border-radius: 20px; text-decoration: none; color: var(--ink);
-                background: var(--white); border: 1.5px solid var(--border);
-                box-shadow: 0 4px 14px rgba(17, 24, 39, 0.05);
-                transition: transform .2s, box-shadow .2s, border-color .2s;
+            .jn-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+            .jn-steps a {
+                display: flex; flex-direction: column; height: 100%; padding: 20px; border-radius: 14px;
+                background: var(--white); border: 1px solid #e5e7eb; color: var(--ink); text-decoration: none;
+                transition: border-color .15s, box-shadow .15s;
             }
-            .jcard:hover { transform: translateY(-4px); border-color: var(--brand-ring); box-shadow: 0 16px 32px rgba(220, 38, 38, 0.12); }
-            .jcard:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
-            .jcard .jc-icon { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; background: var(--brand-soft); color: var(--brand); margin-bottom: 8px; }
-            .jcard .jc-icon svg { width: 20px; height: 20px; }
-            .jcard .jc-go { position: absolute; top: 18px; right: 18px; width: 18px; height: 18px; color: var(--muted); transition: transform .2s, color .2s; }
-            .jcard:hover .jc-go { transform: translate(2px, -2px); color: var(--brand); }
-            .jcard h3 { font-family: 'Lexend', sans-serif; font-size: 1.2rem; font-weight: 800; line-height: 1.2; letter-spacing: -0.01em; margin: 0; }
-            .jcard p { margin: 0; font-size: 0.88rem; line-height: 1.45; color: #4b5563; }
-            .jcard .jc-tag { margin-top: auto; padding-top: 10px; font-size: 0.78rem; font-weight: 700; color: var(--brand); }
-            .jcard.jc-feature { background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%); border-color: transparent; color: #fff; box-shadow: 0 10px 26px rgba(220, 38, 38, 0.25); }
-            .jcard.jc-feature .jc-icon { background: rgba(255, 255, 255, 0.16); color: #fff; }
-            .jcard.jc-feature p, .jcard.jc-feature .jc-go, .jcard.jc-feature .jc-tag { color: rgba(255, 255, 255, 0.88); }
-            .jcard.jc-feature h3 { font-size: 1.45rem; }
-            .jcard.jc-rose { background: var(--brand-soft); border-color: rgba(220, 38, 38, 0.12); }
-            .jcard.jc-warm { background: #fff7ed; border-color: #fed7aa; }
-            .jcard.jc-warm .jc-icon { background: #ffedd5; color: #c2410c; }
-            .jcard.jc-slate { background: #f3f4f6; }
-            .jcard.jc-slate .jc-icon { background: #fff; color: var(--ink); }
-            @media (max-width: 1024px) {
-                .journey-grid { grid-template-columns: repeat(3, 1fr); }
-                .jcard.jc-feature { grid-column: span 3; min-height: 0; }
-            }
+            .jn-steps a:hover { border-color: var(--brand); box-shadow: 0 6px 18px rgba(17, 24, 39, 0.06); }
+            .jn-steps a:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+            .jn-num { font: 700 0.8rem 'Lexend', sans-serif; color: var(--brand); margin-bottom: 14px; }
+            .jn-steps h3 { font-family: 'Lexend', sans-serif; font-size: 1.1rem; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 4px; }
+            .jn-steps p { margin: 0; font-size: 0.88rem; line-height: 1.45; color: var(--muted); }
+            .jn-go { margin-top: auto; padding-top: 16px; font-size: 0.86rem; font-weight: 700; color: var(--brand); transition: transform .15s; }
+            .jn-steps a:hover .jn-go { transform: translateX(3px); }
+            @media (max-width: 1024px) { .jn-steps { grid-template-columns: repeat(2, 1fr); } }
             @media (max-width: 768px) {
-                .journey { margin: 8px auto 20px; padding: 0 16px; }
+                .journey { margin: 8px auto 28px; padding: 0 16px; }
                 .journey h2 { font-size: 1.3rem; margin-bottom: 14px; }
-                .journey-grid {
-                    display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
-                    margin: 0 -16px; padding: 4px 16px 10px; scrollbar-width: none;
-                }
-                .journey-grid::-webkit-scrollbar { display: none; }
-                .jcard { flex: 0 0 62%; min-height: 150px; scroll-snap-align: start; padding: 16px; border-radius: 18px; }
-                .jcard.jc-feature { flex-basis: 78%; }
-                .jcard h3, .jcard.jc-feature h3 { font-size: 1.1rem; }
+                .jn-steps { grid-template-columns: 1fr; gap: 10px; }
+                .jn-steps a { padding: 16px; }
+                .jn-num { margin-bottom: 6px; }
+                .jn-steps h3 { font-size: 1.02rem; }
+                .jn-go { padding-top: 10px; }
             }
-            @media (prefers-reduced-motion: reduce) { .jcard, .jcard .jc-go { transition: none; } .jcard:hover { transform: none; } }
+            @media (prefers-reduced-motion: reduce) { .jn-steps a, .jn-go { transition: none; } .jn-steps a:hover .jn-go { transform: none; } }
         </style>
         <section class="journey" aria-labelledby="journey-title">
             <h2 id="journey-title">Everything from Class 12 <span>to your first day of engineering college.</span></h2>
-            <div class="journey-grid">
-                <a class="jcard jc-feature" href="/exams">
-                    <span class="jc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
-                    <svg class="jc-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                    <h3>Entrance Exams</h3>
-                    <p>Dates, pattern and which colleges take each exam: JEE, MHT-CET, COMEDK and more</p>
-                    <span class="jc-tag">See 2027 exam dates →</span>
-                </a>
-                <a class="jcard jc-rose" href="/colleges/">
-                    <span class="jc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg></span>
-                    <svg class="jc-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                    <h3>Colleges</h3>
-                    <p>Cutoffs, fees and placements, college by college</p>
-                </a>
-                <a class="jcard" href="/career_library">
-                    <span class="jc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></span>
-                    <svg class="jc-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                    <h3>Branches</h3>
-                    <p>Explore engineering branches and the careers they lead to</p>
-                </a>
-                <a class="jcard jc-warm" href="/exams/prep">
-                    <span class="jc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
-                    <svg class="jc-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                    <h3>Entrance Prep</h3>
-                    <p>Section weightage, exam pattern and practice for each exam</p>
-                </a>
-            </div>
+            <ol class="jn-steps">
+                <li><a href="/exams"><span class="jn-num">01</span><h3>Entrance exams</h3><p>2027 dates, pattern and accepting colleges for JEE, MHT-CET, COMEDK, BITSAT and more.</p><span class="jn-go">See exam dates →</span></a></li>
+                <li><a href="/exams/prep"><span class="jn-num">02</span><h3>Entrance prep</h3><p>Section weightage and paper pattern, so you know where your study hours count.</p><span class="jn-go">Start preparing →</span></a></li>
+                <li><a href="/colleges/"><span class="jn-num">03</span><h3>Colleges</h3><p>Last year’s cutoffs, fees and placements, college by college.</p><span class="jn-go">Explore colleges →</span></a></li>
+                <li><a href="/career_library"><span class="jn-num">04</span><h3>Branches</h3><p>What each engineering branch covers and the careers it leads to.</p><span class="jn-go">Explore branches →</span></a></li>
+            </ol>
         </section>
 
         <!-- WhatsApp group CTA -->

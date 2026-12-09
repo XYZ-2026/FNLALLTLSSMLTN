@@ -100,6 +100,8 @@
     .ex-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 18px; }
     .ex-grid .opt { padding: 12px 14px; }
     .ex-grid .opt-t span { font-size: .78rem; }
+    .ex-all { display: block; width: 100%; margin: -6px 0 18px; padding: 11px 14px; font-weight: 600; font-size: .9rem; font-family: inherit; color: var(--ink2); background: #fff; border: 1px dashed #d1d5db; border-radius: 12px; cursor: pointer; }
+    .ex-all:hover { border-color: var(--ink2); color: var(--ink); }
     .ex-note { font-size: .86rem; color: var(--ink2); background: #f9fafb; border: 1px solid var(--stroke); border-radius: 12px; padding: 12px 14px; margin-bottom: 16px; }
     .btn[hidden], [hidden] { display: none !important; }
 
@@ -308,18 +310,24 @@
           .catch(function () { examsData = FALLBACK_EXAMS; return examsData; });
       }
       function renderExams() {
-        var list = examsData || [];
+        // Postgraduate-only exams (GATE, JAM...) are not for this journey
+        var list = (examsData || []).filter(function (x) { return x.level !== 'PG'; });
         var fits = list.filter(function (x) { return (x.tracks || []).some(function (t) { return state.tracks.indexOf(t) > -1; }); });
         var more = list.filter(function (x) { return fits.indexOf(x) < 0; });
         var card = function (x) { return optHtml(x.slug, x.name, x.acceptedBy ? 'Accepted by ' + x.acceptedBy : '', '', state.exams.indexOf(x.slug) > -1, 'exam'); };
         var html = '';
         if (state.tracks.length === 1 && state.tracks[0] === 'dse') html += '<p class="ex-note">Direct Second Year admission is on your Diploma marks, so you don’t need an entrance test for it. Add any exam below if you plan to take one anyway.</p>';
         if (fits.length) html += '<p class="ex-group">Fits your choices</p><div class="ex-grid">' + fits.map(card).join('') + '</div>';
-        if (more.length) html += '<p class="ex-group">' + (fits.length ? 'More exams' : 'Entrance exams') + '</p><div class="ex-grid">' + more.map(card).join('') + '</div>';
+        // keep the list short: the first few, plus anything already picked, until they ask for the rest
+        var LIMIT = 8, extra = state.showAll ? [] : more.filter(function (x, i) { return i >= LIMIT && state.exams.indexOf(x.slug) < 0; });
+        var visible = more.filter(function (x) { return extra.indexOf(x) < 0; });
+        if (more.length) html += '<p class="ex-group">' + (fits.length ? 'More exams' : 'Entrance exams') + '</p><div class="ex-grid">' + visible.map(card).join('') + '</div>';
+        if (extra.length) html += '<button type="button" class="ex-all" id="exAll">Show ' + extra.length + ' more exam' + (extra.length === 1 ? '' : 's') + '</button>';
         $('examList').innerHTML = html || '<p class="ob-sub">No exams listed right now.</p>';
         updateNextLabel();
       }
       $('examList').addEventListener('click', function (e) {
+        if (e.target.closest('#exAll')) { state.showAll = true; renderExams(); return; }
         var b = e.target.closest('[data-exam]'); if (!b) return;
         toggle(state.exams, b.getAttribute('data-exam'));
         b.setAttribute('aria-pressed', state.exams.indexOf(b.getAttribute('data-exam')) > -1 ? 'true' : 'false');

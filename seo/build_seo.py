@@ -449,15 +449,20 @@ S['document_checklist'] = ('<h2>Documents required for MHT-CET CAP admission 202
  'Source: State CET Cell CAP information brochure (2026 edition); the 2027 brochure is final.')
 
 EXAM_NAME = {r['slug']: r['name'] for r in csv.DictReader(open('data/exams/exams.csv', encoding='utf-8'))}
-def window(a, b):
-    a, b = datetime.date.fromisoformat(a), datetime.date.fromisoformat(b)
+def window(a, b, confirmed=False, label=''):
+    if label: return label  # the sheet's own wording, e.g. "20–24 & 28 Jan 2027"
+    a = datetime.date.fromisoformat(a)
+    b = datetime.date.fromisoformat(b) if b else a
+    if confirmed:  # announced: show the days
+        if a == b: return f'{a.day} {a:%b %Y}'
+        return f'{a.day}–{b.day} {b:%b %Y}' if (a.year, a.month) == (b.year, b.month) else f'{a.day} {a:%b} – {b.day} {b:%b %Y}' if a.year == b.year else f'{a.day} {a:%b %Y} – {b.day} {b:%b %Y}'
     if (a.year, a.month) == (b.year, b.month): return f'{a:%B %Y}'
     return f'{a:%b} – {b:%b %Y}' if a.year == b.year else f'{a:%b %Y} – {b:%b %Y}'
 CAL = sorted(csv.DictReader(open('data/exams/dates.csv', encoding='utf-8')), key=lambda r: (r['start'], r['exam']))
 S['calendar'] = ('<h2>Engineering exam and counselling dates 2027</h2>'
- '<p>Registration, exam, result and counselling windows for the 2027 admission cycle, in date order. Until an exam body announces its schedule, the window shown is the one expected from past years.</p>'
+ '<p>Registration, exam, result and counselling dates for the 2027 admission cycle, in date order. Rows marked Expected are the usual months from past years; Confirmed rows are announced dates.</p>'
  + table('Engineering entrance exams and counselling, 2027 cycle', ['Window', 'Exam', 'Event', 'Status'],
-         [[window(r['start'], r['end']), f'<a href="/exams/{esc(r["exam"])}">{esc(EXAM_NAME.get(r["exam"], r["exam"]))}</a>', r['title'], 'Confirmed' if r['confirmed'].strip().lower() in ('yes', 'y', 'true', '1') else 'Expected'] for r in CAL])
+         [[window(r['start'], r['end'], r['confirmed'].strip().lower() in ('yes', 'y', 'true', '1'), (r.get('when') or '').strip()), f'<a href="/exams/{esc(r["exam"])}">{esc(EXAM_NAME.get(r["exam"], r["exam"]))}</a>', r['title'], 'Confirmed' if r['confirmed'].strip().lower() in ('yes', 'y', 'true', '1') else 'Expected'] for r in CAL])
  + '<p>Exam pattern, eligibility and official links for each exam: <a href="/exams">engineering entrance exams 2027</a>. Counselling steps: <a href="/counselling-2027/">counselling 2027 guides</a>.</p>',
  'Source: official exam and counselling portals; expected windows are College Simplified estimates from past years.')
 

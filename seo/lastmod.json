@@ -1,7 +1,7 @@
 {
  "https://counselling.collegesimplified.in/": {
-  "hash": "de53f6143ffe78af",
-  "date": "2026-12-03"
+  "hash": "824c684fbc38a562",
+  "date": "2026-12-09"
  },
  "https://counselling.collegesimplified.in/cet-landing": {
   "hash": "b13f041e41c10319",
@@ -140,8 +140,8 @@
   "date": "2026-12-03"
  },
  "https://counselling.collegesimplified.in/calendar": {
-  "hash": "fc71b2c1986c6efe",
-  "date": "2026-12-03"
+  "hash": "8f5e9685338f289f",
+  "date": "2026-12-09"
  },
  "https://counselling.collegesimplified.in/privacy": {
   "hash": "998b0ee000bf9c22",
@@ -4112,40 +4112,184 @@
   "date": "2026-12-03"
  },
  "https://counselling.collegesimplified.in/exams": {
-  "hash": "ec7d59ecda0f1de8",
-  "date": "2026-12-01"
+  "hash": "09c80335644c7025",
+  "date": "2026-12-09"
  },
  "https://counselling.collegesimplified.in/exams/prep": {
-  "hash": "173af4eb4fe648ca",
-  "date": "2026-12-01"
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
  },
  "https://counselling.collegesimplified.in/exams/jee-main": {
-  "hash": "173af4eb4fe648ca",
-  "date": "2026-12-01"
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
  },
  "https://counselling.collegesimplified.in/exams/jee-advanced": {
-  "hash": "173af4eb4fe648ca",
-  "date": "2026-12-01"
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
  },
- "https://counselling.collegesimplified.in/exams/mht-cet": {
-  "hash": "173af4eb4fe648ca",
-  "date": "2026-12-01"
- },
- "https://counselling.collegesimplified.in/exams/comedk-uget": {
-  "hash": "173af4eb4fe648ca",
-  "date": "2026-12-01"
- },
- "https://counselling.collegesimplified.in/exams/met": {
-  "hash": "173af4eb4fe648ca",
-  "date": "2026-12-01"
+ "https://counselling.collegesimplified.in/exams/iiith-ugee": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
  },
  "https://counselling.collegesimplified.in/exams/bitsat": {
-  "hash": "173af4eb4fe648ca",
-  "date": "2026-12-01"
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/isi-admission-test": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/iiser-iat": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/nest": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/cmi-entrance": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/comedk-uget": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/mht-cet": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/gujcet": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/kcet": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/wbjee": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/met": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/scaler-nset": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/pessat": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/nmims-cet": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/siteee": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
  },
  "https://counselling.collegesimplified.in/exams/viteee": {
-  "hash": "173af4eb4fe648ca",
-  "date": "2026-12-01"
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/srmjeee": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/aeee": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/kiitee": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/pera-cet": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/upeseat": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/cucet": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/lpunest": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/dpu-cet": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/bvp-cet": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/amity-jee": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/gate": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/bits-hd": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/vitmee": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/ojee": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/upcet": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/ceeta-pg": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/tg-pgecet": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/ap-pgecet": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/karnataka-pgcet": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/saat": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/iit-jam": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/jest": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/tifr-gs": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
+ },
+ "https://counselling.collegesimplified.in/exams/gat-b-bet": {
+  "hash": "982a7d4660a453e0",
+  "date": "2026-12-09"
  },
  "https://counselling.collegesimplified.in/josaa-cutoff/delhi-technological-university-delhi": {
   "hash": "b8deed03d3d32a83",

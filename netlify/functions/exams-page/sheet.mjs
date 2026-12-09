@@ -83,6 +83,10 @@ function normaliseExam(r) {
     slug,
     name: r.name,
     fullName: r.full_name || '',
+    level: /pg/i.test(r.level || '') ? (/ug/i.test(r.level) ? 'UG & PG' : 'PG') : 'UG', // UG, PG or UG & PG
+    type: r.type || '', // National, State or University
+    region: r.region || '',
+    offer: r.offer || '',
     body: r.conducting_body || '',
     summary: r.summary || '',
     mode: r.mode || '',
@@ -122,6 +126,8 @@ function normaliseDate(r) {
     title: r.title || kind,
     start, end,
     confirmed: yes(r.confirmed),
+    label: r.when || '', // shown instead of the computed date, e.g. "20–24 & 28 Jan 2027"
+    open: yes(r.open), // applications open now, though the opening day is not known
     note: r.note || '',
     link: safeUrl(r.link),
   };
@@ -201,7 +207,17 @@ export async function loadExams() {
     e.announced = e.dates.some((d) => d.confirmed);
     e.status = e.announced ? 'announced' : 'waiting';
     // next thing on this exam's calendar (still running or upcoming)
-    e.next = e.dates.find((d) => (d.end || d.start) >= today) || null;
+    const reg = (d) => d.kind.toLowerCase() === 'registration';
+    // a confirmed registration row with no end date stays open until a last date is added
+    const live = (d) => (d.end || d.start) >= today || (reg(d) && d.confirmed && !d.end);
+    e.next = e.dates.find(live) || null;
+    e.nextExam = e.dates.find((d) => live(d) && d.kind.toLowerCase() === 'exam') || null;
+    // applications open today: a confirmed window around today, or a registration / deadline row marked open
+    e.applyOpen = e.dates.find((d) => live(d) && ((reg(d) && d.confirmed && d.start <= today) || (d.open && (reg(d) || d.kind.toLowerCase() === 'deadline')))) || null;
+    e.applyNext = e.applyOpen ? null : e.dates.find((d) => reg(d) && d.confirmed && d.start > today) || null;
+    // registration still to come but not announced (only used when nothing above applies)
+    e.applyExpected = e.applyOpen || e.applyNext ? null : e.dates.find((d) => reg(d) && !d.confirmed && live(d)) || null;
+    e.hasReg = e.dates.some((d) => reg(d) || d.kind.toLowerCase() === 'deadline');
   }
   return {
     exams,

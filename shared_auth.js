@@ -1862,7 +1862,8 @@ function injectClaimPremiumButton() {
       a.closest('.premium-banners-section') ||
       a.closest('.cs-ad-card') ||
       a.closest('.cs-ad-modal-content') ||
-      a.closest('.csai-root')) {
+      a.closest('.csai-root') ||
+      a.closest('[data-no-claim]')) { // e.g. course links on the entrance exam pages
       return false;
     }
 

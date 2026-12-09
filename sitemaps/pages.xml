@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://counselling.collegesimplified.in/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://counselling.collegesimplified.in/cet-landing</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://counselling.collegesimplified.in/mht_cet_college_predictor</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://counselling.collegesimplified.in/percentile_vs_college_predictor</loc><lastmod>2026-12-03</lastmod></url>
@@ -35,7 +35,7 @@
   <url><loc>https://counselling.collegesimplified.in/dse-preference-builder</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://counselling.collegesimplified.in/branch</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://counselling.collegesimplified.in/career_library</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://counselling.collegesimplified.in/calendar</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/calendar</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://counselling.collegesimplified.in/privacy</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://counselling.collegesimplified.in/terms</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://counselling.collegesimplified.in/ai-counsellor</loc><lastmod>2026-12-01</lastmod></url>
@@ -48,13 +48,49 @@
   <url><loc>https://counselling.collegesimplified.in/counselling-2027/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://counselling.collegesimplified.in/methodology</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://counselling.collegesimplified.in/about</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://counselling.collegesimplified.in/exams</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://counselling.collegesimplified.in/exams/prep</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://counselling.collegesimplified.in/exams/jee-main</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://counselling.collegesimplified.in/exams/jee-advanced</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://counselling.collegesimplified.in/exams/mht-cet</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://counselling.collegesimplified.in/exams/comedk-uget</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://counselling.collegesimplified.in/exams/met</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://counselling.collegesimplified.in/exams/bitsat</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://counselling.collegesimplified.in/exams/viteee</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/prep</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/jee-main</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/jee-advanced</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/iiith-ugee</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/bitsat</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/isi-admission-test</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/iiser-iat</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/nest</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/cmi-entrance</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/comedk-uget</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/mht-cet</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/gujcet</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/kcet</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/wbjee</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/met</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/scaler-nset</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/pessat</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/nmims-cet</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/siteee</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/viteee</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/srmjeee</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/aeee</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/kiitee</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/pera-cet</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/upeseat</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/cucet</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/lpunest</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/dpu-cet</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/bvp-cet</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/amity-jee</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/gate</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/bits-hd</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/vitmee</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/ojee</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/upcet</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/ceeta-pg</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/tg-pgecet</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/ap-pgecet</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/karnataka-pgcet</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/saat</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/iit-jam</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/jest</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/tifr-gs</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://counselling.collegesimplified.in/exams/gat-b-bet</loc><lastmod>2026-12-09</lastmod></url>
 </urlset>
