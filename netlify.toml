@@ -58,6 +58,11 @@
 [functions."exams-page"]
   included_files = ["data/exams/*.csv"]
 
+# Commerce admissions (/commerce/...): exams, colleges, courses, calendar, forms and professional
+# courses, rendered from these JSON files (data/commerce/build_data.py builds them from the workbook).
+[functions."commerce-page"]
+  included_files = ["data/commerce/*.json"]
+
 # ── Files that live in the repo but are not part of the site ──
 [[redirects]]
   from = "/EMAILJS_SETUP.md"
@@ -187,6 +192,12 @@
 
 [[redirects]]
   from = "/seo/lastmod.json"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/data/commerce/*"
   to = "/404.html"
   status = 404
   force = true

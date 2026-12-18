@@ -1,0 +1,3965 @@
+[
+ {
+  "slug": "xet",
+  "name": "XET",
+  "fullName": "Xavier's Entrance Test",
+  "body": "St. Xavier's College (Autonomous), Mumbai",
+  "acceptedBy": [
+   "St. Xavier's College, Mumbai"
+  ],
+  "mode": "online",
+  "language": "English",
+  "duration": null,
+  "questions": null,
+  "totalMarks": null,
+  "negative": "No",
+  "status": "Unknown",
+  "skills": [
+   "General knowledge",
+   "Current affairs",
+   "Quantitative aptitude",
+   "Data interpretation",
+   "Logical reasoning",
+   "Verbal and English",
+   "Creative aptitude"
+  ],
+  "about": "XET is the entrance test St. Xavier's College uses for BMS, BMM, B.Sc. DSAI and B.Sc. IT. Each programme has its own paper, and the final merit list combines the test score with Class 12 marks.",
+  "notes": "Used for: B.Com in Management Studies (BMS), BA Mass Communication & Journalism (BMM), B.Sc. Data Science and Artificial Intelligence (DSAI) and B.Sc. Information Technology (2026-27 notices). Each programme has its own paper.\n\nVariants: BMS: 120 min, 100 marks; BMM: 120 min, 100 marks; BSc DSAI: 90 min, 75 marks; BSc IT: 90 min, 75 marks\n\nTaken at a test centre (9 cities; Mumbai at St. Xavier's College).\n\nDuration, marks and calculator rules differ by variant (see variant_details): BMS and BMM are 100 marks in 2 hours; BSc DSAI and BSc IT are 75 marks in 1.5 hours. All 2026 papers are in English with no negative marking, and merit combines the XET score (60%) with Class 12 marks (40%) in each notice. 30 extra minutes for candidates with a disability certificate. The workbook (Colleges!G2) documents only BMS and BMM; its sections, weights and calculator rules match the official notice. The DSAI/IT sections are from the official notices only. Workbook conflicts: Science & Maths!E4 lists BSc IT at St. Xavier's as 'Merit' but the 2026 BSc IT notice uses XET; Science & Maths!E8 lists BSc Biotechnology & Computational Biology as XET but no XET notice for it was found.\n\nOnly the 2026-27 notices were opened. No 2027-28 XET notice was seen.",
+  "forms": [
+   {
+    "label": "XET application (Xavier's Entrance Test)",
+    "url": "https://entrancetest.xaviers.edu/landing"
+   }
+  ],
+  "order": 0,
+  "pattern": {
+   "BMS": [
+    {
+     "section": "General Knowledge, Media Awareness & Current Affairs",
+     "weight": 0.3,
+     "questions": null,
+     "marks": null,
+     "topics": [
+      "Commerce",
+      "Business",
+      "Economics",
+      "Political Science",
+      "History",
+      "Science",
+      "Sports"
+     ]
+    },
+    {
+     "section": "Mathematics & Data Interpretation",
+     "weight": 0.3,
+     "questions": null,
+     "marks": null,
+     "topics": [
+      "Based on the Class 10 syllabus across boards"
+     ]
+    },
+    {
+     "section": "Logical / Visual Reasoning & Critical Analysis",
+     "weight": 0.2,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "English Language",
+     "weight": 0.2,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    }
+   ],
+   "BMM": [
+    {
+     "section": "General Knowledge, Media Awareness & Current Affairs",
+     "weight": 0.3,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Economics & Data Interpretation",
+     "weight": 0.2,
+     "questions": null,
+     "marks": null,
+     "topics": [
+      "Based on the Class 12 syllabus across boards"
+     ]
+    },
+    {
+     "section": "English Language & Comprehension Skills",
+     "weight": 0.2,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Creative Thinking & Logical Reasoning",
+     "weight": 0.3,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    }
+   ],
+   "BSc DSAI": [
+    {
+     "section": "Mathematics",
+     "weight": 0.6,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Logical reasoning and quantitative analytics",
+     "weight": 0.2,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Basics of Computer",
+     "weight": 0.2,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    }
+   ],
+   "BSc IT": [
+    {
+     "section": "Mathematics",
+     "weight": 0.6,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Logical reasoning and quantitative analytics",
+     "weight": 0.2,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Basics of Computer",
+     "weight": 0.2,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "XET 2026 notice: BMM and BMS",
+    "kind": "brochure",
+    "url": "https://xaviers.edu/files/admission%202026/xet/notices/BAMCJ%20%28BMM%29%20BCom%20MS%20%28BMS%29%20Admission%20Notice%202026.pdf"
+   },
+   {
+    "label": "XET 2026 notice: B.Sc. Data Science and AI",
+    "kind": "brochure",
+    "url": "https://xaviers.edu/files/admission%202026/xet/notices/BSc%20DSAI%20Admission%20Notice%202026.pdf"
+   },
+   {
+    "label": "XET 2026 notice: B.Sc. Information Technology",
+    "kind": "brochure",
+    "url": "https://xaviers.edu/files/admission%202026/xet/notices/BSc%20IT%20Admission%20Notice%202026.pdf"
+   },
+   {
+    "label": "XET 2026 brochure (St. Xavier's College, Mumbai)",
+    "kind": "exam-page",
+    "url": "https://xaviers.edu/files/Xavier_Entrance_Test_2026.pdf"
+   },
+   {
+    "label": "UG syllabus (St. Xavier's College, Mumbai)",
+    "kind": "syllabus",
+    "url": "https://xaviers.edu/academics/ug-syllabus/"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2027-02-01",
+    "end": "2027-04-30",
+    "precision": "month",
+    "title": "XET 2027 applications (expected)",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "XET",
+    "college": "St. Xavier's College, Mumbai",
+    "university": "",
+    "programs": "",
+    "note": "Expected late Feb – Apr 2027 (2026: 9 Mar – 22 Apr). For BMS, BMM, B.Sc IT and B.Sc DS & AI at Xavier's. Watch xaviers.edu.",
+    "source": ""
+   },
+   {
+    "start": "2027-05-01",
+    "end": null,
+    "precision": "month",
+    "title": "XET 2027 exam (expected)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "XET",
+    "college": "St. Xavier's College, Mumbai",
+    "university": "",
+    "programs": "",
+    "note": "Expected early May 2027 (2026: 2–8 May).",
+    "source": ""
+   }
+  ],
+  "lastDates": [
+   {
+    "start": "2026-02-24",
+    "end": null,
+    "precision": "day",
+    "title": "XET 2026 application opens",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "XET",
+    "college": "St. Xavier's College, Mumbai",
+    "university": "",
+    "programs": "Bachelor of Commerce (Management Studies), Bachelor of Arts (Multimedia and Mass Communication)",
+    "note": "From 6 p.m. IST on 24 February 2026. The workbook says 9 March 2026, which matches none of the three official notices; official date used. The official programme name for BMM is 'Bachelor of Arts (Mass Communication & Journalism) / B.M.M.'.",
+    "source": "https://xaviers.edu/files/admission%202026/xet/notices/BAMCJ%20(BMM)%20BCom%20MS%20(BMS)%20Admission%20Notice%202026.pdf"
+   },
+   {
+    "start": "2026-03-04",
+    "end": null,
+    "precision": "day",
+    "title": "XET 2026 application opens",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "XET",
+    "college": "St. Xavier's College, Mumbai",
+    "university": "",
+    "programs": "Bachelor of Science (Information Technology)",
+    "note": "From 12 noon IST on 4 March 2026. The workbook says 9 March 2026, which matches none of the three official notices; official date used. The official programme name for BMM is 'Bachelor of Arts (Mass Communication & Journalism) / B.M.M.'.",
+    "source": "https://xaviers.edu/files/admission%202026/xet/notices/BSc%20IT%20Admission%20Notice%202026.pdf"
+   },
+   {
+    "start": "2026-03-05",
+    "end": null,
+    "precision": "day",
+    "title": "XET 2026 application opens",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "XET",
+    "college": "St. Xavier's College, Mumbai",
+    "university": "",
+    "programs": "Bachelor of Science (Data Science and Artificial Intelligence)",
+    "note": "From 12 noon IST on 5 March 2026. The workbook says 9 March 2026, which matches none of the three official notices; official date used. The official programme name for BMM is 'Bachelor of Arts (Mass Communication & Journalism) / B.M.M.'.",
+    "source": "https://xaviers.edu/files/admission%202026/xet/notices/BSc%20DSAI%20Admission%20Notice%202026.pdf"
+   },
+   {
+    "start": "2026-04-17",
+    "end": null,
+    "precision": "day",
+    "title": "XET 2026 application original deadline",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "XET",
+    "college": "St. Xavier's College, Mumbai",
+    "university": "",
+    "programs": "Bachelor of Commerce (Management Studies), Bachelor of Arts (Multimedia and Mass Communication), Bachelor of Science (Information Technology), Bachelor of Science (Data Science and Artificial Intelligence)",
+    "note": "Notices: 17 April 2026, 6.00 pm (same in the BSc IT and BSc DSAI notices).",
+    "source": "https://xaviers.edu/files/admission%202026/xet/notices/BAMCJ%20(BMM)%20BCom%20MS%20(BMS)%20Admission%20Notice%202026.pdf"
+   },
+   {
+    "start": "2026-04-22",
+    "end": null,
+    "precision": "day",
+    "title": "XET 2026 application extended deadline",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "XET",
+    "college": "St. Xavier's College, Mumbai",
+    "university": "",
+    "programs": "Bachelor of Commerce (Management Studies), Bachelor of Arts (Multimedia and Mass Communication), Bachelor of Science (Information Technology), Bachelor of Science (Data Science and Artificial Intelligence)",
+    "note": "Official extension notice dated 17 April 2026: new last date Wednesday 22 April 2026, 6.00 pm; exam dates unchanged. Hall tickets 25 April (forms before 5 pm on 17 April) or 28 April.",
+    "source": "https://xaviers.edu/files/admission%202026/xet/notices/XET-2026-LAST-DATE-EXTENSION-NOTICE.pdf"
+   },
+   {
+    "start": "2026-05-02",
+    "end": "2026-05-03",
+    "precision": "day",
+    "title": "XET 2026 exam: all-India centres (excluding Mumbai)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "XET",
+    "college": "St. Xavier's College, Mumbai",
+    "university": "",
+    "programs": "",
+    "note": "Centre-wise: some cities have one day only (for example Pune and Kolkata 3 May; Bangalore and Cochin 2 May).",
+    "source": "https://xaviers.edu/files/admission%202026/xet/notices/BAMCJ%20(BMM)%20BCom%20MS%20(BMS)%20Admission%20Notice%202026.pdf"
+   },
+   {
+    "start": "2026-05-06",
+    "end": "2026-05-08",
+    "precision": "day",
+    "title": "XET 2026 exam: Mumbai (St. Xavier's College)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "XET",
+    "college": "St. Xavier's College, Mumbai",
+    "university": "",
+    "programs": "",
+    "note": "M.A. Psychology (a PG programme) is only on 6 May in Mumbai.",
+    "source": "https://xaviers.edu/files/admission%202026/xet/notices/BAMCJ%20(BMM)%20BCom%20MS%20(BMS)%20Admission%20Notice%202026.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "jhc-cee",
+  "name": "JHC-CEE",
+  "fullName": "Jai Hind College Common Entrance Exam",
+  "body": "Jai Hind College (Empowered Autonomous), Mumbai",
+  "acceptedBy": [
+   "Jai Hind College"
+  ],
+  "mode": "online",
+  "language": "English",
+  "duration": 90,
+  "questions": 100,
+  "totalMarks": 100,
+  "negative": "No",
+  "status": "Unknown",
+  "skills": [
+   "Verbal and English",
+   "Logical reasoning",
+   "Data interpretation",
+   "Quantitative aptitude",
+   "Current affairs"
+  ],
+  "about": "JHC-CEE is the online entrance exam Jai Hind College uses for its self-financing commerce, finance and mass media programmes. It tests English, reasoning with data interpretation, maths and current affairs in equal parts.",
+  "notes": "Used for: BAF, BAQF, BBI, BDS, BFM and BMM (self-financing FY degree programmes)\n\nMultiple-choice, remote-proctored online test. Simple non-scientific calculators are allowed. A mock test was mandatory before the 2026 exam. Admission is based on the CEE score and Class 12 marks. Workbook lists Logical Reasoning and Data Interpretation as separate subjects; the official notice treats them as one section of 25 questions. The official notice's intro text says 'four areas' but lists five areas, and the 100 questions are split 25 across four headed sections.\n\nOnly the 2026-27 notices were opened. No 2027-28 JHC-CEE notice was seen.",
+  "forms": [
+   {
+    "label": "JHC-CEE registration (Jai Hind Common Entrance Exam)",
+    "url": "https://jaihindcollege.com/wp-content/uploads/2026/01/First-Notice-JHC-Common-Entrance-Exam-2026-27.pdf"
+   }
+  ],
+  "order": 1,
+  "pattern": {
+   "All": [
+    {
+     "section": "English",
+     "weight": 0.25,
+     "questions": 25,
+     "marks": null,
+     "topics": [
+      "Grammar and Composition (prepositions, articles, conjunctions, sentence construction and correction, tenses)",
+      "Vocabulary",
+      "Communication Etiquette",
+      "Reading Comprehension"
+     ]
+    },
+    {
+     "section": "Logic, Reasoning & Data Interpretation",
+     "weight": 0.25,
+     "questions": 25,
+     "marks": null,
+     "topics": [
+      "Coding-Decoding",
+      "Number and Alphabet Series",
+      "Seating Arrangement",
+      "Classification and Analogy",
+      "Blood Relations",
+      "Statements and Conclusions",
+      "Direction Tests",
+      "Logical Games",
+      "Pie Charts",
+      "Tables",
+      "Line Graphs",
+      "Bar Graphs and Histograms",
+      "Venn Diagrams",
+      "Caselets"
+     ]
+    },
+    {
+     "section": "Mathematics",
+     "weight": 0.25,
+     "questions": 25,
+     "marks": null,
+     "topics": [
+      "Mean, Median, Mode and Standard Deviation",
+      "Time, Speed and Distance",
+      "Profit and Loss",
+      "Ratio and Proportion",
+      "Sequences and Series",
+      "Simple and Compound Interest",
+      "Probability and Distributions",
+      "Fractions and Percentages",
+      "Linear Equations",
+      "Sets, Relations and Functions",
+      "Mensuration and 3D",
+      "Matrices",
+      "Trigonometry",
+      "Derivatives and Integrals",
+      "Linear Programming"
+     ]
+    },
+    {
+     "section": "Current Affairs",
+     "weight": 0.25,
+     "questions": 25,
+     "marks": null,
+     "topics": [
+      "Contemporary Issues",
+      "Indian Polity, Governance and Economy",
+      "History, Culture and Geography",
+      "Science, Technology and Global Developments"
+     ]
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "JHC-CEE first notice 2026-27",
+    "kind": "brochure",
+    "url": "https://jaihindcollege.com/wp-content/uploads/2026/01/First-Notice-JHC-Common-Entrance-Exam-2026-27.pdf"
+   },
+   {
+    "label": "JHC-CEE notice II: syllabus 2026-27",
+    "kind": "syllabus",
+    "url": "https://jaihindcollege.com/wp-content/uploads/2026/02/2nd-Notice-JHC-Common-Entrance-Exam-2026-27.pdf"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2027-01-01",
+    "end": null,
+    "precision": "month",
+    "title": "JHC-CEE 2027 registration opens (expected)",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "JHC-CEE",
+    "college": "Jai Hind College",
+    "university": "",
+    "programs": "",
+    "note": "Expected late January 2027 (2026: 27 Jan). For BAF, BBI, BFM, BDS, BMM and BAQF at Jai Hind. Watch jaihindcollege.com.",
+    "source": ""
+   },
+   {
+    "start": "2027-05-01",
+    "end": null,
+    "precision": "month",
+    "title": "JHC-CEE 2027 exam (expected)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "JHC-CEE",
+    "college": "Jai Hind College",
+    "university": "",
+    "programs": "",
+    "note": "Expected early May 2027 (2026: 2 May). Check the Jai Hind notice.",
+    "source": ""
+   }
+  ],
+  "lastDates": [
+   {
+    "start": "2026-01-27",
+    "end": null,
+    "precision": "day",
+    "title": "JHC-CEE registration opens",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "JHC-CEE",
+    "college": "Jai Hind College",
+    "university": "",
+    "programs": "BAF, BBI, BFM, BMM, BDS, BAQF",
+    "note": "Workbook gives no year for this date; the official JHC-CEE 2026-27 notice confirms 2026.",
+    "source": "https://jaihindcollege.com/wp-content/uploads/2026/01/First-Notice-JHC-Common-Entrance-Exam-2026-27.pdf"
+   },
+   {
+    "start": "2026-03-10",
+    "end": null,
+    "precision": "day",
+    "title": "JHC-CEE registration original deadline",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "JHC-CEE",
+    "college": "Jai Hind College",
+    "university": "",
+    "programs": "BAF, BBI, BFM, BMM, BDS, BAQF",
+    "note": "Workbook gives no year for this date; the official JHC-CEE 2026-27 notice confirms 2026. The workbook line reads like an exam date, but the official notice says registration closes on 10 March 2026, 6.00 pm, and the exam is on 2 May. Extended to 31 March (next event).",
+    "source": "https://jaihindcollege.com/wp-content/uploads/2026/01/First-Notice-JHC-Common-Entrance-Exam-2026-27.pdf"
+   },
+   {
+    "start": "2026-03-31",
+    "end": null,
+    "precision": "day",
+    "title": "JHC-CEE registration extended deadline",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "JHC-CEE",
+    "college": "Jai Hind College",
+    "university": "",
+    "programs": "BAF, BAQF, BBI, BDS, BFM, BMM",
+    "note": "College notice dated 10 March 2026, listed on the Jai Hind general notices page (scanned image). Not in the workbook.",
+    "source": "https://jaihindcollege.com/wp-content/uploads/2026/03/Extension-of-Last-date-for-Submission-of-JHC-Common-Entrance-Exam-Form-2026-27_0001.pdf"
+   },
+   {
+    "start": "2026-05-02",
+    "end": null,
+    "precision": "day",
+    "title": "JHC-CEE online exam",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "JHC-CEE",
+    "college": "Jai Hind College",
+    "university": "",
+    "programs": "BAF, BBI, BFM, BMM, BDS, BAQF",
+    "note": "Workbook gives no year for this date; the official JHC-CEE 2026-27 notice confirms 2026. Mandatory mock test 23 and 24 April 2026 (10 am to 5 pm) per the 20 April 2026 notice; the first notice had said 22 to 27 April.",
+    "source": "https://jaihindcollege.com/assets/data-upload/general/Entrance-Exam-Notice-2026-27.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "h-cet-2",
+  "name": "H-CET 2",
+  "fullName": "HSNCU Common Entrance Test, part 2 (H-CET-2) for BBA / BCA / BMS",
+  "body": "HSNC University, Mumbai (Board of Examinations and Evaluation)",
+  "acceptedBy": [
+   "H.R. College of Commerce & Economics",
+   "K.C. College"
+  ],
+  "mode": "online",
+  "language": "English",
+  "duration": 90,
+  "questions": 100,
+  "totalMarks": 100,
+  "negative": "No",
+  "status": "Unknown",
+  "skills": [
+   "Verbal and English",
+   "Logical reasoning"
+  ],
+  "about": "H-CET-2 is HSNC University's online entrance test for BBA, BMS and BCA. Candidates with a valid MH-CET score do not need to take it.",
+  "notes": "Used for: BMS, BBA and BCA under HSNC University. BMS at HR College and KC College, BCA at KC College; BBA is offered at HSNCU's N.H. School of Management and Real Estate, not at KC (per the KC 2026-27 circular).\n\nMultiple-choice, +1 mark per correct answer, no negative marking. Candidates with a valid MH-CET (or other listed state CET) score may use it instead; the HR and KC 2026-27 circulars say candidates who appeared for MH-CET are exempted from H-CET-2 (HR: for BMS; KC: for BBA, BMS and BCA). The HSNCU circular gives BBA/BMS/BCA merit weightage as 75% HSC and 25% H-CET, with a qualifying cut-off to be announced. 2026 sessions were on the 5th, 15th and 25th of April, May, June and July. Pattern and weights match the workbook cell.\n\nNo 2027-28 H-CET-2 notice found. The latest HSNCU entrance circular (Oct 2026 upload) lists only H-TCET and H-LAT sessions, not H-CET-2.",
+  "forms": [
+   {
+    "label": "H-CET 2 registration",
+    "url": "https://hsncu.register.epravesh.com/"
+   }
+  ],
+  "order": 2,
+  "pattern": {
+   "All": [
+    {
+     "section": "English Language",
+     "weight": 0.4,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Reasoning (Verbal and Arithmetic)",
+     "weight": 0.3,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Domain-Specific Knowledge",
+     "weight": 0.15,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Computer Basics",
+     "weight": 0.15,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "HSNCU entrance examinations circular 2026 (H-CET-1 and H-CET-2)",
+    "kind": "brochure",
+    "url": "https://hsncu.edu.in/wp-content/uploads/2026/03/Combine_Entrance_2026.pdf"
+   },
+   {
+    "label": "HR College admission circular I 2026-27",
+    "kind": "notice",
+    "url": "https://www.hrcollege.edu/wp-content/uploads/Admission-Circular-I-2026-2027.pdf"
+   },
+   {
+    "label": "KC College admission circular I 2026-27",
+    "kind": "notice",
+    "url": "https://kccollege.edu.in/wp-content/uploads/2026/05/CIRCULAR-I-ADMISSION-COMMENCEMENT-FOR-FIRST-YEAR-UNDERGRADUATE-DEGREE-2026-2027.pdf"
+   },
+   {
+    "label": "HSNCU entrance examinations circular, later version (Oct 2026 upload)",
+    "kind": "notice",
+    "url": "https://hsncu.edu.in/wp-content/uploads/2026/10/Combine_Entrance_2026_v6.pdf"
+   },
+   {
+    "label": "HSNCU entrance exam circular (H-CET 2 syllabus and pattern, July 2026 version) (H.R. College of Commerce & Economics)",
+    "kind": "exam-page",
+    "url": "https://hsncu.edu.in/wp-content/uploads/2026/07/Combine_Entrance_2026_v4.pdf"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2027-04-01",
+    "end": null,
+    "precision": "month",
+    "title": "H-CET 2 2027 exam sessions (expected)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Expected from April 2027 onward. For BMS, BBA and BCA at HR & KC – can be used instead of MAH CET.",
+    "source": ""
+   }
+  ],
+  "lastDates": [
+   {
+    "start": "2026-02-09",
+    "end": null,
+    "precision": "day",
+    "title": "HSNCU entrance exam circular issued (workbook calls this 'Entrance start')",
+    "kind": "Other",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "The official circular HSNCU/Exam/EE/01/2026 is dated 9 February 2026; it does not state a registration opening date.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/04/Combine_Entrance_2026-1.pdf"
+   },
+   {
+    "start": "2026-04-05",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 5 April 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Tentative",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Listed only in the 9 Feb 2026 circular; later circulars (2 May, 2 June, 27 July) do not repeat April or July dates. Not confirmed as held. Workbook date. Circular I (2 May) lists only May and June dates; the 27 July circular lists August and September. Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/04/Combine_Entrance_2026-1.pdf"
+   },
+   {
+    "start": "2026-04-15",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 15 April 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Tentative",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Listed only in the 9 Feb 2026 circular; later circulars (2 May, 2 June, 27 July) do not repeat April or July dates. Not confirmed as held. Workbook date. Circular I (2 May) lists only May and June dates; the 27 July circular lists August and September. Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/04/Combine_Entrance_2026-1.pdf"
+   },
+   {
+    "start": "2026-04-25",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 25 April 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Tentative",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Listed only in the 9 Feb 2026 circular; later circulars (2 May, 2 June, 27 July) do not repeat April or July dates. Not confirmed as held. Workbook date. Circular I (2 May) lists only May and June dates; the 27 July circular lists August and September. Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/04/Combine_Entrance_2026-1.pdf"
+   },
+   {
+    "start": "2026-05-05",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 5 May 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Workbook date, also in the 9 Feb circular. Circular I (2 May) lists May and June; Circular III (2 June) lists June only. Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/04/Combine_Entrance_2026-1.pdf"
+   },
+   {
+    "start": "2026-05-15",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 15 May 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Workbook date, also in the 9 Feb circular. Circular I (2 May) lists May and June; Circular III (2 June) lists June only. Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/04/Combine_Entrance_2026-1.pdf"
+   },
+   {
+    "start": "2026-05-25",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 25 May 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Workbook date, also in the 9 Feb circular. Circular I (2 May) lists May and June; Circular III (2 June) lists June only. Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/04/Combine_Entrance_2026-1.pdf"
+   },
+   {
+    "start": "2026-06-05",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 5 June 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Workbook date, also in the 9 Feb circular. Circular I (2 May) lists May and June; Circular III (2 June) lists June only. Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/04/Combine_Entrance_2026-1.pdf"
+   },
+   {
+    "start": "2026-06-15",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 15 June 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Workbook date, also in the 9 Feb circular. Circular I (2 May) lists May and June; Circular III (2 June) lists June only. Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/04/Combine_Entrance_2026-1.pdf"
+   },
+   {
+    "start": "2026-06-25",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 25 June 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Workbook date, also in the 9 Feb circular. Circular I (2 May) lists May and June; Circular III (2 June) lists June only. Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/04/Combine_Entrance_2026-1.pdf"
+   },
+   {
+    "start": "2026-07-05",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 5 July 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Tentative",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Listed only in the 9 Feb 2026 circular; later circulars (2 May, 2 June, 27 July) do not repeat April or July dates. Not confirmed as held. Workbook date. Circular I (2 May) lists only May and June dates; the 27 July circular lists August and September. Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/04/Combine_Entrance_2026-1.pdf"
+   },
+   {
+    "start": "2026-07-15",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 15 July 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Tentative",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Listed only in the 9 Feb 2026 circular; later circulars (2 May, 2 June, 27 July) do not repeat April or July dates. Not confirmed as held. Workbook date. Circular I (2 May) lists only May and June dates; the 27 July circular lists August and September. Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/04/Combine_Entrance_2026-1.pdf"
+   },
+   {
+    "start": "2026-07-25",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 25 July 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Tentative",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Listed only in the 9 Feb 2026 circular; later circulars (2 May, 2 June, 27 July) do not repeat April or July dates. Not confirmed as held. Workbook date. Circular I (2 May) lists only May and June dates; the 27 July circular lists August and September. Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/04/Combine_Entrance_2026-1.pdf"
+   },
+   {
+    "start": "2026-08-05",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 5 August 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Not in the workbook. Listed in the 27 July 2026 circular (ref EE/03). Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/07/Combine_Entrance_2026_v4.pdf"
+   },
+   {
+    "start": "2026-08-15",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 15 August 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Not in the workbook. Listed in the 27 July 2026 circular (ref EE/03). Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/07/Combine_Entrance_2026_v4.pdf"
+   },
+   {
+    "start": "2026-08-25",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 25 August 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Not in the workbook. Listed in the 27 July 2026 circular (ref EE/03). Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/07/Combine_Entrance_2026_v4.pdf"
+   },
+   {
+    "start": "2026-09-05",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 5 September 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Not in the workbook. Listed in the 27 July 2026 circular (ref EE/03). Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/07/Combine_Entrance_2026_v4.pdf"
+   },
+   {
+    "start": "2026-09-15",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 15 September 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Not in the workbook. Listed in the 27 July 2026 circular (ref EE/03). Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/07/Combine_Entrance_2026_v4.pdf"
+   },
+   {
+    "start": "2026-09-25",
+    "end": null,
+    "precision": "day",
+    "title": "H-CET 2 exam date: 25 September 2026 (scheduled)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "H-CET 2",
+    "college": "",
+    "university": "HSNC University",
+    "programs": "BMS, BBA, BCA",
+    "note": "Not in the workbook. Listed in the 27 July 2026 circular (ref EE/03). Exams run depending on seat availability.",
+    "source": "https://hsncu.edu.in/wp-content/uploads/2026/07/Combine_Entrance_2026_v4.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "mah-bba-bms-cet",
+  "name": "MAH BBA/BMS CET",
+  "fullName": "MAH-BHMCT/BCA/BBA/BMS/BBM CET (Maharashtra State Common Entrance Test)",
+  "body": "State Common Entrance Test Cell, Government of Maharashtra",
+  "acceptedBy": [
+   "Jai Hind College",
+   "Wilson College",
+   "H.R. College of Commerce & Economics",
+   "K.C. College",
+   "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics",
+   "Narsee Monjee College of Commerce & Economics",
+   "K.P.B. Hinduja College of Commerce"
+  ],
+  "mode": "online",
+  "language": "English",
+  "duration": 120,
+  "questions": 100,
+  "totalMarks": 100,
+  "negative": "No",
+  "status": "Unknown",
+  "skills": [
+   "Verbal and English",
+   "Logical reasoning",
+   "General knowledge",
+   "Current affairs"
+  ],
+  "about": "This is the Maharashtra State CET Cell test for BBA, BMS, BBM, BCA and hotel management courses. Colleges fill BMS and BBA seats through CAP rounds using its score.",
+  "notes": "Used for: BBA, BMS, BBM, BCA, BHMCT and integrated MBA/MCA courses in Maharashtra, including BMS and BBA seats at Mumbai colleges. HR and KC colleges also accept an H-CET-2 result instead (workbook: 'MAH CET OR H-CET 2').\n\nComputer-based test at test centres.\n\n2026 pattern from the official brochure: 100 multiple-choice questions, 1 mark each, four options, no negative marking, 120 minutes, English medium. The 2024-25 syllabus used a different split (English 40, Reasoning 30, GK 15, Computer 15) and 90 minutes. The 2026 syllabus is a scanned file read by OCR; section marks match the brochure table. The workbook's 'MAH CET' (HR and KC) and 'MAH-BBA/BMS CET' (Jai Hind, Wilson) are read as this same test; HSNCU circulars call it MH-CET.\n\nThe CET Cell site shows a 2 Oct 2026 circular inviting paper setters for MAH-CET A.Y. 2027-28, so a 2027-28 test is planned, but no brochure or dates were seen.",
+  "forms": [
+   {
+    "label": "Maharashtra CET Cell CAP registration (BMS / BBA)",
+    "url": "https://cetcell.mahacet.org/"
+   },
+   {
+    "label": "Maharashtra CET Cell CAP registration (BMS)",
+    "url": "https://cetcell.mahacet.org/"
+   },
+   {
+    "label": "MAH-CET and CAP for BBA/BMS (state CET Cell portal)",
+    "url": "https://bba2026.mahacet.org.in/bba_26/home"
+   },
+   {
+    "label": "MAH-CET and CAP for BCA (state CET Cell portal)",
+    "url": "https://bca2026.mahacet.org/StaticPages/HomePage"
+   }
+  ],
+  "order": 3,
+  "pattern": {
+   "All": [
+    {
+     "section": "English Language",
+     "weight": null,
+     "questions": 30,
+     "marks": 30,
+     "topics": [
+      "Reading comprehension",
+      "Grammar",
+      "Vocabulary",
+      "Sentence completion",
+      "Synonyms and antonyms"
+     ]
+    },
+    {
+     "section": "Reasoning (Verbal and Arithmetic)",
+     "weight": null,
+     "questions": 30,
+     "marks": 30,
+     "topics": [
+      "Logical situations and passage-based questions",
+      "Problem solving"
+     ]
+    },
+    {
+     "section": "General Knowledge & Awareness",
+     "weight": null,
+     "questions": 20,
+     "marks": 20,
+     "topics": [
+      "Current national and international affairs",
+      "Culture",
+      "Trade and commerce",
+      "Sports",
+      "Scientific inventions and discoveries"
+     ]
+    },
+    {
+     "section": "Computer Basics",
+     "weight": null,
+     "questions": 20,
+     "marks": 20,
+     "topics": [
+      "Computer organisation and CPU",
+      "Input and output devices",
+      "Memory and back-up devices",
+      "System and application software",
+      "Basics of the Internet"
+     ]
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "Information brochure MAH-BHMCT/BCA/BBA/BMS/BBM CET 2026",
+    "kind": "brochure",
+    "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Information-brochure-for-MAH-BHMCT-BCA-BBA-BMS-BBM-CET-2026.pdf"
+   },
+   {
+    "label": "CET 2026-27 syllabus for Technical Education (page 7: this CET)",
+    "kind": "syllabus",
+    "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Syllabus-Technical-2026.pdf"
+   },
+   {
+    "label": "MAH-B.BCA/BBA/BMS/BBM CET 2024 syllabus and marking scheme (older pattern)",
+    "kind": "syllabus",
+    "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MAH-B-BCA-BBA-BMS-BBM-CET-2024-25-Syllabus.pdf"
+   },
+   {
+    "label": "Technical Education CET 2026 final dates notice (16 Mar 2026)",
+    "kind": "notice",
+    "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Technical-Education-CET-final-dates_2026.pdf"
+   },
+   {
+    "label": "State CET Cell website",
+    "kind": "exam-page",
+    "url": "https://cetcell.mahacet.org/"
+   },
+   {
+    "label": "JHC-CEE 2026-27 notice (registration and schedule) (Jai Hind College)",
+    "kind": "exam-page",
+    "url": "https://jaihindcollege.com/wp-content/uploads/2026/01/First-Notice-JHC-Common-Entrance-Exam-2026-27.pdf"
+   },
+   {
+    "label": "JHC-CEE 2026-27 syllabus notice (Jai Hind College)",
+    "kind": "syllabus",
+    "url": "https://jaihindcollege.com/wp-content/uploads/2026/02/2nd-Notice-JHC-Common-Entrance-Exam-2026-27.pdf"
+   },
+   {
+    "label": "Prospectus 2026-27 (Wilson College)",
+    "kind": "brochure",
+    "url": "https://www.wilsoncollege.edu/assets/pdf/ProspectusNew/Prospectus26-27.pdf"
+   },
+   {
+    "label": "Syllabus (Wilson College)",
+    "kind": "syllabus",
+    "url": "https://www.wilsoncollege.edu/syllabus/syllabus.html"
+   },
+   {
+    "label": "HSNCU entrance exam circular (H-CET 2 syllabus and pattern, July 2026 version) (H.R. College of Commerce & Economics)",
+    "kind": "exam-page",
+    "url": "https://hsncu.edu.in/wp-content/uploads/2026/07/Combine_Entrance_2026_v4.pdf"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2027-01-01",
+    "end": null,
+    "precision": "month",
+    "title": "MAH-BBA/BCA/BMS CET 2027 registration",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "MAH BBA/BMS CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Expected in January 2027 (2026 registration opened 14 Jan). Not announced yet – watch cetcell.mahacet.org and register as soon as it opens.",
+    "source": "https://cetcell.mahacet.org/"
+   },
+   {
+    "start": "2027-04-28",
+    "end": "2027-04-30",
+    "precision": "day",
+    "title": "MAH-BBA/BCA/BMS CET 2027 attempt 1",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "MAH BBA/BMS CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "From the CET Cell tentative 2027 schedule (16 Nov 2026). New in 2027: two attempts, better score counts. Final dates come with the 2027 brochure.",
+    "source": "https://cetcell.mahacet.org/"
+   },
+   {
+    "start": "2027-05-27",
+    "end": "2027-05-28",
+    "precision": "day",
+    "title": "MAH-BBA/BCA/BMS CET 2027 attempt 2 (optional)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "MAH BBA/BMS CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Optional second attempt; the better score counts. CET Cell tentative 2027 schedule (16 Nov 2026).",
+    "source": "https://cetcell.mahacet.org/"
+   },
+   {
+    "start": "2027-07-01",
+    "end": null,
+    "precision": "month",
+    "title": "BBA/BMS CAP registration (expected)",
+    "kind": "Cap Round",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "MAH BBA/BMS CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Expected July 2027 (2026: 6 – 26 Jul). Register for CAP and fill college preferences.",
+    "source": ""
+   },
+   {
+    "start": "2027-08-01",
+    "end": "2027-09-30",
+    "precision": "month",
+    "title": "CAP rounds I–IV for BBA/BMS and law (expected)",
+    "kind": "Cap Round",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "MAH BBA/BMS CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Expected August – September 2027. Track every round on cetcell.mahacet.org. Law (MAH-LL.B.) CAP runs in the same period.",
+    "source": ""
+   }
+  ],
+  "lastDates": [
+   {
+    "start": "2026-01-14",
+    "end": "2026-03-18",
+    "precision": "day",
+    "title": "MAH-BHMCT/BCA/BBA/BMS/BBM CET 2026 registration (extended)",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "MAH BBA/BMS CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Original closing date in the brochure was 16 Feb 2026; extended in notices. End date 18 Mar 2026 is from Extension Notice 2 dated 04/03/2026.",
+    "source": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-Registration-Extension-Notice-no-2-BHMCT_-BBA_BCA_BBM_BMS_-CET-2026.pdf"
+   },
+   {
+    "start": "2026-04-28",
+    "end": "2026-04-30",
+    "precision": "day",
+    "title": "MAH-BHMCT/BCA/BBA/BMS/BBM CET 2026 online exam",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "MAH BBA/BMS CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/Technical-Education-CET-final-dates_2026.pdf"
+   },
+   {
+    "start": "2026-07-06",
+    "end": "2026-07-26",
+    "precision": "day",
+    "title": "BBA/BMS CAP online registration window",
+    "kind": "Application Open",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "MAH BBA/BMS CET",
+    "college": "",
+    "university": "",
+    "programs": "BMS, BBA",
+    "note": "CET Cell notice dated 6 July 2026: registration 6 July to 16 July; the revised schedule (notice dated 25 July 2026) extends it to 26 July 2026, 5 pm. Document verification starts 7 July (the workbook's 7 July, the date Wilson posted its registration notice). Statewide State CET Cell dates; the schedule is marked provisional. Initial notice: https://www.wilsoncollege.edu/AdmissionNotice26/FY%20BMS%20ADMISSION%20CAP%20REGISTRATION%202026-27%202026.pdf",
+    "source": "https://www.wilsoncollege.edu/AdmissionNotice26/FYBMS%20CAP%20SCHEDULE%20A.Y.%202026-2027.pdf"
+   },
+   {
+    "start": "2026-08-09",
+    "end": null,
+    "precision": "day",
+    "title": "BBA/BMS CAP Round I provisional allotment",
+    "kind": "Cap Round",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "MAH BBA/BMS CET",
+    "college": "",
+    "university": "",
+    "programs": "BMS, BBA",
+    "note": "Workbook Wilson line: '2026-08-09        BMS CAP Round I list' (the date Wilson posted its list, see the Wilson events). Statewide State CET Cell date (notice of 25 July 2026, provisional schedule; copy hosted on wilsoncollege.edu), applies to every institution in the BBA/BMS CAP.",
+    "source": "https://www.wilsoncollege.edu/AdmissionNotice26/FYBMS%20CAP%20SCHEDULE%20A.Y.%202026-2027.pdf"
+   },
+   {
+    "start": "2026-08-18",
+    "end": null,
+    "precision": "day",
+    "title": "BBA/BMS CAP Round II provisional allotment",
+    "kind": "Cap Round",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "MAH BBA/BMS CET",
+    "college": "",
+    "university": "",
+    "programs": "BMS, BBA",
+    "note": "Workbook Wilson line: '2026-08-19        BMS CAP Round II list' (the date Wilson posted its list, see the Wilson events). Statewide State CET Cell date (notice of 25 July 2026, provisional schedule; copy hosted on wilsoncollege.edu), applies to every institution in the BBA/BMS CAP.",
+    "source": "https://www.wilsoncollege.edu/AdmissionNotice26/FYBMS%20CAP%20SCHEDULE%20A.Y.%202026-2027.pdf"
+   },
+   {
+    "start": "2026-08-27",
+    "end": null,
+    "precision": "day",
+    "title": "BBA/BMS CAP Round III provisional allotment",
+    "kind": "Cap Round",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "MAH BBA/BMS CET",
+    "college": "",
+    "university": "",
+    "programs": "BMS, BBA",
+    "note": "Workbook Wilson line: '2026-08-28        BMS CAP Round III list' (the date Wilson posted its list, see the Wilson events). Statewide State CET Cell date (notice of 25 July 2026, provisional schedule; copy hosted on wilsoncollege.edu), applies to every institution in the BBA/BMS CAP.",
+    "source": "https://www.wilsoncollege.edu/AdmissionNotice26/FYBMS%20CAP%20SCHEDULE%20A.Y.%202026-2027.pdf"
+   },
+   {
+    "start": "2026-09-05",
+    "end": null,
+    "precision": "day",
+    "title": "BBA/BMS CAP Round IV provisional allotment",
+    "kind": "Cap Round",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "MAH BBA/BMS CET",
+    "college": "",
+    "university": "",
+    "programs": "BMS, BBA",
+    "note": "Workbook Wilson line: '2026-09-06        BMS CAP Round IV list' (the date Wilson posted its list, see the Wilson events). Statewide State CET Cell date (notice of 25 July 2026, provisional schedule; copy hosted on wilsoncollege.edu), applies to every institution in the BBA/BMS CAP.",
+    "source": "https://www.wilsoncollege.edu/AdmissionNotice26/FYBMS%20CAP%20SCHEDULE%20A.Y.%202026-2027.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "hbsu-cet",
+  "name": "HBSU-CET",
+  "fullName": "Dr. Homi Bhabha State University Common Entrance Test",
+  "body": "Dr. Homi Bhabha State University, Mumbai (administered with Sydenham College of Commerce & Economics)",
+  "acceptedBy": [
+   "Sydenham College of Commerce & Economics"
+  ],
+  "mode": "online",
+  "language": "English",
+  "duration": 90,
+  "questions": 100,
+  "totalMarks": 100,
+  "negative": "No",
+  "status": "Unknown",
+  "skills": [
+   "Verbal and English",
+   "Quantitative aptitude",
+   "Data interpretation",
+   "Logical reasoning",
+   "General knowledge",
+   "Current affairs"
+  ],
+  "about": "HBSU-CET is the online entrance test of Dr. Homi Bhabha State University, used by Sydenham College for four named programmes. It covers English, quantitative ability, logical reasoning and general awareness.",
+  "notes": "Used for: At Sydenham College from 2026-27: B.Sc. (Luxury Brand and Retail Management), B.Com (Management Studies), B.Com (Sports Management) and B.Com (Banking and Financial Analytics)\n\nOnline proctored test taken from the candidate's own computer, laptop or tablet with internet.\n\nMultiple-choice, four options, 1 mark per question. Eligibility: passed or appearing 10+2 in any stream. The 2026 brochure confirms the workbook section split (40/25/25/10) and the 90-minute, no-negative-marking format. The brochure's schedule was marked provisional. The HBSU page for HBSU CET 2026-27 has no CET content; the Sydenham-hosted brochure is the source.\n\nOnly 2026-27 material was seen. No 2027-28 HBSU-CET notice found.",
+  "forms": [
+   {
+    "label": "HBSU-CET registration",
+    "url": "https://registration.sydenham.ac.in/"
+   }
+  ],
+  "order": 4,
+  "pattern": {
+   "All": [
+    {
+     "section": "English Language & Verbal Reasoning",
+     "weight": 0.4,
+     "questions": 40,
+     "marks": 40,
+     "topics": [
+      "Reading comprehension with contextual questions",
+      "Vocabulary",
+      "Grammar",
+      "Sentence completion",
+      "Figures of speech",
+      "Synonyms",
+      "Antonyms",
+      "Choose the correct word"
+     ]
+    },
+    {
+     "section": "Quantitative Ability",
+     "weight": 0.25,
+     "questions": 25,
+     "marks": 25,
+     "topics": [
+      "Arithmetic",
+      "Algebra",
+      "Profit and loss",
+      "Data interpretation",
+      "HCF and LCM",
+      "Percentages"
+     ]
+    },
+    {
+     "section": "Logical Reasoning",
+     "weight": 0.25,
+     "questions": 25,
+     "marks": 25,
+     "topics": [
+      "Verbal and non-verbal reasoning",
+      "Number tests",
+      "Venn diagrams",
+      "Series",
+      "Analogies",
+      "Data arrangement"
+     ]
+    },
+    {
+     "section": "General Knowledge & Current Affairs",
+     "weight": 0.1,
+     "questions": 10,
+     "marks": 10,
+     "topics": [
+      "National and international affairs",
+      "Culture",
+      "Trade and commerce",
+      "Sports",
+      "Scientific inventions and discoveries"
+     ]
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "HBSU-CET 2026 information brochure (Sydenham College)",
+    "kind": "brochure",
+    "url": "https://sydenham.ac.in/pdf/HBSU%20CET%20INFORMATION%20BROCHURE%202026%20.pdf"
+   },
+   {
+    "label": "HBSU-CET 2026 Round 3 flyer",
+    "kind": "notice",
+    "url": "https://sydenham.ac.in/pdf/HBSU%20-%20SYDENHAM%20CET%202026%20FLYER-new.pdf"
+   },
+   {
+    "label": "HBSU CET 2026-27 page (no CET content on it)",
+    "kind": "exam-page",
+    "url": "https://hbsu.ac.in/page/319/hbsu-cet-202627"
+   },
+   {
+    "label": "HBSU-CET syllabus (Sydenham College of Commerce & Economics)",
+    "kind": "syllabus",
+    "url": "https://sydenham.ac.in/pdf/HBSU-CET%20SYLLABUS.pdf"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2027-04-01",
+    "end": null,
+    "precision": "month",
+    "title": "HBSU-CET 2027 registration (expected)",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "HBSU-CET",
+    "college": "Sydenham College of Commerce & Economics",
+    "university": "",
+    "programs": "",
+    "note": "Expected April 2027 (2026: 10 Apr – 5 May). For BMS, BSM, BFA and B.Sc LBRM at Sydenham. Watch hbsu.ac.in / sydenham.ac.in.",
+    "source": ""
+   },
+   {
+    "start": "2027-05-01",
+    "end": null,
+    "precision": "month",
+    "title": "HBSU-CET 2027 exam (expected)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "HBSU-CET",
+    "college": "Sydenham College of Commerce & Economics",
+    "university": "",
+    "programs": "",
+    "note": "Expected early May 2027 (2026: 9 May).",
+    "source": ""
+   }
+  ],
+  "lastDates": [
+   {
+    "start": "2026-04-10",
+    "end": "2026-05-05",
+    "precision": "day",
+    "title": "HBSU-CET 2026 online registration (brochure schedule)",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "HBSU-CET",
+    "college": "Sydenham College of Commerce & Economics",
+    "university": "Dr. Homi Bhabha State University",
+    "programs": "BCom Management Studies (BMS), BCom Sports Management, BCom Banking & Financial Analytics, BSc Luxury Brand & Retail Management",
+    "note": "Brochure says the deadline will not be extended.",
+    "source": "https://sydenham.ac.in/pdf/HBSU%20CET%20INFORMATION%20BROCHURE%202026%20.pdf"
+   },
+   {
+    "start": "2026-04-10",
+    "end": "2026-05-05",
+    "precision": "day",
+    "title": "HBSU-CET 2026 online registration (round 1)",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "HBSU-CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Brochure says the registration deadline would not be extended.",
+    "source": "https://sydenham.ac.in/pdf/HBSU%20CET%20INFORMATION%20BROCHURE%202026%20.pdf"
+   },
+   {
+    "start": "2026-05-09",
+    "end": null,
+    "precision": "day",
+    "title": "HBSU-CET 2026 online exam (round 1)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "HBSU-CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "The brochure marks this schedule as provisional.",
+    "source": "https://sydenham.ac.in/pdf/HBSU%20CET%20INFORMATION%20BROCHURE%202026%20.pdf"
+   },
+   {
+    "start": "2026-05-09",
+    "end": null,
+    "precision": "day",
+    "title": "HBSU-CET 2026 online proctored exam (11:00 am to 12:30 pm)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "HBSU-CET",
+    "college": "Sydenham College of Commerce & Economics",
+    "university": "Dr. Homi Bhabha State University",
+    "programs": "BCom Management Studies (BMS), BCom Sports Management, BCom Banking & Financial Analytics, BSc Luxury Brand & Retail Management",
+    "note": "Brochure calls the schedule provisional.",
+    "source": "https://sydenham.ac.in/pdf/HBSU%20CET%20INFORMATION%20BROCHURE%202026%20.pdf"
+   },
+   {
+    "start": "2026-06-04",
+    "end": null,
+    "precision": "day",
+    "title": "HBSU-CET 2026 Round 3: last date of registration",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "HBSU-CET",
+    "college": "Sydenham College of Commerce & Economics",
+    "university": "Dr. Homi Bhabha State University",
+    "programs": "BCom Management Studies (BMS), BCom Sports Management, BCom Banking & Financial Analytics, BSc Luxury Brand & Retail Management",
+    "note": "",
+    "source": "https://sydenham.ac.in/pdf/HBSU%20-%20SYDENHAM%20CET%202026%20FLYER-new.pdf"
+   },
+   {
+    "start": "2026-06-06",
+    "end": null,
+    "precision": "day",
+    "title": "HBSU-CET 2026 Round 3 exam",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "HBSU-CET",
+    "college": "Sydenham College of Commerce & Economics",
+    "university": "Dr. Homi Bhabha State University",
+    "programs": "BCom Management Studies (BMS), BCom Sports Management, BCom Banking & Financial Analytics, BSc Luxury Brand & Retail Management",
+    "note": "",
+    "source": "https://sydenham.ac.in/pdf/HBSU%20-%20SYDENHAM%20CET%202026%20FLYER-new.pdf"
+   },
+   {
+    "start": "2026-06-06",
+    "end": null,
+    "precision": "day",
+    "title": "HBSU-CET 2026 online exam (Round 3)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "HBSU-CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Registration for Round 3 closed on 4 June 2026. A Round 2 is implied by the name but no Round 2 flyer was found.",
+    "source": "https://sydenham.ac.in/pdf/HBSU%20-%20SYDENHAM%20CET%202026%20FLYER-new.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "npat",
+  "name": "NPAT",
+  "fullName": "NMIMS Programs After Twelfth (NMIMS-NPAT)",
+  "body": "SVKM's NMIMS (Deemed to be University)",
+  "acceptedBy": [
+   "Anil Surendra Modi School of Commerce (ASMSOC)",
+   "NMIMS Centre for International Studies (CIS)",
+   "Jyoti Dalal School of Liberal Arts (JDSOLA)",
+   "Pravin Dalal School of Entrepreneurship & Family Business Management (PDSE&FBM)",
+   "School of Branding and Advertising (SOBA)",
+   "Sarla Anil Modi School of Economics (SAMSOE)",
+   "NMIMS Navi Mumbai Campus (Kharghar)"
+  ],
+  "mode": "online",
+  "language": "",
+  "duration": 100,
+  "questions": 120,
+  "totalMarks": 120,
+  "negative": "No",
+  "status": "Announced",
+  "skills": [
+   "Quantitative aptitude",
+   "Logical reasoning",
+   "Verbal and English"
+  ],
+  "about": "NPAT is the NMIMS entrance test for commerce, economics, liberal arts, branding, international business, family business and hospitality programmes. It is a computer-based test with quantitative, logical and verbal sections, held in two phases for 2027-28.",
+  "notes": "Used for: Commerce (BBA, B.Com, B.Sc Finance, BBA FinTech, BBA-MBA Integrated), Economics (B.Sc Economics), Branding & Advertising, Liberal Arts, International Business (CIS, incl. BBA International Business & Finance with University of Essex – subject to approval), Family Business (BBMM, BBA Finance) and Hospitality Management (BBA Hospitality, BBA Tourism – Navi Mumbai only).\n\n2027-28 handout: 120 questions, 120 marks, 100 minutes, no negative marking. The handout table lists Quantitative 60 / Logical 40 / Verbal 20 questions but 40 marks each – this looks like a typo in the handout (the 2026 pattern was 40 questions per section); check the official site before relying on the split.\n\nTwo phases. Phase 1: registration 30 Nov 2026 – 15 Feb 2027, exams 6, 22, 26 Mar 2027. Phase 2: registration 16 Feb – 30 Mar 2027, exams 9, 11, 14 Apr and 9, 15, 17 May 2027. Results, counselling and school merit lists are on the calendar.\n\nOne main attempt + 2 retakes per test; the highest score counts for each phase's merit. After Phase 1 you can't add a new school in the same test, only a new test. No rescheduling or cancellation; fees are non-refundable.\n\nRegistration fee per attempt: ₹2,000 for 1 school, ₹3,000 for 2, up to ₹8,000 for 7.\n\nEligibility: 50% aggregate in Class 12 (all subjects, not best-of). Maths/Statistics compulsory for B.Sc Finance, BBA FinTech, B.Sc Economics and BBA Finance. CIS needs 60% with English (IELTS 6.0 / TOEFL 80 if English below 70%). Maximum age 25. Merit list is based on the test score.",
+  "forms": [
+   {
+    "label": "NMIMS NPAT registration",
+    "url": "https://apply.nmims.edu/"
+   }
+  ],
+  "order": 5,
+  "pattern": {
+   "All": [
+    {
+     "section": "Quantitative Reasoning",
+     "weight": null,
+     "questions": 60,
+     "marks": 40,
+     "topics": []
+    },
+    {
+     "section": "Logical Reasoning",
+     "weight": null,
+     "questions": 40,
+     "marks": 40,
+     "topics": []
+    },
+    {
+     "section": "Verbal Reasoning",
+     "weight": null,
+     "questions": 20,
+     "marks": 40,
+     "topics": []
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "NPAT website",
+    "kind": "exam-page",
+    "url": "https://npat.nmims.edu/"
+   },
+   {
+    "label": "NMIMS UG entrance test handout 2026-27 (NPAT, NCET, MST, NLAT)",
+    "kind": "brochure",
+    "url": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "label": "NPAT sample paper",
+    "kind": "sample-paper",
+    "url": "https://npat.nmims.edu/doc/NMIMS-Sample-Paper-Web-Copy-26122023.pdf"
+   },
+   {
+    "label": "NMIMS important announcement (single round, June 2026)",
+    "kind": "notice",
+    "url": "https://npat.nmims.edu/doc/important-announcement.pdf"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2026-11-30",
+    "end": "2027-02-15",
+    "precision": "day",
+    "title": "NPAT 2027 Phase 1 online registration",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Register at apply.nmims.edu ('Apply Now'). Fee ₹2,000 for one school, +₹1,000 per extra school (up to ₹8,000 for 7), per attempt. One main attempt + 2 retakes; best score counts. Keep APAAR/ABC ID ready. Source: NMIMS UG entrance handout 2027-28.",
+    "source": ""
+   },
+   {
+    "start": "2027-02-16",
+    "end": "2027-03-30",
+    "precision": "day",
+    "title": "NPAT 2027 Phase 2 online registration",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Phase 1 takers cannot add a new school in the same test for a retake, but can add a new test category.",
+    "source": ""
+   },
+   {
+    "start": "2027-03-06",
+    "end": "2027-03-26",
+    "precision": "day",
+    "title": "NPAT 2027 Phase 1 exam days (6, 22 and 26 March)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Computer-based at test centres on 6, 22 and 26 March 2027. NMIMS allots the date, session and centre; admit card on the dashboard one week before. Carry a printed admit card + one government photo ID; reach 30 minutes early. No rescheduling.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-09",
+    "end": "2027-04-14",
+    "precision": "day",
+    "title": "NPAT 2027 Phase 2 exam days (9, 11 and 14 April)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Exam days: 9, 11 and 14 April 2027.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-16",
+    "end": null,
+    "precision": "day",
+    "title": "NPAT Phase 1 result: School of Commerce counselling call letters",
+    "kind": "Result",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "Anil Surendra Modi School of Commerce (ASMSOC)",
+    "university": "",
+    "programs": "",
+    "note": "For BBA, B.Com, B.Sc Finance, BBA FinTech and BBA-MBA, all campuses. Call letters on the candidate dashboard.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-16",
+    "end": null,
+    "precision": "day",
+    "title": "School of Hospitality Management Phase 1 merit list",
+    "kind": "Merit List",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "NMIMS Navi Mumbai Campus (Kharghar)",
+    "university": "",
+    "programs": "",
+    "note": "BBA Hospitality and BBA Tourism (Navi Mumbai only). On the candidate dashboard.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-19",
+    "end": null,
+    "precision": "day",
+    "title": "JDSOLA (Liberal Arts) Phase 1 merit list",
+    "kind": "Merit List",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "Jyoti Dalal School of Liberal Arts (JDSOLA)",
+    "university": "",
+    "programs": "",
+    "note": "On the candidate dashboard.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-19",
+    "end": null,
+    "precision": "day",
+    "title": "PDSE (Family Business) Phase 1 merit list",
+    "kind": "Merit List",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "Pravin Dalal School of Entrepreneurship & Family Business Management (PDSE&FBM)",
+    "university": "",
+    "programs": "",
+    "note": "On the candidate dashboard.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-21",
+    "end": null,
+    "precision": "day",
+    "title": "CIS (International Business) Phase 1 merit list",
+    "kind": "Merit List",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "NMIMS Centre for International Studies (CIS)",
+    "university": "",
+    "programs": "",
+    "note": "On the candidate dashboard.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-21",
+    "end": null,
+    "precision": "day",
+    "title": "School of Economics Phase 1 merit list",
+    "kind": "Merit List",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "Sarla Anil Modi School of Economics (SAMSOE)",
+    "university": "",
+    "programs": "",
+    "note": "On the candidate dashboard. Covers B.Sc Economics at Mumbai, Navi Mumbai and Bengaluru.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-22",
+    "end": null,
+    "precision": "day",
+    "title": "SOBA (Branding & Advertising) Phase 1 merit list",
+    "kind": "Merit List",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "School of Branding and Advertising (SOBA)",
+    "university": "",
+    "programs": "",
+    "note": "On the candidate dashboard.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-23",
+    "end": "2027-04-24",
+    "precision": "day",
+    "title": "NPAT Phase 1 School of Commerce counselling (Mumbai campus)",
+    "kind": "Counselling",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "Anil Surendra Modi School of Commerce (ASMSOC)",
+    "university": "",
+    "programs": "",
+    "note": "Mumbai and Navi Mumbai seats are counselled at the Mumbai campus. Off-campus round (Indore, Hyderabad, Chandigarh, Ahmedabad, Bengaluru) on 22 April 2027.",
+    "source": ""
+   },
+   {
+    "start": "2027-05-09",
+    "end": "2027-05-17",
+    "precision": "day",
+    "title": "NPAT 2027 Phase 2 exam days (9, 15 and 17 May)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Exam days: 9, 15 and 17 May 2027.",
+    "source": ""
+   },
+   {
+    "start": "2027-06-02",
+    "end": null,
+    "precision": "day",
+    "title": "School of Hospitality Management Phase 2 merit list",
+    "kind": "Merit List",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "NMIMS Navi Mumbai Campus (Kharghar)",
+    "university": "",
+    "programs": "",
+    "note": "BBA Hospitality and BBA Tourism (Navi Mumbai only).",
+    "source": ""
+   },
+   {
+    "start": "2027-06-03",
+    "end": null,
+    "precision": "day",
+    "title": "JDSOLA (Liberal Arts) Phase 2 merit list",
+    "kind": "Merit List",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "Jyoti Dalal School of Liberal Arts (JDSOLA)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-06-03",
+    "end": null,
+    "precision": "day",
+    "title": "PDSE (Family Business) Phase 2 merit list",
+    "kind": "Merit List",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "Pravin Dalal School of Entrepreneurship & Family Business Management (PDSE&FBM)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-06-03",
+    "end": null,
+    "precision": "day",
+    "title": "SOBA (Branding & Advertising) Phase 2 merit list",
+    "kind": "Merit List",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "School of Branding and Advertising (SOBA)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-06-07",
+    "end": null,
+    "precision": "day",
+    "title": "NPAT Phase 2 result: School of Commerce counselling call letters",
+    "kind": "Result",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "Anil Surendra Modi School of Commerce (ASMSOC)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-06-08",
+    "end": null,
+    "precision": "day",
+    "title": "CIS (International Business) Phase 2 merit list",
+    "kind": "Merit List",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "NMIMS Centre for International Studies (CIS)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-06-08",
+    "end": null,
+    "precision": "day",
+    "title": "School of Economics Phase 2 merit list",
+    "kind": "Merit List",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "Sarla Anil Modi School of Economics (SAMSOE)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-06-24",
+    "end": "2027-06-30",
+    "precision": "day",
+    "title": "NPAT Phase 2 School of Commerce counselling (Mumbai campus)",
+    "kind": "Counselling",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NPAT",
+    "college": "Anil Surendra Modi School of Commerce (ASMSOC)",
+    "university": "",
+    "programs": "",
+    "note": "Off-campus round (Indore, Hyderabad, Chandigarh, Ahmedabad, Bengaluru) on 17 June 2027.",
+    "source": ""
+   }
+  ],
+  "lastDates": [
+   {
+    "start": "2026-01-28",
+    "end": "2026-05-26",
+    "precision": "day",
+    "title": "NPAT online registration, 2026-27 cycle",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NPAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Shared window for NPAT, NCET, MST and NLAT in the NMIMS 2026-27 handout.",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "start": "2026-02-09",
+    "end": "2026-05-29",
+    "precision": "day",
+    "title": "NPAT exam slot booking window, 2026-27 cycle",
+    "kind": "Exam Slot Booking",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NPAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "start": "2026-02-10",
+    "end": "2026-05-31",
+    "precision": "day",
+    "title": "NPAT computer-based exam window, 2026-27 cycle",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NPAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Candidates schedule their own slot within this window.",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "start": "2026-03-23",
+    "end": "2026-05-26",
+    "precision": "day",
+    "title": "BA Liberal Arts NPAT registration, phase 2",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NPAT",
+    "college": "Jyoti Dalal School of Liberal Arts (JDSOLA)",
+    "university": "",
+    "programs": "BA Liberal Arts",
+    "note": "",
+    "source": "https://liberalarts.nmims.edu/docs/JDSOLA-IMP-dates-2026.pdf"
+   },
+   {
+    "start": "2026-03-23",
+    "end": "2026-05-26",
+    "precision": "day",
+    "title": "CIS BBA International Business NPAT registration, phase 2",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NPAT",
+    "college": "NMIMS Centre for International Studies (CIS)",
+    "university": "",
+    "programs": "Bachelor of Business Administration - Internation Business",
+    "note": "",
+    "source": "https://cis.nmims.edu/docs/CIS-IMP-dates-2026%20-Copy.docx.pdf"
+   },
+   {
+    "start": "2026-06-01",
+    "end": null,
+    "precision": "month",
+    "title": "NPAT counselling call letter and merit list dates to be declared in first week of June, 2026-27 cycle",
+    "kind": "Counselling",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NPAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "The handbook says the dates would be declared in the first week of June 2026; it does not give the merit list date. June 2026 is shown only as the month of the announcement. A later notice merged the two phases into a single June 2026 round (npat.nmims.edu/doc/important-announcement.pdf). School sheets give 23 June 2026 for the first merit list (CIS, SOBA, JDSOLA).",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   }
+  ]
+ },
+ {
+  "slug": "ncet",
+  "name": "NCET",
+  "fullName": "NMIMS-CET (NMIMS Common Entrance Test)",
+  "body": "SVKM's NMIMS (Deemed to be University)",
+  "acceptedBy": [
+   "Mukesh Patel School of Technology Management & Engineering (MPSTME)",
+   "Shobhaben Pratapbhai Patel School of Pharmacy & Technology Management (SPPSPTM)",
+   "NMIMS Navi Mumbai Campus (Kharghar)"
+  ],
+  "mode": "online",
+  "language": "",
+  "duration": 120,
+  "questions": 120,
+  "totalMarks": 120,
+  "negative": "No",
+  "status": "Announced",
+  "skills": [
+   "Quantitative aptitude",
+   "Logical reasoning",
+   "Verbal and English"
+  ],
+  "about": "NCET (NMIMS-CET) is the NMIMS entrance test for engineering and pharmacy (B.Tech, MBA Tech, B.Pharm and B.Pharm + MBA). It has physics, chemistry, maths or biology, logical and verbal sections, held in two phases for 2027-28.",
+  "notes": "Used for: B.Tech and MBA Tech (Engineering), B.Pharm + MBA (Pharma Tech) and B.Pharm (Pharmacy).\n\n2027-28 handout: 120 questions, 120 marks, 120 minutes, no negative marking. Physics 30, Chemistry 30, Mathematics/Biology 30, Logical Intelligence 20, Verbal Reasoning 10. Based on the Class 12 PCM/PCB curriculum; pharmacy candidates choose PCM or PCB at registration.\n\nTwo phases. Phase 1: registration 30 Nov 2026 – 15 Feb 2027, exams 6, 22, 26 Mar 2027. Phase 2: registration 16 Feb – 30 Mar 2027, exams 9, 11, 14 Apr and 9, 15, 17 May 2027. Engineering call letters 15 Apr / 1 Jun; Pharmacy 15 Apr / 2 Jun. Counselling dates are on the calendar.\n\nOne main attempt + 2 retakes; best score counts. Registration fee per attempt: ₹2,000 (one school) or ₹3,000 (Engineering + Pharmacy).\n\nEligibility: B.Tech/MBA Tech – English compulsory and min. 45% in Physics, Maths and Chemistry/vocational subject, or an Engineering Diploma with 45%. Pharmacy – min. 45% in PCB or PCM with English. Maximum age 25. Branches are allotted at counselling by merit, choice and seats.",
+  "forms": [
+   {
+    "label": "NMIMS NCET (NMIMS-CET) registration",
+    "url": "https://apply.nmims.edu/"
+   }
+  ],
+  "order": 6,
+  "pattern": {
+   "All": [
+    {
+     "section": "Physics",
+     "weight": null,
+     "questions": 30,
+     "marks": 30,
+     "topics": []
+    },
+    {
+     "section": "Chemistry",
+     "weight": null,
+     "questions": 30,
+     "marks": 30,
+     "topics": []
+    },
+    {
+     "section": "Mathematics / Biology",
+     "weight": null,
+     "questions": 30,
+     "marks": 30,
+     "topics": []
+    },
+    {
+     "section": "Logical Intelligence",
+     "weight": null,
+     "questions": 20,
+     "marks": 20,
+     "topics": []
+    },
+    {
+     "section": "Verbal Reasoning",
+     "weight": null,
+     "questions": 10,
+     "marks": 10,
+     "topics": []
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "NCET website",
+    "kind": "exam-page",
+    "url": "https://ncet.nmims.edu/"
+   },
+   {
+    "label": "NMIMS UG entrance test handout 2026-27",
+    "kind": "brochure",
+    "url": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "label": "NCET syllabus (Engineering and Pharmacy, revised Dec 2023)",
+    "kind": "syllabus",
+    "url": "https://ncet.nmims.edu/doc/Syllabus_Engineering_Pharmacy_BIOLOGY_REVISED_08122023.pdf"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2026-11-30",
+    "end": "2027-02-15",
+    "precision": "day",
+    "title": "NMIMS-CET (NCET) 2027 Phase 1 online registration",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Register at apply.nmims.edu. Fee ₹2,000 for one school (Engineering or Pharmacy), ₹3,000 for both, per attempt. One main attempt + 2 retakes; best score counts. Pharmacy candidates pick PCM or PCB at registration. Source: NMIMS UG entrance handout 2027-28.",
+    "source": ""
+   },
+   {
+    "start": "2027-02-16",
+    "end": "2027-03-30",
+    "precision": "day",
+    "title": "NCET 2027 Phase 2 online registration",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-03-06",
+    "end": "2027-03-26",
+    "precision": "day",
+    "title": "NCET 2027 Phase 1 exam days (6, 22 and 26 March)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Computer-based at test centres on 6, 22 and 26 March 2027. Admit card on the dashboard one week before; carry a printed admit card + one government photo ID; reach 30 minutes early. No rescheduling.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-09",
+    "end": "2027-04-14",
+    "precision": "day",
+    "title": "NCET 2027 Phase 2 exam days (9, 11 and 14 April)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-04-15",
+    "end": null,
+    "precision": "day",
+    "title": "NCET Phase 1 result: Engineering counselling call letters",
+    "kind": "Result",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "Mukesh Patel School of Technology Management & Engineering (MPSTME)",
+    "university": "",
+    "programs": "",
+    "note": "B.Tech and MBA Tech. On the candidate dashboard.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-15",
+    "end": null,
+    "precision": "day",
+    "title": "NCET Phase 1 result: Pharmacy counselling call letters",
+    "kind": "Result",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "Shobhaben Pratapbhai Patel School of Pharmacy & Technology Management (SPPSPTM)",
+    "university": "",
+    "programs": "",
+    "note": "B.Pharm + MBA (Pharma Tech) and B.Pharm.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-26",
+    "end": null,
+    "precision": "day",
+    "title": "NCET Phase 1 counselling: B.Pharm + MBA (Mumbai campus)",
+    "kind": "Counselling",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "Shobhaben Pratapbhai Patel School of Pharmacy & Technology Management (SPPSPTM)",
+    "university": "",
+    "programs": "",
+    "note": "Off-campus round (Indore, Hyderabad, Shirpur) for B.Pharm + MBA and B.Pharm on 23 April 2027.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-27",
+    "end": null,
+    "precision": "day",
+    "title": "NCET Phase 1 counselling: B.Pharm (Mumbai campus)",
+    "kind": "Counselling",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "Shobhaben Pratapbhai Patel School of Pharmacy & Technology Management (SPPSPTM)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-04-28",
+    "end": "2027-04-29",
+    "precision": "day",
+    "title": "NCET Phase 1 Engineering counselling (Mumbai campus)",
+    "kind": "Counselling",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "Mukesh Patel School of Technology Management & Engineering (MPSTME)",
+    "university": "",
+    "programs": "",
+    "note": "Branch allotted by merit, choice and seats. Mumbai, Shirpur and Navi Mumbai seats are counselled at Mumbai. Off-campus round (Indore, Hyderabad, Chandigarh, Ahmedabad) on 24 April 2027.",
+    "source": ""
+   },
+   {
+    "start": "2027-05-09",
+    "end": "2027-05-17",
+    "precision": "day",
+    "title": "NCET 2027 Phase 2 exam days (9, 15 and 17 May)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-06-01",
+    "end": null,
+    "precision": "day",
+    "title": "NCET Phase 2 result: Engineering counselling call letters",
+    "kind": "Result",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "Mukesh Patel School of Technology Management & Engineering (MPSTME)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-06-02",
+    "end": null,
+    "precision": "day",
+    "title": "NCET Phase 2 result: Pharmacy counselling call letters",
+    "kind": "Result",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "Shobhaben Pratapbhai Patel School of Pharmacy & Technology Management (SPPSPTM)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-06-14",
+    "end": "2027-06-15",
+    "precision": "day",
+    "title": "NCET Phase 2 counselling: B.Pharm + MBA (Mumbai campus)",
+    "kind": "Counselling",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "Shobhaben Pratapbhai Patel School of Pharmacy & Technology Management (SPPSPTM)",
+    "university": "",
+    "programs": "",
+    "note": "Off-campus round (Indore, Hyderabad, Shirpur) on 11 June 2027.",
+    "source": ""
+   },
+   {
+    "start": "2027-06-14",
+    "end": "2027-06-19",
+    "precision": "day",
+    "title": "NCET Phase 2 Engineering counselling (Mumbai campus)",
+    "kind": "Counselling",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "Mukesh Patel School of Technology Management & Engineering (MPSTME)",
+    "university": "",
+    "programs": "",
+    "note": "Off-campus round (Indore, Hyderabad, Chandigarh, Ahmedabad) on 12 June 2027.",
+    "source": ""
+   },
+   {
+    "start": "2027-06-16",
+    "end": null,
+    "precision": "day",
+    "title": "NCET Phase 2 counselling: B.Pharm (Mumbai campus)",
+    "kind": "Counselling",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NCET",
+    "college": "Shobhaben Pratapbhai Patel School of Pharmacy & Technology Management (SPPSPTM)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   }
+  ],
+  "lastDates": [
+   {
+    "start": "2026-01-28",
+    "end": "2026-05-26",
+    "precision": "day",
+    "title": "NCET online registration, 2026-27 cycle",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NCET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "start": "2026-02-09",
+    "end": "2026-05-29",
+    "precision": "day",
+    "title": "NCET exam slot booking window, 2026-27 cycle",
+    "kind": "Exam Slot Booking",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NCET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "start": "2026-02-10",
+    "end": "2026-05-31",
+    "precision": "day",
+    "title": "NCET computer-based exam window, 2026-27 cycle",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NCET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "start": "2026-06-01",
+    "end": null,
+    "precision": "month",
+    "title": "NCET counselling call letter and merit list dates to be declared in first week of June, 2026-27 cycle",
+    "kind": "Counselling",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NCET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "The handbook says the dates would be declared in the first week of June 2026; it does not give the merit list date. June 2026 is shown only as the month of the announcement. A later notice merged the two phases into a single June 2026 round (npat.nmims.edu/doc/important-announcement.pdf). School sheets give 23 June 2026 for the first merit list (CIS, SOBA, JDSOLA).",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   }
+  ]
+ },
+ {
+  "slug": "nmims-mst",
+  "name": "NMIMS MST",
+  "fullName": "NMIMS Mathematical Science Test",
+  "body": "SVKM's NMIMS (Deemed to be University)",
+  "acceptedBy": [
+   "Nilkamal School of Mathematics, Applied Statistics & Analytics (NSOMASA)"
+  ],
+  "mode": "online",
+  "language": "",
+  "duration": 100,
+  "questions": 120,
+  "totalMarks": 120,
+  "negative": "No",
+  "status": "Announced",
+  "skills": [
+   "Quantitative aptitude",
+   "Logical reasoning",
+   "Verbal and English"
+  ],
+  "about": "MST is the NMIMS test for its mathematics, statistics and data science undergraduate programmes. It has quantitative, logical and verbal sections.",
+  "notes": "Used for: B.Sc Applied Mathematical Computing, B.Sc Applied Statistics & Analytics, B.Sc Data Science and the Cyber Intelligence dual degree (NSOMASA, Mumbai).\n\n2027-28 handout: 120 questions, 120 marks, 100 minutes, no negative marking. Quantitative Reasoning 60, Logical Reasoning 40, Verbal Reasoning 20.\n\nTwo phases. Phase 1: registration 30 Nov 2026 – 15 Feb 2027, exams 6, 22, 26 Mar 2027, call letters 19 Apr, counselling 30 Apr. Phase 2: registration 16 Feb – 30 Mar 2027, exams 9, 11, 14 Apr and 9, 15, 17 May 2027, call letters 31 May, counselling 9 Jun.\n\nOne main attempt + 2 retakes; best score counts. Fee ₹2,000 per attempt.\n\nEligibility: 50% aggregate in Class 12 with Maths and/or Statistics. Maximum age 25. Fees 2026-27 (per year): AMC ₹2,00,000; ASA ₹2,50,000; Data Science ₹2,50,000.",
+  "forms": [
+   {
+    "label": "NMIMS MST registration",
+    "url": "https://apply.nmims.edu/"
+   }
+  ],
+  "order": 7,
+  "pattern": {
+   "All": [
+    {
+     "section": "Quantitative Reasoning",
+     "weight": null,
+     "questions": 60,
+     "marks": 60,
+     "topics": []
+    },
+    {
+     "section": "Logical Reasoning",
+     "weight": null,
+     "questions": 40,
+     "marks": 40,
+     "topics": []
+    },
+    {
+     "section": "Verbal Reasoning",
+     "weight": null,
+     "questions": 20,
+     "marks": 20,
+     "topics": []
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "NMIMS MST website",
+    "kind": "exam-page",
+    "url": "https://mst.nmims.edu/"
+   },
+   {
+    "label": "NMIMS UG entrance test handout 2026-27",
+    "kind": "brochure",
+    "url": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "label": "NSOMASA B.Sc. admission handout 2026",
+    "kind": "brochure",
+    "url": "https://mathematics.nmims.edu/docs/School-Admission-Handout-2026-BSC%20Programs.pdf"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2026-11-30",
+    "end": "2027-02-15",
+    "precision": "day",
+    "title": "NMIMS-MST 2027 Phase 1 online registration",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NMIMS MST",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Register at apply.nmims.edu. Fee ₹2,000 per attempt. One main attempt + 2 retakes; best score counts. Source: NMIMS UG entrance handout 2027-28.",
+    "source": ""
+   },
+   {
+    "start": "2027-02-16",
+    "end": "2027-03-30",
+    "precision": "day",
+    "title": "MST 2027 Phase 2 online registration",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NMIMS MST",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-03-06",
+    "end": "2027-03-26",
+    "precision": "day",
+    "title": "MST 2027 Phase 1 exam days (6, 22 and 26 March)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NMIMS MST",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Computer-based at test centres on 6, 22 and 26 March 2027. Admit card one week before; printed admit card + government photo ID; reach 30 minutes early.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-09",
+    "end": "2027-04-14",
+    "precision": "day",
+    "title": "MST 2027 Phase 2 exam days (9, 11 and 14 April)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NMIMS MST",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-04-19",
+    "end": null,
+    "precision": "day",
+    "title": "MST Phase 1 result: NSOMASA counselling call letters",
+    "kind": "Result",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NMIMS MST",
+    "college": "Nilkamal School of Mathematics, Applied Statistics & Analytics (NSOMASA)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-04-30",
+    "end": null,
+    "precision": "day",
+    "title": "MST Phase 1 NSOMASA counselling (Mumbai campus)",
+    "kind": "Counselling",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NMIMS MST",
+    "college": "Nilkamal School of Mathematics, Applied Statistics & Analytics (NSOMASA)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-05-09",
+    "end": "2027-05-17",
+    "precision": "day",
+    "title": "MST 2027 Phase 2 exam days (9, 15 and 17 May)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NMIMS MST",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-05-31",
+    "end": null,
+    "precision": "day",
+    "title": "MST Phase 2 result: NSOMASA counselling call letters",
+    "kind": "Result",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NMIMS MST",
+    "college": "Nilkamal School of Mathematics, Applied Statistics & Analytics (NSOMASA)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-06-09",
+    "end": null,
+    "precision": "day",
+    "title": "MST Phase 2 NSOMASA counselling (Mumbai campus)",
+    "kind": "Counselling",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NMIMS MST",
+    "college": "Nilkamal School of Mathematics, Applied Statistics & Analytics (NSOMASA)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   }
+  ],
+  "lastDates": [
+   {
+    "start": "2026-01-28",
+    "end": "2026-05-26",
+    "precision": "day",
+    "title": "NMIMS-MST online registration, 2026-27 cycle",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NMIMS MST",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Shared window for NPAT, NCET, MST and NLAT in the NMIMS 2026-27 handout.",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "start": "2026-02-09",
+    "end": "2026-05-29",
+    "precision": "day",
+    "title": "NMIMS-MST exam slot booking window, 2026-27 cycle",
+    "kind": "Exam Slot Booking",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NMIMS MST",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "start": "2026-02-10",
+    "end": "2026-05-31",
+    "precision": "day",
+    "title": "NMIMS-MST computer-based exam window, 2026-27 cycle",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NMIMS MST",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Candidates schedule their own slot within this window.",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "start": "2026-06-01",
+    "end": null,
+    "precision": "month",
+    "title": "NMIMS-MST counselling call letter and merit list dates to be declared in first week of June, 2026-27 cycle",
+    "kind": "Counselling",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NMIMS MST",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "The handbook says the dates would be declared in the first week of June 2026; it does not give the merit list date. June 2026 is shown only as the month of the announcement. A later notice merged the two phases into a single June 2026 round (npat.nmims.edu/doc/important-announcement.pdf). School sheets give 23 June 2026 for the first merit list (CIS, SOBA, JDSOLA).",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   }
+  ]
+ },
+ {
+  "slug": "nlat",
+  "name": "NLAT",
+  "fullName": "NMIMS Law Admission Test (NMIMS-LAT)",
+  "body": "SVKM's NMIMS (Deemed to be University)",
+  "acceptedBy": [
+   "Kirit P. Mehta School of Law (KPMSOL)",
+   "NMIMS Navi Mumbai Campus (Kharghar)"
+  ],
+  "mode": "online",
+  "language": "",
+  "duration": 120,
+  "questions": 150,
+  "totalMarks": 150,
+  "negative": "No",
+  "status": "Announced",
+  "skills": [
+   "Verbal and English",
+   "General knowledge",
+   "Quantitative aptitude",
+   "Logical reasoning",
+   "Legal aptitude"
+  ],
+  "about": "NLAT is the NMIMS entrance test for its five-year integrated law degrees. It has five 30-question sections, including legal reasoning and general knowledge.",
+  "notes": "Used for: BA LL.B. (Hons.) and BBA LL.B. (Hons.), five-year programmes, on all NMIMS campuses.\n\n2027-28 handout: 150 questions, 150 marks, 120 minutes, no negative marking. Verbal Reasoning 30, General Knowledge 30, Quantitative Reasoning 30, Logical Reasoning 30, Legal Reasoning 30.\n\nTwo phases. Phase 1: registration 30 Nov 2026 – 15 Feb 2027, exams 6, 22, 26 Mar 2027, call letters 20 Apr, Mumbai counselling 28–29 Apr. Phase 2: registration 16 Feb – 30 Mar 2027, exams 9, 11, 14 Apr and 9, 15, 17 May 2027, call letters 4 Jun, Mumbai counselling 21–23 Jun.\n\nOne main attempt + 2 retakes; best score counts. Fee ₹2,000 per attempt.\n\nEligibility: 50% aggregate in Class 12 (lowered from 60% in 2026). Candidates over 25 can apply for law only through NLAT.",
+  "forms": [
+   {
+    "label": "NMIMS NLAT (NMIMS-LAT) registration",
+    "url": "https://apply.nmims.edu/"
+   }
+  ],
+  "order": 8,
+  "pattern": {
+   "All": [
+    {
+     "section": "Verbal Reasoning",
+     "weight": null,
+     "questions": 30,
+     "marks": 30,
+     "topics": []
+    },
+    {
+     "section": "General Knowledge",
+     "weight": null,
+     "questions": 30,
+     "marks": 30,
+     "topics": []
+    },
+    {
+     "section": "Quantitative Reasoning",
+     "weight": null,
+     "questions": 30,
+     "marks": 30,
+     "topics": []
+    },
+    {
+     "section": "Logical Reasoning",
+     "weight": null,
+     "questions": 30,
+     "marks": 30,
+     "topics": []
+    },
+    {
+     "section": "Legal Reasoning",
+     "weight": null,
+     "questions": 30,
+     "marks": 30,
+     "topics": []
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "NLAT website",
+    "kind": "exam-page",
+    "url": "https://nlat.nmims.edu/"
+   },
+   {
+    "label": "NMIMS UG entrance test handout 2026-27",
+    "kind": "brochure",
+    "url": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2026-11-30",
+    "end": "2027-02-15",
+    "precision": "day",
+    "title": "NMIMS-LAT (NLAT) 2027 Phase 1 online registration",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NLAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Register at apply.nmims.edu. Fee ₹2,000 per attempt. One main attempt + 2 retakes; best score counts. Source: NMIMS UG entrance handout 2027-28.",
+    "source": ""
+   },
+   {
+    "start": "2027-02-16",
+    "end": "2027-03-30",
+    "precision": "day",
+    "title": "NLAT 2027 Phase 2 online registration",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NLAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-03-06",
+    "end": "2027-03-26",
+    "precision": "day",
+    "title": "NLAT 2027 Phase 1 exam days (6, 22 and 26 March)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NLAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Computer-based at test centres on 6, 22 and 26 March 2027. Admit card one week before; printed admit card + government photo ID; reach 30 minutes early.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-09",
+    "end": "2027-04-14",
+    "precision": "day",
+    "title": "NLAT 2027 Phase 2 exam days (9, 11 and 14 April)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NLAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-04-20",
+    "end": null,
+    "precision": "day",
+    "title": "NLAT Phase 1 result: Law counselling call letters",
+    "kind": "Result",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NLAT",
+    "college": "Kirit P. Mehta School of Law (KPMSOL)",
+    "university": "",
+    "programs": "",
+    "note": "BA LL.B. (Hons.) and BBA LL.B. (Hons.), all campuses.",
+    "source": ""
+   },
+   {
+    "start": "2027-04-28",
+    "end": "2027-04-29",
+    "precision": "day",
+    "title": "NLAT Phase 1 Law counselling (Mumbai campus)",
+    "kind": "Counselling",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NLAT",
+    "college": "Kirit P. Mehta School of Law (KPMSOL)",
+    "university": "",
+    "programs": "",
+    "note": "Mumbai and Navi Mumbai seats counselled at Mumbai. Off-campus round (Indore, Hyderabad, Chandigarh, Ahmedabad, Bengaluru) on 26 April 2027.",
+    "source": ""
+   },
+   {
+    "start": "2027-05-09",
+    "end": "2027-05-17",
+    "precision": "day",
+    "title": "NLAT 2027 Phase 2 exam days (9, 15 and 17 May)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NLAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-06-04",
+    "end": null,
+    "precision": "day",
+    "title": "NLAT Phase 2 result: Law counselling call letters",
+    "kind": "Result",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NLAT",
+    "college": "Kirit P. Mehta School of Law (KPMSOL)",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2027-06-21",
+    "end": "2027-06-23",
+    "precision": "day",
+    "title": "NLAT Phase 2 Law counselling (Mumbai campus)",
+    "kind": "Counselling",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NLAT",
+    "college": "Kirit P. Mehta School of Law (KPMSOL)",
+    "university": "",
+    "programs": "",
+    "note": "Off-campus round (Indore, Hyderabad, Chandigarh, Ahmedabad, Bengaluru) on 14 June 2027.",
+    "source": ""
+   }
+  ],
+  "lastDates": [
+   {
+    "start": "2026-01-28",
+    "end": "2026-05-26",
+    "precision": "day",
+    "title": "NLAT online registration, 2026-27 cycle",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NLAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Shared window for NPAT, NCET, MST and NLAT in the NMIMS 2026-27 handout.",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "start": "2026-02-09",
+    "end": "2026-05-29",
+    "precision": "day",
+    "title": "NLAT exam slot booking window, 2026-27 cycle",
+    "kind": "Exam Slot Booking",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NLAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "start": "2026-02-10",
+    "end": "2026-05-31",
+    "precision": "day",
+    "title": "NLAT computer-based exam window, 2026-27 cycle",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NLAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Candidates schedule their own slot within this window.",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   },
+   {
+    "start": "2026-06-01",
+    "end": null,
+    "precision": "month",
+    "title": "NLAT counselling call letter and merit list dates to be declared in first week of June, 2026-27 cycle",
+    "kind": "Counselling",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "NLAT",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "The handbook says the dates would be declared in the first week of June 2026; it does not give the merit list date. June 2026 is shown only as the month of the announcement. A later notice merged the two phases into a single June 2026 round (npat.nmims.edu/doc/important-announcement.pdf). School sheets give 23 June 2026 for the first merit list (CIS, SOBA, JDSOLA).",
+    "source": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+   }
+  ]
+ },
+ {
+  "slug": "jdsola-applied-psychology-entrance-test",
+  "name": "JDSOLA Applied Psychology Entrance Test",
+  "fullName": "NMIMS JDSOLA B.Sc. Applied Psychology entrance (aptitude) test; workbook label 'Written Test'",
+  "body": "SVKM's NMIMS, Jyoti Dalal School of Liberal Arts",
+  "acceptedBy": [
+   "Jyoti Dalal School of Liberal Arts (JDSOLA)"
+  ],
+  "mode": "online",
+  "language": "",
+  "duration": 60,
+  "questions": 50,
+  "totalMarks": 50,
+  "negative": "No",
+  "status": "Unknown",
+  "skills": [
+   "Verbal and English",
+   "General knowledge",
+   "Current affairs",
+   "Logical reasoning"
+  ],
+  "about": "This is the entrance test for the B.Sc. Applied Psychology at NMIMS JDSOLA. It is an online multiple-choice test covering English, awareness, reasoning and basic psychology.",
+  "notes": "Used for: B.Sc. Applied Psychology (Mumbai campus)\n\nThe workbook calls this a 'Written Test'. The official 2026 handout describes an online multiple-choice entrance test: 50 questions, 1 mark each, 60 minutes, simple calculator allowed, merit list based on the test. Section-wise marks are not published. This is separate from NPAT (JDSOLA's BA Liberal Arts uses NPAT).\n\nOnly the Batch 2026 handout and dates were opened. No 2027-28 notice seen.",
+  "forms": [],
+  "order": 9,
+  "pattern": {
+   "All": [
+    {
+     "section": "English Language",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "General Awareness",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": [
+      "Current affairs (national and international)",
+      "Social, economic and political news",
+      "Who's who",
+      "Sports",
+      "Books and authors",
+      "Awards and honours",
+      "Inventions and discoveries",
+      "Popular abbreviations",
+      "Important dates",
+      "National and international organisations"
+     ]
+    },
+    {
+     "section": "Reasoning Skills",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Social Awareness",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Basics of Psychology",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": [
+      "Historical background and methods",
+      "Sensation, perception, emotion, motivation, personality, intelligence",
+      "Conditioning, learning, memory, thinking",
+      "Group behaviour, leadership, attitudes",
+      "Human development",
+      "Psychopathology and classification of disorders",
+      "Applications of psychology",
+      "Statistics: frequency distribution, central tendency, variability, correlation"
+     ]
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "B.Sc. Applied Psychology handout 2026",
+    "kind": "brochure",
+    "url": "https://liberalarts.nmims.edu/docs/Handout_BSc-Applied_Psychology_2026-sf.pdf"
+   },
+   {
+    "label": "B.Sc. Applied Psychology important dates 2026",
+    "kind": "notice",
+    "url": "https://liberalarts.nmims.edu/docs/Imp_dates_BSc_Applied_Psychology_2026.pdf"
+   }
+  ],
+  "lastDates": [
+   {
+    "start": "2026-02-20",
+    "end": "2026-05-31",
+    "precision": "day",
+    "title": "B.Sc. Applied Psychology online registration (Batch 2026)",
+    "kind": "Exam Registration",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "JDSOLA Applied Psychology Entrance Test",
+    "college": "",
+    "university": "",
+    "programs": "BSc Applied Psychology",
+    "note": "",
+    "source": "https://liberalarts.nmims.edu/docs/Imp_dates_BSc_Applied_Psychology_2026.pdf"
+   },
+   {
+    "start": "2026-06-04",
+    "end": null,
+    "precision": "day",
+    "title": "B.Sc. Applied Psychology entrance test (Batch 2026)",
+    "kind": "Exam Date",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "JDSOLA Applied Psychology Entrance Test",
+    "college": "",
+    "university": "",
+    "programs": "BSc Applied Psychology",
+    "note": "",
+    "source": "https://liberalarts.nmims.edu/docs/Imp_dates_BSc_Applied_Psychology_2026.pdf"
+   },
+   {
+    "start": "2026-06-12",
+    "end": null,
+    "precision": "day",
+    "title": "B.Sc. Applied Psychology first merit list (Batch 2026)",
+    "kind": "Merit List",
+    "cycle": "2026-27",
+    "status": "Last Year",
+    "exam": "JDSOLA Applied Psychology Entrance Test",
+    "college": "",
+    "university": "",
+    "programs": "BSc Applied Psychology",
+    "note": "",
+    "source": "https://liberalarts.nmims.edu/docs/Imp_dates_BSc_Applied_Psychology_2026.pdf"
+   }
+  ],
+  "dates": []
+ },
+ {
+  "slug": "atlas-bat",
+  "name": "Atlas BAT",
+  "fullName": "ATLAS Business Aptitude Test (BBA)",
+  "body": "Atlas SkillTech University (ISME School of Management & Entrepreneurship)",
+  "acceptedBy": [
+   "ISME School of Management & Entrepreneurship"
+  ],
+  "mode": "online",
+  "language": "",
+  "duration": 100,
+  "questions": 52,
+  "totalMarks": 70,
+  "negative": "Not stated",
+  "status": "Announced",
+  "skills": [
+   "Verbal and English",
+   "Logical reasoning",
+   "Quantitative aptitude"
+  ],
+  "about": "The ATLAS Business Aptitude Test is the first selection step for Atlas ISME's BBA. It tests English, business communication, reasoning and quant, plus AI-scored speaking and writing tasks.",
+  "notes": "Used for: BBA / BBA (Hons.) at Atlas ISME\n\nSections, marks and the 100-minute duration match the official BBA sample paper and the workbook. Totals (52 questions, 70 marks) are the sum of the section figures. The ISME page describes the BAT as an online MCQ test; speaking and writing are AI-evaluated. The Collaborative Accelerator is a separate group business-case exercise needing no preparation; the Personal Interview is based on the candidate's SOP and knowledge of current global affairs. This record is for BBA only: BSc (Hons.) Finance uses the 90-minute Online Aptitude Test (atlas-oat).\n\nThe official admissions page states 'Apply for July 2027 Intake' with a Cycle 1 calendar (applications from 11 Sep 2026).",
+  "forms": [],
+  "order": 10,
+  "pattern": {
+   "All": [
+    {
+     "section": "English Language",
+     "weight": null,
+     "questions": 15,
+     "marks": 15,
+     "topics": []
+    },
+    {
+     "section": "Business Communication",
+     "weight": null,
+     "questions": 11,
+     "marks": 11,
+     "topics": []
+    },
+    {
+     "section": "Logical Reasoning",
+     "weight": null,
+     "questions": 9,
+     "marks": 9,
+     "topics": []
+    },
+    {
+     "section": "Quantitative Aptitude",
+     "weight": null,
+     "questions": 15,
+     "marks": 15,
+     "topics": []
+    },
+    {
+     "section": "AI-evaluation: Speaking",
+     "weight": null,
+     "questions": 1,
+     "marks": 10,
+     "topics": []
+    },
+    {
+     "section": "AI-evaluation: Writing",
+     "weight": null,
+     "questions": 1,
+     "marks": 10,
+     "topics": []
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "ISME BBA admissions page (July 2027 intake)",
+    "kind": "exam-page",
+    "url": "https://atlasuniversity.edu.in/schools/isme/admissions/undergraduate/admissions-bba-bachelor-of-business-administration"
+   },
+   {
+    "label": "ATLAS Business Aptitude Test sample paper (BBA)",
+    "kind": "sample-paper",
+    "url": "https://atlasuniversity.edu.in/schools/isme/assets/images/admissions/undergraduate/admissions-bba-bachelor-of-business-administration/atlas-business-aptitude-test-sample-paper-bba.pdf"
+   },
+   {
+    "label": "Collaborative Accelerator guide",
+    "kind": "sample-paper",
+    "url": "https://cdn.prod.website-files.com/6846c77f346415bfcbb813b6/691b2803e028b8f3e91e86fe_ATLAS-ISME-Collaborative-Accelerator.pdf"
+   },
+   {
+    "label": "Personal Interview guide (ISME)",
+    "kind": "sample-paper",
+    "url": "https://cdn.prod.website-files.com/6846c77f346415bfcbb813b6/691b278a8e834de9615cf74e_ATLAS-ISME-Personal-Interview.pdf"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2026-09-11",
+    "end": "2026-11-18",
+    "precision": "day",
+    "title": "Business Aptitude Test (BAT) window",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "Atlas BAT",
+    "college": "ISME School of Management & Entrepreneurship",
+    "university": "",
+    "programs": "BBA / BBA (Hons.)",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2026-09-11",
+    "end": "2026-11-27",
+    "precision": "day",
+    "title": "Business Aptitude Test and interview window",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "Atlas BAT",
+    "college": "ISME School of Management & Entrepreneurship",
+    "university": "",
+    "programs": "BSc (Hons.) Finance",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2026-09-11",
+    "end": "2027-01-06",
+    "precision": "day",
+    "title": "Business Aptitude Test window (Cycle 2)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "Atlas BAT",
+    "college": "ISME School of Management & Entrepreneurship",
+    "university": "",
+    "programs": "BBA / BBA (Hons.)",
+    "note": "Cycle 2 for the July 2027 intake. On-campus Collaborative Accelerator 10 Jan 2027 (11 AM); online for outstation students 13 Jan 2027 (3 PM).",
+    "source": "https://atlasuniversity.edu.in/admissions/ug-admissions"
+   },
+   {
+    "start": "2026-09-11",
+    "end": "2027-01-13",
+    "precision": "day",
+    "title": "Business Aptitude Test and interview window (Cycle 2)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "Atlas BAT",
+    "college": "ISME School of Management & Entrepreneurship",
+    "university": "",
+    "programs": "BSc (Hons.) Finance",
+    "note": "Cycle 2 for the July 2027 intake.",
+    "source": "https://atlasuniversity.edu.in/admissions/ug-admissions"
+   }
+  ],
+  "lastDates": []
+ },
+ {
+  "slug": "atlas-online-aptitude-test-bsc",
+  "name": "Atlas Online Aptitude Test (BSc)",
+  "fullName": "ATLAS Online Aptitude Test for B.Sc. (Hons.) Finance",
+  "body": "Atlas SkillTech University (ISME School of Management & Entrepreneurship)",
+  "acceptedBy": [
+   "ISME School of Management & Entrepreneurship"
+  ],
+  "mode": "online",
+  "language": "",
+  "duration": 90,
+  "questions": 50,
+  "totalMarks": 100,
+  "negative": "Not stated",
+  "status": "Announced",
+  "skills": [
+   "Quantitative aptitude",
+   "Logical reasoning",
+   "Verbal and English"
+  ],
+  "about": "This is the online aptitude test for Atlas ISME's B.Sc. (Hons.) Finance, followed by an interview. It has quantitative, verbal and logical sections.",
+  "notes": "Used for: B.Sc. (Hons.) Finance at Atlas ISME\n\nFrom the official B.Sc. sample paper (90-minute test, three sections, multiple choice). Totals are sums of the section figures. The Atlas calendar for this programme labels the step 'Business Aptitude Test & Interview' and the BSc page lists 'Online Aptitude Test' as the step, while the workbook (Colleges!G20) copies the BBA six-section BAT text. Followed by an online interview.\n\nThe official admissions page states 'Apply for July 2027 Intake' with a Cycle 1 calendar (applications from 11 Sep 2026).",
+  "forms": [],
+  "order": 11,
+  "pattern": {
+   "All": [
+    {
+     "section": "Numerical Ability & Quantitative Aptitude",
+     "weight": null,
+     "questions": 25,
+     "marks": 50,
+     "topics": []
+    },
+    {
+     "section": "Verbal Reasoning",
+     "weight": null,
+     "questions": 10,
+     "marks": 20,
+     "topics": []
+    },
+    {
+     "section": "Logical Reasoning",
+     "weight": null,
+     "questions": 15,
+     "marks": 30,
+     "topics": []
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "ISME B.Sc. admissions page (July 2027 intake)",
+    "kind": "exam-page",
+    "url": "https://atlasuniversity.edu.in/schools/isme/admissions/undergraduate/bsc-admissions"
+   },
+   {
+    "label": "ATLAS Online Aptitude Test sample paper (B.Sc.)",
+    "kind": "sample-paper",
+    "url": "https://atlasuniversity.edu.in/schools/isme/assets/images/admissions/undergraduate/bsc-admissions/atlas-online-aptitude-test-sample-paper-b-sc.pdf"
+   }
+  ],
+  "dates": [],
+  "lastDates": []
+ },
+ {
+  "slug": "ugdx-challenge",
+  "name": "uGDX Challenge",
+  "fullName": "Atlas uGDX Challenge (aptitude test; workbook raw label: Technical Aptitude Test)",
+  "body": "Atlas SkillTech University (uGDX)",
+  "acceptedBy": [
+   "uGDX School of Technology"
+  ],
+  "mode": "",
+  "language": "",
+  "duration": null,
+  "questions": 50,
+  "totalMarks": 100,
+  "negative": "Not stated",
+  "status": "Announced",
+  "skills": [
+   "Quantitative aptitude",
+   "Logical reasoning",
+   "Verbal and English"
+  ],
+  "about": "The uGDX Challenge is the aptitude step for Atlas's B.Tech at uGDX, followed by a personal interview. The workbook lists quantitative, verbal and logical sections.",
+  "notes": "Used for: B.Tech at Atlas uGDX\n\nSections and totals (derived sums) are workbook-only (Colleges!G21). The official uGDX page names only the 'uGDX Challenge' and a personal interview and gives no sections, marks, duration or mode. The workbook's sections equal the official 90-minute B.Sc. Online Aptitude Test, but it is not stated that the uGDX Challenge uses that paper, so duration and mode are left empty.\n\nThe official admissions page states 'Apply for July 2027 Intake' with a Cycle 1 calendar (applications from 11 Sep 2026).",
+  "forms": [],
+  "order": 12,
+  "pattern": {
+   "All": [
+    {
+     "section": "Numerical Ability & Quantitative Aptitude",
+     "weight": null,
+     "questions": 25,
+     "marks": 50,
+     "topics": []
+    },
+    {
+     "section": "Verbal Reasoning",
+     "weight": null,
+     "questions": 10,
+     "marks": 20,
+     "topics": []
+    },
+    {
+     "section": "Logical Reasoning",
+     "weight": null,
+     "questions": 15,
+     "marks": 30,
+     "topics": []
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "uGDX admissions page (July 2027 intake)",
+    "kind": "exam-page",
+    "url": "https://atlasuniversity.edu.in/schools/ugdx/admissions/ugdx-admissions"
+   },
+   {
+    "label": "ATLAS Online Aptitude Test sample paper (B.Sc., same section marks; programme differs)",
+    "kind": "sample-paper",
+    "url": "https://atlasuniversity.edu.in/schools/isme/assets/images/admissions/undergraduate/bsc-admissions/atlas-online-aptitude-test-sample-paper-b-sc.pdf"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2026-09-11",
+    "end": "2026-11-05",
+    "precision": "day",
+    "title": "Cycle 1: Technical Aptitude Test window",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "uGDX Challenge",
+    "college": "ISDI School of Design & Innovation",
+    "university": "",
+    "programs": "B.Tech (Design Engineering ), B.Tech (AI Integrated Design)",
+    "note": "Window dates come from the workbook only. The official admissions page shows this test as 'Closed' without dates, so the dates are not confirmed. As of 2026-11-10 the window is over either way.",
+    "source": ""
+   },
+   {
+    "start": "2026-11-06",
+    "end": "2026-12-15",
+    "precision": "day",
+    "title": "ISDI B.Tech Technical Aptitude Test window (Cycle 2)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "uGDX Challenge",
+    "college": "ISDI School of Design & Innovation",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": "https://atlasuniversity.edu.in/schools/isdi/admissions/undergraduate/b-tech"
+   }
+  ],
+  "lastDates": []
+ },
+ {
+  "slug": "atlas-lat",
+  "name": "Atlas LAT",
+  "fullName": "ATLAS Law Aptitude Test",
+  "body": "Atlas SkillTech University (School of Law)",
+  "acceptedBy": [
+   "ATLAS School of Law"
+  ],
+  "mode": "",
+  "language": "",
+  "duration": null,
+  "questions": null,
+  "totalMarks": null,
+  "negative": "Not stated",
+  "status": "Announced",
+  "skills": [
+   "Verbal and English",
+   "Current affairs",
+   "General knowledge",
+   "Legal aptitude",
+   "Logical reasoning",
+   "Quantitative aptitude"
+  ],
+  "about": "The ATLAS Law Aptitude Test is the first selection step for Atlas School of Law's BBA LL.B., followed by a personal interview. It covers language, awareness, legal and logical reasoning and quantitative techniques.",
+  "notes": "Used for: BBA LL.B. (five-year) at Atlas School of Law\n\nThe six areas are listed in the workbook (Colleges!G22) and the official law admissions page gives the same names. No weights, question counts, duration, mode or marking are published on the page. Shortlisted candidates are invited to a personal interview.\n\nThe official admissions page states 'Apply for July 2027 Intake' with a Cycle 1 calendar (applications from 11 Sep 2026).",
+  "forms": [],
+  "order": 13,
+  "pattern": {
+   "All": [
+    {
+     "section": "English language",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Current affairs",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "General knowledge",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Legal reasoning",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Logical reasoning",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    },
+    {
+     "section": "Quantitative techniques",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": []
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "Atlas School of Law admissions page (July 2027 intake)",
+    "kind": "exam-page",
+    "url": "https://atlasuniversity.edu.in/schools/law/law-admissions"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2026-09-11",
+    "end": "2026-11-14",
+    "precision": "day",
+    "title": "ATLAS Law Aptitude Test window",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "Atlas LAT",
+    "college": "ATLAS School of Law",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": ""
+   },
+   {
+    "start": "2026-09-11",
+    "end": "2027-01-09",
+    "precision": "day",
+    "title": "ATLAS Law Aptitude Test window (Cycle 2)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "Atlas LAT",
+    "college": "ATLAS School of Law",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": "https://atlasuniversity.edu.in/schools/law/law-admissions"
+   }
+  ],
+  "lastDates": []
+ },
+ {
+  "slug": "isdi-dat",
+  "name": "ISDI DAT",
+  "fullName": "ISDI Design Aptitude Test with portfolio review (B.Des)",
+  "body": "ISDI School of Design & Innovation, Atlas SkillTech University",
+  "acceptedBy": [
+   "ISDI School of Design & Innovation"
+  ],
+  "mode": "",
+  "language": "",
+  "duration": null,
+  "questions": null,
+  "totalMarks": null,
+  "negative": "Not stated",
+  "status": "Announced",
+  "skills": [
+   "Creative aptitude",
+   "Logical reasoning",
+   "Verbal and English"
+  ],
+  "about": "The ISDI B.Des selection combines a design aptitude test, a portfolio or design project, and a personal interview. The workbook lists design, creative, visual and reasoning areas.",
+  "notes": "Used for: BDes programmes at ISDI. The ISDI B.Tech programmes use a 'Technical Aptitude Test' per the official B.Tech page.\n\nOfficial B.Des page: steps are application form, Design Aptitude Test, portfolio review, personal interview and final selection; the FAQ says applicants take the 'ISDI Challenge', which assesses creativity, aptitude and design thinking. Mode, duration, marks, the topic areas above (five are marked 'Suggested' in the workbook), the 8 to 10 piece portfolio rule, the three ISDI Design Project themes (One World, Tracing Nature, Translating Tomorrow) and the 500-word essay are workbook-only (Colleges!G23, G24); none appears on an official page opened. The workbook phrase 'IDSI Challenge' is read as 'ISDI Challenge'.\n\nThe official admissions page states 'Apply for July 2027 Intake' with a Cycle 1 calendar (applications from 11 Sep 2026).",
+  "forms": [],
+  "order": 14,
+  "pattern": {
+   "All": [
+    {
+     "section": "Design Aptitude",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": [
+      "Design thinking",
+      "Problem solving",
+      "Design principles",
+      "Visual communication"
+     ]
+    },
+    {
+     "section": "Creative Thinking",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": [
+      "Idea generation",
+      "Originality",
+      "Creative problem solving",
+      "Concept development"
+     ]
+    },
+    {
+     "section": "Visual Reasoning",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": [
+      "Shapes",
+      "Patterns",
+      "Spatial relationships",
+      "Visual sequences"
+     ]
+    },
+    {
+     "section": "Observation",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": [
+      "Visual details",
+      "Proportions",
+      "Everyday design problems"
+     ]
+    },
+    {
+     "section": "Logical & Analytical Reasoning",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": [
+      "Patterns",
+      "Analogies",
+      "Deductions",
+      "Analytical problems"
+     ]
+    },
+    {
+     "section": "Communication Skills",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": [
+      "English comprehension",
+      "Written expression",
+      "Explaining ideas"
+     ]
+    },
+    {
+     "section": "Design Awareness",
+     "weight": null,
+     "questions": null,
+     "marks": null,
+     "topics": [
+      "Design trends",
+      "Famous designers",
+      "Products",
+      "Architecture and visual culture"
+     ]
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "ISDI B.Des admissions page (July 2027 intake)",
+    "kind": "exam-page",
+    "url": "https://atlasuniversity.edu.in/schools/isdi/admissions/undergraduate/b-des"
+   },
+   {
+    "label": "ISDI B.Tech admissions page (Technical Aptitude Test)",
+    "kind": "exam-page",
+    "url": "https://atlasuniversity.edu.in/schools/isdi/admissions/undergraduate/b-tech"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2026-09-11",
+    "end": "2026-11-05",
+    "precision": "day",
+    "title": "Cycle 1: Design Aptitude Test and portfolio window",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "ISDI DAT",
+    "college": "ISDI School of Design & Innovation",
+    "university": "",
+    "programs": "BDes Fashion Communication & Styling, BDes Product Design, BDes Strategic Design & Management, BDes Animation & VFX, BDes Fashion Design, BDes Communication Design, BDes Interior Design",
+    "note": "Window dates come from the workbook only. The official admissions page shows this test as 'Closed' without dates, so the dates are not confirmed. As of 2026-11-10 the window is over either way.",
+    "source": ""
+   },
+   {
+    "start": "2026-11-06",
+    "end": "2026-12-15",
+    "precision": "day",
+    "title": "B.Des Design Aptitude Test & portfolio window (Cycle 2)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "ISDI DAT",
+    "college": "ISDI School of Design & Innovation",
+    "university": "",
+    "programs": "",
+    "note": "",
+    "source": "https://atlasuniversity.edu.in/schools/isdi/admissions/undergraduate/b-des"
+   }
+  ],
+  "lastDates": []
+ },
+ {
+  "slug": "mah-ll-b-5-yr-cet",
+  "name": "MAH-LL.B. 5-Yr CET",
+  "fullName": "Maharashtra Common Entrance Test for 5-year LL.B.",
+  "body": "State Common Entrance Test Cell, Government of Maharashtra",
+  "acceptedBy": [
+   "Government Law College, Mumbai",
+   "SVKM's Pravin Gandhi College of Law"
+  ],
+  "mode": "online",
+  "language": "English and Marathi",
+  "duration": 120,
+  "questions": 120,
+  "totalMarks": 120,
+  "negative": "No",
+  "status": "Unknown",
+  "skills": [
+   "Legal aptitude",
+   "General knowledge",
+   "Current affairs",
+   "Logical reasoning",
+   "Verbal and English",
+   "Quantitative aptitude"
+  ],
+  "about": "State CET for 5-year integrated law (BA LL.B.) seats in Maharashtra. Seats are filled through State CET Cell CAP rounds.",
+  "notes": "2027 (tentative): two attempts – attempt 1 on 28–29 Mar 2027 (compulsory) and an optional attempt 2 on 24 May 2027; the better score counts. This is much earlier than 2026 (8 May), so start law prep now. Registration expected January 2027 on cetcell.mahacet.org.\n\n2026 cycle: exam held 8 May 2026 (online); CAP Round I schedule issued 14 Aug 2026. Eligibility: 45% in Class 12 (40% SC/ST, 42% OBC/VJNT/SBC, Maharashtra).",
+  "forms": [],
+  "order": 15,
+  "pattern": {
+   "All": [
+    {
+     "section": "Legal Aptitude & Legal Reasoning",
+     "weight": null,
+     "questions": 32,
+     "marks": 32,
+     "topics": []
+    },
+    {
+     "section": "General Knowledge with Current Affairs",
+     "weight": null,
+     "questions": 24,
+     "marks": 24,
+     "topics": []
+    },
+    {
+     "section": "Logical & Analytical Reasoning",
+     "weight": null,
+     "questions": 32,
+     "marks": 32,
+     "topics": []
+    },
+    {
+     "section": "English",
+     "weight": null,
+     "questions": 24,
+     "marks": 24,
+     "topics": []
+    },
+    {
+     "section": "Mathematical Aptitude",
+     "weight": null,
+     "questions": 8,
+     "marks": 8,
+     "topics": []
+    }
+   ]
+  },
+  "links": [
+   {
+    "label": "State CET Cell website",
+    "kind": "exam-page",
+    "url": "https://cetcell.mahacet.org/"
+   },
+   {
+    "label": "Syllabus and marking scheme",
+    "kind": "syllabus",
+    "url": "https://cetcell.mahacet.org/syllabus-and-marking-scheme/"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2027-01-01",
+    "end": null,
+    "precision": "month",
+    "title": "MAH-LL.B. 5-Yr CET 2027 registration",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "MAH-LL.B. 5-Yr CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Expected in January 2027. Not announced yet – watch cetcell.mahacet.org.",
+    "source": "https://cetcell.mahacet.org/"
+   },
+   {
+    "start": "2027-03-28",
+    "end": "2027-03-29",
+    "precision": "day",
+    "title": "MAH-LL.B. 5-Yr CET 2027 attempt 1 (compulsory)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "MAH-LL.B. 5-Yr CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Much earlier than 2026 (8 May). Attempt 1 is compulsory; attempt 2 on 24 May is optional and the better percentile counts. CET Cell tentative 2027 schedule (16 Nov 2026).",
+    "source": "https://cetcell.mahacet.org/"
+   },
+   {
+    "start": "2027-05-24",
+    "end": null,
+    "precision": "day",
+    "title": "MAH-LL.B. 5-Yr CET 2027 attempt 2 (optional)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "MAH-LL.B. 5-Yr CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Only for students who wrote attempt 1. Better percentile counts. CET Cell tentative 2027 schedule (16 Nov 2026).",
+    "source": "https://cetcell.mahacet.org/"
+   }
+  ],
+  "lastDates": []
+ },
+ {
+  "slug": "mah-ll-b-3-yr-cet",
+  "name": "MAH-LL.B. 3-Yr CET",
+  "fullName": "Maharashtra Common Entrance Test for 3-year LL.B.",
+  "body": "State Common Entrance Test Cell, Government of Maharashtra",
+  "acceptedBy": [
+   "Government Law College, Mumbai",
+   "SVKM's Jitendra Chauhan College of Law"
+  ],
+  "mode": "",
+  "language": "",
+  "duration": null,
+  "questions": null,
+  "totalMarks": null,
+  "negative": "Not stated",
+  "status": "Unknown",
+  "skills": [],
+  "about": "State CET for the 3-year LL.B., open only to graduates. Not for Class 12 students.",
+  "notes": "",
+  "forms": [],
+  "order": 16,
+  "links": [
+   {
+    "label": "State CET Cell website",
+    "kind": "exam-page",
+    "url": "https://cetcell.mahacet.org/"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2027-01-01",
+    "end": null,
+    "precision": "month",
+    "title": "MAH-LL.B. 3-Yr CET 2027 registration (expected)",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "MAH-LL.B. 3-Yr CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Expected in January 2027. Not announced yet – watch cetcell.mahacet.org. Graduates only.",
+    "source": ""
+   },
+   {
+    "start": "2027-05-04",
+    "end": "2027-05-05",
+    "precision": "day",
+    "title": "MAH-LL.B. 3-Yr CET 2027",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Tentative",
+    "exam": "MAH-LL.B. 3-Yr CET",
+    "college": "",
+    "university": "",
+    "programs": "",
+    "note": "Single attempt. For graduates only. CET Cell tentative 2027 schedule (16 Nov 2026).",
+    "source": "https://cetcell.mahacet.org/"
+   }
+  ],
+  "pattern": {},
+  "lastDates": []
+ },
+ {
+  "slug": "niftee",
+  "name": "NIFTEE",
+  "fullName": "NIFT Entrance Examination",
+  "body": "National Testing Agency for NIFT",
+  "acceptedBy": [
+   "National Institute of Fashion Technology (NIFT) Mumbai"
+  ],
+  "mode": "",
+  "language": "",
+  "duration": null,
+  "questions": null,
+  "totalMarks": null,
+  "negative": "Not stated",
+  "status": "Announced",
+  "skills": [
+   "Creative aptitude",
+   "Quantitative aptitude",
+   "Verbal and English",
+   "General knowledge"
+  ],
+  "about": "Entrance exam for NIFT. B.Des: GAT (computer-based) + CAT (pen and paper), then a Situation Test. B.F.Tech: GAT only.",
+  "notes": "NIFTEE 2027: registration 16 Oct – 16 Nov 2026 (late fee till 21 Nov), form correction 22–25 Nov, exam city slip 21 Dec 2026, admit card 4 Jan 2027, exam (GAT + CAT) 10 Jan 2027. Situation Test for B.Des later.\n\nB.Des merit: GAT 30% + CAT 50% + Situation Test 20%. B.F.Tech merit: GAT Section A 30% + Section B 70%. Class 12 any stream for B.Des; Maths required for B.F.Tech.",
+  "forms": [],
+  "order": 17,
+  "links": [
+   {
+    "label": "NIFTEE 2027 on NTA portal",
+    "kind": "exam-registration",
+    "url": "https://exams.nta.nic.in/niftee/"
+   },
+   {
+    "label": "NIFTEE 2027 information bulletin",
+    "kind": "brochure",
+    "url": "https://www.nift.ac.in/sites/default/files/2026-10/Information%20Bulletin%20-NIFTEE%202027%20-16.10.2026.pdf"
+   }
+  ],
+  "dates": [
+   {
+    "start": "2026-10-16",
+    "end": "2026-11-16",
+    "precision": "day",
+    "title": "NIFTEE 2027 registration",
+    "kind": "Exam Registration",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NIFTEE",
+    "college": "National Institute of Fashion Technology (NIFT) Mumbai",
+    "university": "",
+    "programs": "",
+    "note": "With late fee (₹5,000) till 21 Nov 2026. Form correction 22–25 Nov 2026.",
+    "source": ""
+   },
+   {
+    "start": "2026-12-21",
+    "end": null,
+    "precision": "day",
+    "title": "NIFTEE 2027 exam city slip",
+    "kind": "Other",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NIFTEE",
+    "college": "National Institute of Fashion Technology (NIFT) Mumbai",
+    "university": "",
+    "programs": "",
+    "note": "Check your exam city on exams.nta.nic.in/niftee.",
+    "source": ""
+   },
+   {
+    "start": "2027-01-04",
+    "end": null,
+    "precision": "day",
+    "title": "NIFTEE 2027 admit card",
+    "kind": "Other",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NIFTEE",
+    "college": "National Institute of Fashion Technology (NIFT) Mumbai",
+    "university": "",
+    "programs": "",
+    "note": "Download and print your admit card.",
+    "source": ""
+   },
+   {
+    "start": "2027-01-10",
+    "end": null,
+    "precision": "day",
+    "title": "NIFTEE 2027 exam (GAT + CAT)",
+    "kind": "Exam Date",
+    "cycle": "2027-28",
+    "status": "Confirmed",
+    "exam": "NIFTEE",
+    "college": "National Institute of Fashion Technology (NIFT) Mumbai",
+    "university": "",
+    "programs": "",
+    "note": "The Situation Test for B.Des comes later.",
+    "source": ""
+   }
+  ],
+  "pattern": {},
+  "lastDates": []
+ }
+]

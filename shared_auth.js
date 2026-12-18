@@ -950,6 +950,24 @@ function injectGlobalUI() {
 
         <a href="/manipal_cutoff" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg> Manipal MET</a>
         
+        <div class="sidebar-label">Commerce</div>
+        <div class="sidebar-dropdown">
+          <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('commerce')">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M2 13h20"/></svg>
+            Commerce Admissions
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="dropdown-content" id="drop-commerce">
+            <a href="/commerce" class="sidebar-sub-link">Hub Overview</a>
+            <a href="/commerce/exams" class="sidebar-sub-link">Entrance Exams</a>
+            <a href="/commerce/professional-courses" class="sidebar-sub-link">CA, CS, CMA, CFA &amp; more</a>
+            <a href="/commerce/colleges" class="sidebar-sub-link">Colleges</a>
+            <a href="/commerce/streams" class="sidebar-sub-link">Courses by Stream</a>
+            <a href="/commerce/calendar" class="sidebar-sub-link">Admissions Calendar</a>
+            <a href="/commerce/forms" class="sidebar-sub-link">Application Forms</a>
+          </div>
+        </div>
+
         <div class="sidebar-label">Utility Tools</div>
         <div class="sidebar-dropdown">
           <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('utiltools')">
@@ -1157,12 +1175,23 @@ function injectGlobalUI() {
     var path = csPageSlug();
     // a single exam page (/exams/jee-main) lights up "Entrance Exams"
     if (/^\/exams\/(?!prep\/?$)[^/]+\/?$/.test(window.location.pathname)) path = 'exams';
+    // Commerce links (/commerce/...) light up only on commerce pages, by full path or section
+    // (/commerce/exams/npat lights "Entrance Exams"); every other link only off commerce pages.
+    var onCommerce = /^\/commerce(\/|$)/.test(window.location.pathname);
+    var linkMatches = function (href) {
+      var isCommerce = /^\/commerce(\/|$)/.test(href);
+      if (isCommerce !== onCommerce) return false;
+      if (!isCommerce) return csSlugOf(href) === path;
+      var here = window.location.pathname.replace(/\/+$/, '').toLowerCase();
+      var h = href.split(/[?#]/)[0].replace(/\/+$/, '');
+      return here === h || (h !== '/commerce' && here.indexOf(h + '/') === 0);
+    };
 
     // 1. Activate and highlight dropdown sub-links
     var subLinks = document.querySelectorAll('.sidebar-sub-link');
     subLinks.forEach(function (link) {
       var href = link.getAttribute('href');
-      if (href && csSlugOf(href) === path) {
+      if (href && linkMatches(href)) {
         link.style.color = 'var(--brand)';
         link.style.background = 'var(--brand-soft)';
         link.classList.add('active');
@@ -1181,7 +1210,7 @@ function injectGlobalUI() {
     var mainLinks = document.querySelectorAll('.sidebar-link:not(.dropdown-toggle)');
     mainLinks.forEach(function (link) {
       var href = link.getAttribute('href');
-      if (href && csSlugOf(href) === path) {
+      if (href && linkMatches(href)) {
         link.style.color = 'var(--brand)';
         link.style.background = 'var(--brand-soft)';
         link.classList.add('active');

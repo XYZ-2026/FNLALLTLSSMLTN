@@ -1,0 +1,462 @@
+[
+ {
+  "form": "MU pre-enrollment (pre-admission online registration)",
+  "exam": "",
+  "college": "",
+  "university": "University of Mumbai",
+  "scope": "university",
+  "programs": "",
+  "why": "Every first-year UG applicant to a Mumbai University college must register on the MU Samarth portal and get a university registration number before the college will process the application; separate forms are needed per programme and college.",
+  "url": "https://muugadmission.samarth.edu.in/"
+ },
+ {
+  "form": "XET application (Xavier's Entrance Test)",
+  "exam": "XET",
+  "college": "St. Xavier's College, Mumbai",
+  "university": "",
+  "scope": "exam",
+  "programs": "Bachelor of Commerce (Management Studies), Bachelor of Arts (Multimedia and Mass Communication), Bachelor of Science (Information Technology), Bachelor of Science (Data Science and Artificial Intelligence)",
+  "why": "Applicants to these programmes must register for and take the XET; the final merit list uses 60% of the XET score and 40% of Class 12 marks (BMS and BMM notice).",
+  "url": "https://entrancetest.xaviers.edu/landing"
+ },
+ {
+  "form": "St. Xavier's College admission form",
+  "exam": "",
+  "college": "St. Xavier's College, Mumbai",
+  "university": "",
+  "scope": "institution",
+  "programs": "",
+  "why": "After MU pre-enrollment, the college runs its own admission process for programmes that are not filled by XET (for example in-house BA and BSc admissions); its senior college admission notices for 2026, such as the 19 May 2026 in-house lists, are on the admissions page.",
+  "url": "https://xaviers.edu/admissions/"
+ },
+ {
+  "form": "JHC-CEE registration (Jai Hind Common Entrance Exam)",
+  "exam": "JHC-CEE",
+  "college": "Jai Hind College",
+  "university": "",
+  "scope": "exam",
+  "programs": "Bachelor of Commerce (Accounting and Finance), Bachelor of Commerce - Banking & Insurance (BBI), Bachelor of Commerce - Financial Markets (BFM), Bachelor of Arts (Multimedia and Mass Communication), Bachelor in Digital Strategy (BDS), Bachelor in Actuarial Science & Quantitative Finance (BAQF)",
+  "why": "These self-financed programmes admit on the online JHC-CEE plus Class 12 marks, so candidates must register for the exam and pay the test fee on the college's entrance exam portal. The 20 April 2026 JHC-CEE notice says candidates must enrol on the MU portal before submitting the college admission form.",
+  "url": "https://jaihindcollege.com/wp-content/uploads/2026/01/First-Notice-JHC-Common-Entrance-Exam-2026-27.pdf"
+ },
+ {
+  "form": "Jai Hind College admission form",
+  "exam": "",
+  "college": "Jai Hind College",
+  "university": "",
+  "scope": "institution",
+  "programs": "",
+  "why": "After MU pre-enrollment the student must also fill the college's own admission form for each programme applied to (aided and self-financed first-year notices are posted from May).",
+  "url": "https://www.jaihindcollege.com/admission-notices/"
+ },
+ {
+  "form": "Maharashtra CET Cell CAP registration (BMS / BBA)",
+  "exam": "MAH BBA/BMS CET",
+  "college": "Jai Hind College",
+  "university": "",
+  "scope": "offering",
+  "programs": "BMS, BBA",
+  "why": "BMS and BBA seats are allotted through the State CET Cell centralised admission process (CAP), which needs an online CAP registration and option form on the CET Cell site, in addition to the MU and college forms.",
+  "url": "https://cetcell.mahacet.org/"
+ },
+ {
+  "form": "Wilson College first-year admission form",
+  "exam": "",
+  "college": "Wilson College",
+  "university": "",
+  "scope": "institution",
+  "programs": "",
+  "why": "The college's first-year page says applicants must fill the MU Samarth form and then the Wilson College form, which is filled through a link on the college website only.",
+  "url": "https://www.wilsoncollege.edu/departments/firstAdmission/firstYearAdmission/firstYearAdmission.html"
+ },
+ {
+  "form": "Maharashtra CET Cell CAP registration (BMS)",
+  "exam": "MAH BBA/BMS CET",
+  "college": "Wilson College",
+  "university": "",
+  "scope": "offering",
+  "programs": "BMS",
+  "why": "BMS seats are filled through the State CET Cell CAP rounds (the workbook lists CAP rounds I to IV), which require CAP registration and option-form filling on the CET Cell site.",
+  "url": "https://cetcell.mahacet.org/"
+ },
+ {
+  "form": "HSNCU online application (UG)",
+  "exam": "",
+  "college": "",
+  "university": "hsncu",
+  "scope": "university",
+  "programs": "",
+  "why": "Single online application for first-year UG seats at HR College, KC College and the HSNCU schools; merit-list admission and the direct-admission route both start from an HSNCU admission record, and the circulars say verification, admission and fee payment are online.",
+  "url": "https://hsncu.admissiondesk.org/home"
+ },
+ {
+  "form": "HSNCU online application (NRI / foreign students)",
+  "exam": "",
+  "college": "",
+  "university": "hsncu",
+  "scope": "university",
+  "programs": "",
+  "why": "NRI and foreign applicants use a separate admissiondesk portal instead of the domestic one.",
+  "url": "https://hsnc.admissiondesk.org/"
+ },
+ {
+  "form": "HSNCU undertaking for provisional admission (AY 2026-27 version)",
+  "exam": "",
+  "college": "",
+  "university": "hsncu",
+  "scope": "university",
+  "programs": "",
+  "why": "Needed by candidates who passed the qualifying exam but are still waiting for documents or certificates; it allows provisional admission, with pending documents due by 31 July 2026 on the 2026-27 version.",
+  "url": "https://hsncu.edu.in/wp-content/uploads/2026/10/Undertaking-Form-for-admission_AY-2026-27.pdf"
+ },
+ {
+  "form": "H-CET 2 registration",
+  "exam": "H-CET 2",
+  "college": "",
+  "university": "hsncu",
+  "scope": "exam",
+  "programs": "BMS, BBA, BCA",
+  "why": "HR College and KC College (BMS), KC College (BCA) and the HSNCU management school (BBA) ask for H-CET 2, unless the student already has a MAH-CET score.",
+  "url": "https://hsncu.register.epravesh.com/"
+ },
+ {
+  "form": "MAH-CET and CAP for BBA/BMS (state CET Cell portal)",
+  "exam": "MAH BBA/BMS CET",
+  "college": "",
+  "university": "",
+  "scope": "exam",
+  "programs": "BMS, BBA",
+  "why": "A MAH-CET score is accepted by HSNCU in place of H-CET 2 for BMS and BBA; the state CET Cell runs registration and the centralised admission process (CAP) on this 2026-27 portal.",
+  "url": "https://bba2026.mahacet.org.in/bba_26/home"
+ },
+ {
+  "form": "MAH-CET and CAP for BCA (state CET Cell portal)",
+  "exam": "MAH BBA/BMS CET",
+  "college": "",
+  "university": "",
+  "scope": "exam",
+  "programs": "BCA",
+  "why": "A MAH-CET score is accepted by HSNCU in place of H-CET 2 for BCA (offered at KC College); the state CET Cell runs registration and CAP for BCA on this 2026-27 portal.",
+  "url": "https://bca2026.mahacet.org/StaticPages/HomePage"
+ },
+ {
+  "form": "HBSU-CET registration",
+  "exam": "HBSU-CET",
+  "college": "Sydenham College of Commerce & Economics",
+  "university": "hbsu",
+  "scope": "exam",
+  "programs": "BCom Management Studies (BMS), BCom Sports Management, BCom Banking & Financial Analytics, BSc Luxury Brand & Retail Management",
+  "why": "Sydenham uses its own online HBSU-CET score for these four programmes; the registration happens on the Sydenham registration portal, separate from the main admission form.",
+  "url": "https://registration.sydenham.ac.in/"
+ },
+ {
+  "form": "HBSU online admission registration (UG)",
+  "exam": "",
+  "college": "",
+  "university": "hbsu",
+  "scope": "university",
+  "programs": "",
+  "why": "HBSU's common admission form for UG seats at its colleges including Sydenham; ABC/APAAR ID is mandatory at the time of admission. Four Sydenham programmes (BMS, BCom Sports Management, BCom Banking & Financial Analytics, BSc Luxury Brand & Retail Management) also need an HBSU-CET score.",
+  "url": "https://hbsu.digitaledu.in/modules/Candidate/newCandAdmRegistration.php"
+ },
+ {
+  "form": "Sindhi minority affidavit (HR College format)",
+  "exam": "",
+  "college": "H.R. College of Commerce & Economics",
+  "university": "hsncu",
+  "scope": "institution",
+  "programs": "",
+  "why": "Sindhi minority applicants bring this affidavit, on Rs 100 stamp paper (notary not required), at the time of admission to claim the minority quota; Circular I lists it among the documents as 'Caste/Sindhi Certificate'.",
+  "url": "https://www.hrcollege.edu/wp-content/uploads/Format-for-Sindhi-Minority-Affidavit-1.pdf"
+ },
+ {
+  "form": "HBSU admission undertaking and anti-ragging undertaking",
+  "exam": "",
+  "college": "",
+  "university": "hbsu",
+  "scope": "university",
+  "programs": "",
+  "why": "The HBSU circular requires the student's signed undertaking (with a parent or guardian declaration) to confirm admission in a college, uploaded when paying fees; an anti-ragging undertaking is attached to the same circular.",
+  "url": "https://sydenham.ac.in/pdf/ADMISSION%20CIRCULAR%202026-2027.pdf"
+ },
+ {
+  "form": "NMIMS NPAT registration",
+  "exam": "NPAT",
+  "college": "SVKM's Narsee Monjee Institute of Management Studies (NMIMS), Deemed to be University",
+  "university": "",
+  "scope": "exam",
+  "programs": "BBA, B.Com, B.Sc Finance, BBA (FinTech), BBA-MBA Integrated, B.Sc Economics, BBA Branding & Advertising, BA Liberal Arts, BBA International Business, BBA International Business & Finance, Bachelor in Business Management & Marketing, BBA Finance, BBA Hospitality Management, BBA Tourism Management",
+  "why": "Register here ('Apply Now' on nmims.edu) for NPAT 2027, the entry test for NMIMS commerce, economics, liberal arts, branding, international business, family business and hospitality programmes. Phase 1: 30 Nov 2026 – 15 Feb 2027; Phase 2: 16 Feb – 30 Mar 2027. Choose schools, programmes, campuses and retakes; fee ₹2,000 for 1 school, +₹1,000 per extra school, per attempt.",
+  "url": "https://apply.nmims.edu/"
+ },
+ {
+  "form": "NMIMS NCET (NMIMS-CET) registration",
+  "exam": "NCET",
+  "college": "SVKM's Narsee Monjee Institute of Management Studies (NMIMS), Deemed to be University",
+  "university": "",
+  "scope": "exam",
+  "programs": "B.Tech, MBA Tech, B.Pharm + MBA (Pharma Tech), B.Pharm",
+  "why": "Register here ('Apply Now' on nmims.edu) for NMIMS-CET (NCET) 2027, the entry test for B.Tech, MBA Tech, B.Pharm + MBA and B.Pharm on all NMIMS campuses. Phase 1: 30 Nov 2026 – 15 Feb 2027; Phase 2: 16 Feb – 30 Mar 2027. Pharmacy candidates choose PCM or PCB. Fee ₹2,000 (one school) or ₹3,000 (Engineering + Pharmacy), per attempt.",
+  "url": "https://apply.nmims.edu/"
+ },
+ {
+  "form": "NMIMS engineering counselling (after NCET merit list)",
+  "exam": "",
+  "college": "Mukesh Patel School of Technology Management & Engineering (MPSTME)",
+  "university": "",
+  "scope": "institution",
+  "programs": "MBA Tech (B.Tech + MBA in Technology Management), B.Tech (Bachelor of Technology)",
+  "why": "After the merit list, engineering candidates are called for counselling by merit to choose a specialization, so students need to watch for the call letter.",
+  "url": "https://nmims.edu/docs/2026/NPAT_NCET_MST_NLAT_2026-(For-SF).pdf"
+ },
+ {
+  "form": "NMIMS MST registration",
+  "exam": "NMIMS MST",
+  "college": "SVKM's Narsee Monjee Institute of Management Studies (NMIMS), Deemed to be University",
+  "university": "",
+  "scope": "exam",
+  "programs": "BSc Applied Mathematic Computing, BSC Applied Staticts and Analytics, BSc Data Science",
+  "why": "Register here ('Apply Now' on nmims.edu) for NMIMS-MST 2027, the entry test for NSOMASA's B.Sc Applied Mathematical Computing, Applied Statistics & Analytics, Data Science and the Cyber Intelligence dual degree. Phase 1: 30 Nov 2026 – 15 Feb 2027; Phase 2: 16 Feb – 30 Mar 2027. Fee ₹2,000 per attempt.",
+  "url": "https://apply.nmims.edu/"
+ },
+ {
+  "form": "NMIMS NLAT (NMIMS-LAT) registration",
+  "exam": "NLAT",
+  "college": "SVKM's Narsee Monjee Institute of Management Studies (NMIMS), Deemed to be University",
+  "university": "",
+  "scope": "exam",
+  "programs": "BA LLB, BBA LLB",
+  "why": "Register here ('Apply Now' on nmims.edu) for NMIMS-LAT (NLAT) 2027, the entry test for BA LL.B. (Hons.) and BBA LL.B. (Hons.) on all NMIMS campuses. Phase 1: 30 Nov 2026 – 15 Feb 2027; Phase 2: 16 Feb – 30 Mar 2027. Fee ₹2,000 per attempt; 50% in Class 12; no upper age limit for law.",
+  "url": "https://apply.nmims.edu/"
+ },
+ {
+  "form": "JDSOLA BSc Applied Psychology entrance test registration",
+  "exam": "",
+  "college": "Jyoti Dalal School of Liberal Arts (JDSOLA)",
+  "university": "",
+  "scope": "institution",
+  "programs": "BSc Applied Psychology",
+  "why": "This programme is admitted through its own online entrance test (50 questions) rather than NPAT, and the instruction sheet says to register online at nmims.edu.",
+  "url": "https://nmims.edu/admission"
+ },
+ {
+  "form": "NMIMS DAT (HT) registration for B.Des.",
+  "exam": "",
+  "college": "School of Design (SOD)",
+  "university": "",
+  "scope": "institution",
+  "programs": "BDes (Humanising Techonology)",
+  "why": "B.Des. admission uses the NMIMS Design Aptitude Test (studio test plus personal interview and portfolio); UCEED holders are exempt from the studio test.",
+  "url": "https://ndat.nmims.edu/"
+ },
+ {
+  "form": "BSSA B.Arch admissions information",
+  "exam": "",
+  "college": "Balwant Sheth School of Architecture (BSSA)",
+  "university": "",
+  "scope": "institution",
+  "programs": "B.Arch",
+  "why": "B.Arch admission uses a valid NATA or JEE (NTA) architecture aptitude score together with Class 12 marks, so students apply through the school admissions information and the 2026 handout.",
+  "url": "https://architecture.nmims.edu/academics/admissions/"
+ },
+ {
+  "form": "NMIMS admission through SAT/ACT scores",
+  "exam": "",
+  "college": "SVKM's Narsee Monjee Institute of Management Studies (NMIMS), Deemed to be University",
+  "university": "",
+  "scope": "institution",
+  "programs": "B.Sc. (Finance), BBA (FinTech), BBA, B.Com, Integrated BBA & MBA, B.Sc. Economics, B.Tech., MBA Tech (B Tech and MBA Tech.), B.A. Liberal Arts, B.Sc. (Applied Mathematical Computing), B.Sc. (Applied Statistics & Analytics), B.Sc. (Data Science), B.Sc. (Artificial Intelligence & Cyber Security), BBA (International Business), BBA (Management & Marketing), BBA Finance",
+  "why": "Students with an SAT or ACT score can apply to these programmes instead of NPAT, NCET or MST and are placed on a separate SAT/ACT merit list; the SAT institute code for NMIMS is 7511 (the ACT code is blank on the page).",
+  "url": "https://nmims.edu/admission-sat"
+ },
+ {
+  "form": "Atlas application form",
+  "exam": "",
+  "college": "ISME School of Management & Entrepreneurship",
+  "university": "",
+  "scope": "school",
+  "programs": "BBA / BBA (Hons.), BSc (Hons.) Finance",
+  "why": "This is the first step for both ISME undergraduate programs and opens Cycle 1 for the 2027 intake.",
+  "url": "https://atlasuniversity.edu.in/applicationform"
+ },
+ {
+  "form": "Business Aptitude Test (BAT)",
+  "exam": "",
+  "college": "ISME School of Management & Entrepreneurship",
+  "university": "",
+  "scope": "school",
+  "programs": "BBA / BBA (Hons.), BSc (Hons.) Finance",
+  "why": "The BAT is the online aptitude test for ISME: English, business communication, logical reasoning and quantitative aptitude, plus AI-evaluated speaking and writing tasks.",
+  "url": "https://atlasuniversity.edu.in/admissions/ug-admissions"
+ },
+ {
+  "form": "Collaborative Accelerator",
+  "exam": "",
+  "college": "ISME School of Management & Entrepreneurship",
+  "university": "",
+  "scope": "school",
+  "programs": "BBA / BBA (Hons.)",
+  "why": "BBA applicants attend this group exercise, on campus or online for outstation applicants, where they work with other candidates on a business case.",
+  "url": "https://atlasuniversity.edu.in/schools/isme/admissions/undergraduate/admissions-bba-bachelor-of-business-administration"
+ },
+ {
+  "form": "Personal Interview (BBA)",
+  "exam": "",
+  "college": "ISME School of Management & Entrepreneurship",
+  "university": "",
+  "scope": "school",
+  "programs": "BBA / BBA (Hons.)",
+  "why": "The official BBA FAQ lists an online personal interview as one of three admission stages, although the workbook and the official calendar give no date for it.",
+  "url": "https://atlasuniversity.edu.in/schools/isme/admissions/undergraduate/admissions-bba-bachelor-of-business-administration"
+ },
+ {
+  "form": "Interview (BSc Finance)",
+  "exam": "",
+  "college": "ISME School of Management & Entrepreneurship",
+  "university": "",
+  "scope": "school",
+  "programs": "BSc (Hons.) Finance",
+  "why": "BSc (Hons.) Finance applicants take an online interview after the aptitude test; the official calendar gives one shared window for the test and interview.",
+  "url": "https://atlasuniversity.edu.in/schools/isme/admissions/undergraduate/bsc-admissions"
+ },
+ {
+  "form": "Atlas application form",
+  "exam": "",
+  "college": "uGDX School of Technology",
+  "university": "",
+  "scope": "school",
+  "programs": "BTech",
+  "why": "This is the first step to apply to the uGDX B.Tech for the July 2027 intake.",
+  "url": "https://atlasuniversity.edu.in/applicationform"
+ },
+ {
+  "form": "uGDX Challenge",
+  "exam": "",
+  "college": "uGDX School of Technology",
+  "university": "",
+  "scope": "school",
+  "programs": "BTech",
+  "why": "The uGDX Challenge is the assessment step for B.Tech: numerical ability and quantitative aptitude, verbal reasoning and logical reasoning.",
+  "url": "https://atlasuniversity.edu.in/schools/ugdx/admissions/ugdx-admissions"
+ },
+ {
+  "form": "Personal Interview",
+  "exam": "",
+  "college": "uGDX School of Technology",
+  "university": "",
+  "scope": "school",
+  "programs": "BTech",
+  "why": "Shortlisted applicants take a personal interview before results are announced.",
+  "url": "https://atlasuniversity.edu.in/schools/ugdx/admissions/ugdx-admissions"
+ },
+ {
+  "form": "Atlas application form",
+  "exam": "",
+  "college": "ATLAS School of Law",
+  "university": "",
+  "scope": "school",
+  "programs": "BBA LL.B.",
+  "why": "This is the first step to apply to the BBA LL.B. for the 2027 intake.",
+  "url": "https://atlasuniversity.edu.in/applicationform"
+ },
+ {
+  "form": "ATLAS Law Aptitude Test",
+  "exam": "",
+  "college": "ATLAS School of Law",
+  "university": "",
+  "scope": "school",
+  "programs": "BBA LL.B.",
+  "why": "The test covers English, current affairs, general knowledge, legal reasoning, logical reasoning and quantitative techniques.",
+  "url": "https://atlasuniversity.edu.in/schools/law/law-admissions"
+ },
+ {
+  "form": "Personal Interview",
+  "exam": "",
+  "college": "ATLAS School of Law",
+  "university": "",
+  "scope": "school",
+  "programs": "BBA LL.B.",
+  "why": "Shortlisted applicants are invited to a personal interview that looks at legal aptitude and communication.",
+  "url": "https://atlasuniversity.edu.in/schools/law/law-admissions"
+ },
+ {
+  "form": "Atlas application form",
+  "exam": "",
+  "college": "ISDI School of Design & Innovation",
+  "university": "",
+  "scope": "school",
+  "programs": "B.Tech (Design Engineering ), B.Tech (AI Integrated Design), BDes Fashion Communication & Styling, BDes Product Design, BDes Strategic Design & Management, BDes Animation & VFX, BDes Fashion Design, BDes Communication Design, BDes Interior Design",
+  "why": "This is the first step for every ISDI B.Tech and B.Des program for the July 2027 intake.",
+  "url": "https://atlasuniversity.edu.in/applicationform"
+ },
+ {
+  "form": "Technical Aptitude Test",
+  "exam": "",
+  "college": "ISDI School of Design & Innovation",
+  "university": "",
+  "scope": "school",
+  "programs": "B.Tech (Design Engineering ), B.Tech (AI Integrated Design)",
+  "why": "B.Tech applicants take this aptitude test before the personal interview.",
+  "url": "https://atlasuniversity.edu.in/schools/isdi/admissions/undergraduate/b-tech"
+ },
+ {
+  "form": "Design Aptitude Test",
+  "exam": "",
+  "college": "ISDI School of Design & Innovation",
+  "university": "",
+  "scope": "school",
+  "programs": "BDes Fashion Communication & Styling, BDes Product Design, BDes Strategic Design & Management, BDes Animation & VFX, BDes Fashion Design, BDes Communication Design, BDes Interior Design",
+  "why": "B.Des applicants take this test of design thinking, creative thinking and visual reasoning before the portfolio review and interview.",
+  "url": "https://atlasuniversity.edu.in/schools/isdi/admissions/undergraduate/b-des"
+ },
+ {
+  "form": "Portfolio Review",
+  "exam": "",
+  "college": "ISDI School of Design & Innovation",
+  "university": "",
+  "scope": "school",
+  "programs": "BDes Fashion Communication & Styling, BDes Product Design, BDes Strategic Design & Management, BDes Animation & VFX, BDes Fashion Design, BDes Communication Design, BDes Interior Design",
+  "why": "B.Des applicants show their work through a portfolio of eight to ten pieces, or through the ISDI Design Project if they have no portfolio. The official FAQ calls a portfolio strongly recommended rather than mandatory.",
+  "url": "https://atlasuniversity.edu.in/schools/isdi/admissions/undergraduate/b-des"
+ },
+ {
+  "form": "Personal Interview",
+  "exam": "",
+  "college": "ISDI School of Design & Innovation",
+  "university": "",
+  "scope": "school",
+  "programs": "B.Tech (Design Engineering ), B.Tech (AI Integrated Design)",
+  "why": "Shortlisted B.Tech applicants take a personal interview after the aptitude test.",
+  "url": "https://atlasuniversity.edu.in/schools/isdi/admissions/undergraduate/b-tech"
+ },
+ {
+  "form": "Personal Interview",
+  "exam": "",
+  "college": "ISDI School of Design & Innovation",
+  "university": "",
+  "scope": "school",
+  "programs": "BDes Fashion Communication & Styling, BDes Product Design, BDes Strategic Design & Management, BDes Animation & VFX, BDes Fashion Design, BDes Communication Design, BDes Interior Design",
+  "why": "Shortlisted B.Des applicants take a personal interview after the aptitude test and portfolio review.",
+  "url": "https://atlasuniversity.edu.in/schools/isdi/admissions/undergraduate/b-des"
+ },
+ {
+  "form": "Final selection and offer letter",
+  "exam": "",
+  "college": "ISDI School of Design & Innovation",
+  "university": "",
+  "scope": "school",
+  "programs": "BDes Fashion Communication & Styling, BDes Product Design, BDes Strategic Design & Management, BDes Animation & VFX, BDes Fashion Design, BDes Communication Design, BDes Interior Design",
+  "why": "The last step after the interview: selected applicants receive an offer letter that they must accept by the acceptance deadline.",
+  "url": "https://atlasuniversity.edu.in/schools/isdi/admissions/undergraduate/b-des"
+ },
+ {
+  "form": "Final selection and offer letter",
+  "exam": "",
+  "college": "ISDI School of Design & Innovation",
+  "university": "",
+  "scope": "school",
+  "programs": "B.Tech (Design Engineering ), B.Tech (AI Integrated Design)",
+  "why": "The last step after the interview: selected applicants receive an offer letter that they must accept by the acceptance deadline.",
+  "url": "https://atlasuniversity.edu.in/schools/isdi/admissions/undergraduate/b-tech"
+ }
+]

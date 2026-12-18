@@ -1,0 +1,3271 @@
+[
+ {
+  "slug": "science",
+  "name": "Science & Maths",
+  "key": "Science & Maths",
+  "short": "Science",
+  "oneLiner": "BSc, BCA and engineering courses.",
+  "about": "Science & Maths covers general and subject-specific BSc degrees in physics, chemistry, mathematics, statistics and life sciences, along with computing and IT courses such as BSc IT, BCA and Data Science. It also includes B.Tech at Atlas uDGX and NMIMS MPSTME, and the integrated MBA Tech.",
+  "forWho": "For students who like science, maths or computers and want to study them at degree level.",
+  "careers": [
+   "Research Assistant",
+   "Laboratory analyst",
+   "Data Analyst",
+   "Software Developer",
+   "Software engineer",
+   "Biotechnology research assistant",
+   "Systems Analyst",
+   "Web Developer"
+  ],
+  "colleges": [
+   "Elphinstone College",
+   "Jai Hind College",
+   "K.C. College",
+   "K.P.B. Hinduja College of Commerce",
+   "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics",
+   "Mukesh Patel School of Technology Management & Engineering (MPSTME)",
+   "NMIMS Navi Mumbai Campus (Kharghar)",
+   "Narsee Monjee College of Commerce & Economics",
+   "Nilkamal School of Mathematics, Applied Statistics & Analytics (NSOMASA)",
+   "SVKM's Usha Pravin Gandhi College of Arts, Science & Commerce",
+   "Shobhaben Pratapbhai Patel School of Pharmacy & Technology Management (SPPSPTM)",
+   "St. Xavier's College, Mumbai",
+   "Wilson College",
+   "uGDX School of Technology"
+  ],
+  "exams": [
+   "H-CET 2",
+   "NCET",
+   "NMIMS MST",
+   "XET",
+   "uGDX Challenge"
+  ],
+  "programs": [
+   {
+    "code": "B.Pharm + MBA",
+    "name": "Bachelor of Pharmacy + MBA (Pharma Tech)",
+    "level": "Integrated",
+    "offeredAt": [
+     "NMIMS Navi Mumbai Campus (Kharghar)",
+     "Shobhaben Pratapbhai Patel School of Pharmacy & Technology Management (SPPSPTM)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NCET"
+    ],
+    "study": [
+     "Pharmaceutics",
+     "Pharmaceutical Chemistry",
+     "Pharmacology",
+     "Pharmacognosy",
+     "Management",
+     "Marketing",
+     "Operations"
+    ],
+    "careers": [
+     "Pharma brand/product manager",
+     "Regulatory affairs",
+     "Pharma marketing",
+     "R&D",
+     "Consulting"
+    ],
+    "about": "5-year integrated pharmacy degree plus MBA in pharmaceutical technology management."
+   },
+   {
+    "code": "B.Pharm",
+    "name": "Bachelor of Pharmacy",
+    "level": "Bachelor",
+    "offeredAt": [
+     "NMIMS Navi Mumbai Campus (Kharghar)",
+     "Shobhaben Pratapbhai Patel School of Pharmacy & Technology Management (SPPSPTM)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NCET"
+    ],
+    "study": [
+     "Pharmaceutics",
+     "Pharmaceutical Chemistry",
+     "Pharmacology",
+     "Pharmacognosy",
+     "Pharmaceutical Analysis"
+    ],
+    "careers": [
+     "Pharmacist",
+     "QA/QC analyst",
+     "Drug regulatory affairs",
+     "Medical representative",
+     "R&D",
+     "M.Pharm"
+    ],
+    "about": "4-year professional pharmacy degree covering drugs, formulation and pharmaceutical science."
+   },
+   {
+    "code": "B.Tech",
+    "name": "Bachelor of Technology",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Mukesh Patel School of Technology Management & Engineering (MPSTME)",
+     "NMIMS Navi Mumbai Campus (Kharghar)",
+     "uGDX School of Technology"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NCET",
+     "uGDX Challenge"
+    ],
+    "study": [
+     "Computing, engineering, AI and technology (track-specific)"
+    ],
+    "careers": [
+     "Software engineer",
+     "Technologist"
+    ],
+    "about": "Engineering and technology with applied projects."
+   },
+   {
+    "code": "BCA",
+    "name": "Bachelor of Computer Applications",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.C. College",
+     "K.P.B. Hinduja College of Commerce"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Merit"
+    ],
+    "exams": [
+     "H-CET 2"
+    ],
+    "study": [
+     "Computing Mathematics",
+     "Computer Architecture",
+     "Programming",
+     "Software Development"
+    ],
+    "careers": [
+     "Software Developer",
+     "Application Developer",
+     "IT Analyst"
+    ],
+    "about": "Application-focused computing programme covering programming, software and IT systems."
+   },
+   {
+    "code": "BSc AI & DA",
+    "name": "Bachelor of Science (Artificial Intelligence & Data Analytics)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Narsee Monjee College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Python",
+     "Statistics",
+     "Machine Learning",
+     "Business Analytics",
+     "Data Visualisation"
+    ],
+    "careers": [
+     "Data/business analyst",
+     "AI trainee",
+     "Analytics consultant"
+    ],
+    "about": "AI and analytics degree focused on business data and intelligent systems."
+   },
+   {
+    "code": "BSc AI & DS",
+    "name": "Bachelor of Science (Artificial Intelligence & Data Science)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "SVKM's Usha Pravin Gandhi College of Arts, Science & Commerce"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Python",
+     "Statistics",
+     "Machine Learning",
+     "Deep Learning",
+     "Data Visualisation",
+     "Databases"
+    ],
+    "careers": [
+     "AI/ML trainee",
+     "Data analyst",
+     "Data engineer",
+     "M.Sc AI & DS"
+    ],
+    "about": "Combines AI, machine learning and data science with programming foundations."
+   },
+   {
+    "code": "BSc AIML",
+    "name": "Bachelor of Science (Artificial Intelligence & Machine Learning)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College",
+     "K.P.B. Hinduja College of Commerce"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Python",
+     "Mathematics for ML",
+     "Machine Learning",
+     "Deep Learning",
+     "NLP",
+     "Computer Vision"
+    ],
+    "careers": [
+     "ML engineer trainee",
+     "AI developer",
+     "Data analyst"
+    ],
+    "about": "Focused degree on AI and machine-learning methods and applications."
+   },
+   {
+    "code": "BSc ASDA (Hons.)",
+    "name": "Bachelor of Science (Applied Statistics & Data Analytics) (Hons.)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Probability",
+     "Statistical Inference",
+     "Regression",
+     "Data Analytics",
+     "R/Python",
+     "Research Project"
+    ],
+    "careers": [
+     "Data analyst",
+     "Statistician",
+     "Business analyst",
+     "M.Sc Statistics"
+    ],
+    "about": "Honours statistics degree focused on analytics and data tools."
+   },
+   {
+    "code": "BSc Applied Mathematics Computing",
+    "name": "Bachelor of Science (Applied Mathematics Computing)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Nilkamal School of Mathematics, Applied Statistics & Analytics (NSOMASA)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NMIMS MST"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "For students who love Maths – numbers, data and computer-based problem solving."
+   },
+   {
+    "code": "BSc Applied Statistics & Analytics",
+    "name": "Bachelor of Science (Applied Statistics and Analytics)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Nilkamal School of Mathematics, Applied Statistics & Analytics (NSOMASA)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NMIMS MST"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "For students who love Maths – numbers, data and computer-based problem solving."
+   },
+   {
+    "code": "BSc Biomedical Science",
+    "name": "Bachelor of Science (Biomedical Science)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "NMIMS Navi Mumbai Campus (Kharghar)"
+    ],
+    "routes": [
+     "Direct Admission"
+    ],
+    "exams": [],
+    "study": [
+     "Human Anatomy & Physiology",
+     "Biochemistry",
+     "Molecular Biology",
+     "Immunology",
+     "Pathology",
+     "Lab Techniques"
+    ],
+    "careers": [
+     "Clinical research",
+     "Diagnostics lab",
+     "Biomedical research",
+     "M.Sc / MS"
+    ],
+    "about": "Biomedical science degree on human health, disease and lab research."
+   },
+   {
+    "code": "BSc Biotech & Computational Biology",
+    "name": "Bachelor of Science (Biotechnology & Computational Biology)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "St. Xavier's College, Mumbai"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "XET"
+    ],
+    "study": [
+     "Cell Biology",
+     "Biotechnology",
+     "Computational Biology",
+     "Programming",
+     "Web Technologies",
+     "Bioinformatics"
+    ],
+    "careers": [
+     "Biotechnology research assistant",
+     "Bioinformatics analyst",
+     "Laboratory associate",
+     "Research technician",
+     "MSc or research"
+    ],
+    "about": "Combines biological sciences with programming, bioinformatics and data-driven research."
+   },
+   {
+    "code": "BSc Biotechnology",
+    "name": "Bachelor of Science (Biotechnology)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College",
+     "Jai Hind College",
+     "K.C. College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Genetics",
+     "Cell Biology",
+     "Microbiology",
+     "Biochemistry",
+     "Molecular Biology"
+    ],
+    "careers": [
+     "Biotech Research Assistant",
+     "Lab Analyst",
+     "Quality Control Associate"
+    ],
+    "about": "Combines biology and technology to study living systems and scientific applications."
+   },
+   {
+    "code": "BSc CSDF",
+    "name": "Bachelor of Science (Cyber Security & Digital Forensics)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College",
+     "K.P.B. Hinduja College of Commerce"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Networking",
+     "Operating Systems",
+     "Cryptography",
+     "Ethical Hacking",
+     "Digital Forensics",
+     "Cyber Law"
+    ],
+    "careers": [
+     "Cybersecurity analyst",
+     "SOC analyst",
+     "Forensic investigator",
+     "Penetration tester"
+    ],
+    "about": "Covers network security, ethical hacking and digital forensic investigation."
+   },
+   {
+    "code": "BSc Chemistry",
+    "name": "Bachelor of Science (Chemistry)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.C. College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Organic Chemistry",
+     "Inorganic Chemistry",
+     "Physical Chemistry",
+     "Analytical Chemistry"
+    ],
+    "careers": [
+     "Chemical Analyst",
+     "Laboratory Technician",
+     "Research Assistant"
+    ],
+    "about": "Studies chemical reactions, molecular structures and laboratory analysis."
+   },
+   {
+    "code": "BSc Computer Science",
+    "name": "Bachelor of Science (Computer Science)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.C. College",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Programming",
+     "Data Structures",
+     "Algorithms",
+     "Operating Systems",
+     "Databases"
+    ],
+    "careers": [
+     "Software Developer",
+     "Programmer",
+     "Systems Analyst"
+    ],
+    "about": "Focuses on programming, algorithms, computing systems and software development."
+   },
+   {
+    "code": "BSc DS & DA (AEDP)",
+    "name": "Bachelor of Science (Data Science & Data Analytics) – Apprenticeship Embedded",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Statistics",
+     "Python",
+     "SQL",
+     "Data Visualisation",
+     "Machine Learning",
+     "Apprenticeship"
+    ],
+    "careers": [
+     "Data analyst",
+     "BI analyst",
+     "Data engineer trainee"
+    ],
+    "about": "Data science and analytics with an industry apprenticeship built in."
+   },
+   {
+    "code": "BSc Data Science & AI",
+    "name": "Bachelor of Science (Data Science and Artificial Intelligence)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "St. Xavier's College, Mumbai"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "XET"
+    ],
+    "study": [
+     "Statistical Analysis",
+     "Python",
+     "Foundations of Data Science",
+     "Business Management",
+     "Machine Learning",
+     "AI"
+    ],
+    "careers": [
+     "Junior data analyst",
+     "BI analyst",
+     "AI/ML trainee",
+     "Data science associate",
+     "MSc or specialised postgraduate study"
+    ],
+    "about": "Combines statistics, programming and machine learning to analyse data and develop intelligent systems."
+   },
+   {
+    "code": "BSc Data Science",
+    "name": "Bachelor of Science (Data Science)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College",
+     "Nilkamal School of Mathematics, Applied Statistics & Analytics (NSOMASA)"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Merit"
+    ],
+    "exams": [
+     "NMIMS MST"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "Use data, statistics and coding to find patterns and build smart (AI) systems."
+   },
+   {
+    "code": "BSc Health Sciences (Hons.)",
+    "name": "Bachelor of Science (Health Sciences) (Hons.)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Human Biology",
+     "Biochemistry",
+     "Genetics",
+     "Microbiology",
+     "Epidemiology",
+     "Public Health",
+     "Research Methods"
+    ],
+    "careers": [
+     "Clinical research associate",
+     "Lab scientist",
+     "Genetic counsellor assistant",
+     "Public-health researcher"
+    ],
+    "about": "4-year health-science degree (Biotechnology integrated) with tracks in Biomedical Sciences, Medical Genetics and Epidemiology & Public Health. Needs PCB in Class 12."
+   },
+   {
+    "code": "BSc IT",
+    "name": "Bachelor of Science (Information Technology)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College",
+     "Jai Hind College",
+     "K.C. College",
+     "K.P.B. Hinduja College of Commerce",
+     "Narsee Monjee College of Commerce & Economics",
+     "SVKM's Usha Pravin Gandhi College of Arts, Science & Commerce",
+     "St. Xavier's College, Mumbai",
+     "Wilson College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Applied Mathematics",
+     "Python",
+     "Java",
+     "Data Structures",
+     "Computer Networks",
+     "AI",
+     "Mobile App Development"
+    ],
+    "careers": [
+     "Software developer",
+     "IT analyst",
+     "Web developer",
+     "Database associate",
+     "Systems support",
+     "MCA or MSc"
+    ],
+    "about": "Technology degree focused on programming, software, databases and computer systems."
+   },
+   {
+    "code": "BSc Life Science / Biochemistry",
+    "name": "Bachelor of Science (Life Science / Biochemistry)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.C. College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Cell Biology",
+     "Biochemistry",
+     "Genetics",
+     "Molecular Biology",
+     "Physiology"
+    ],
+    "careers": [
+     "Research Assistant",
+     "Biochemistry Lab Analyst"
+    ],
+    "about": "Studies living organisms, cellular processes and biochemical systems."
+   },
+   {
+    "code": "BSc Mathematics",
+    "name": "Bachelor of Science (Mathematics)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.C. College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Calculus",
+     "Algebra",
+     "Differential Equations",
+     "Applied Mathematics"
+    ],
+    "careers": [
+     "Quantitative Analyst Trainee",
+     "Data Analyst",
+     "Research Assistant"
+    ],
+    "about": "Focuses on mathematical reasoning, calculus and applied mathematics."
+   },
+   {
+    "code": "BSc Microbiology",
+    "name": "Bachelor of Science (Microbiology)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.C. College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Microbiology",
+     "Immunology",
+     "Microbial Genetics",
+     "Biotechnology"
+    ],
+    "careers": [
+     "Microbiology Lab Analyst",
+     "Quality Control Associate"
+    ],
+    "about": "Studies microorganisms and their applications in health, research and industry."
+   },
+   {
+    "code": "BSc Physics",
+    "name": "Bachelor of Science (Physics)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.C. College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Mechanics",
+     "Electromagnetism",
+     "Optics",
+     "Quantum Physics",
+     "Electronics"
+    ],
+    "careers": [
+     "Research Assistant",
+     "Technical Analyst",
+     "Laboratory Scientist"
+    ],
+    "about": "Studies matter, energy, electronics and physical systems."
+   },
+   {
+    "code": "BSc Statistics",
+    "name": "Bachelor of Science (Statistics)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.C. College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Probability",
+     "Statistical Inference",
+     "Regression",
+     "Sampling",
+     "Data Analysis"
+    ],
+    "careers": [
+     "Data Analyst",
+     "Statistical Assistant",
+     "Risk Analyst"
+    ],
+    "about": "Studies probability, statistical modelling and data interpretation."
+   },
+   {
+    "code": "BSc Web & Emerging Technologies",
+    "name": "Bachelor of Science (Web & Emerging Technologies)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.C. College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Web Development",
+     "Programming",
+     "Databases",
+     "Emerging Technologies"
+    ],
+    "careers": [
+     "Web Developer",
+     "Application Developer",
+     "IT Associate"
+    ],
+    "about": "Focuses on web development, modern computing and emerging digital technologies."
+   },
+   {
+    "code": "BSc",
+    "name": "Bachelor of Science",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College",
+     "Jai Hind College",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics",
+     "St. Xavier's College, Mumbai",
+     "Wilson College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Physics",
+     "Chemistry",
+     "Mathematics",
+     "Statistics",
+     "Botany",
+     "Zoology",
+     "Microbiology",
+     "Geology",
+     "Life Science"
+    ],
+    "careers": [
+     "Research assistant",
+     "Laboratory analyst",
+     "Scientific technician",
+     "Data analyst",
+     "MSc or research"
+    ],
+    "about": "Focuses on scientific theory, laboratory experiments and analytical skills. Students choose science subjects and combinations."
+   },
+   {
+    "code": "Cyber Intelligence Dual Degree",
+    "name": "International Dual Degree in Cyber Intelligence (NMIMS B.Sc AI & Cyber Security + Kingston B.Sc (Hons) Cyber Security & Digital Forensics)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Nilkamal School of Mathematics, Applied Statistics & Analytics (NSOMASA)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NMIMS MST"
+    ],
+    "study": [
+     "Programming",
+     "Networks",
+     "Cryptography",
+     "AI for Security",
+     "Ethical Hacking",
+     "Digital Forensics"
+    ],
+    "careers": [
+     "Cybersecurity analyst",
+     "Threat intelligence analyst",
+     "Forensic investigator",
+     "Master's abroad"
+    ],
+    "about": "2 years at NMIMS Mumbai + 1 year at Kingston University London; two awards on completion."
+   },
+   {
+    "code": "MBA Tech",
+    "name": "MBA Tech (B.Tech + MBA in Technology Management)",
+    "level": "Integrated",
+    "offeredAt": [
+     "Mukesh Patel School of Technology Management & Engineering (MPSTME)",
+     "NMIMS Navi Mumbai Campus (Kharghar)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NCET"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "Integrated programme combining a B.Tech with an MBA in Technology Management, offered with engineering and management specializations."
+   }
+  ]
+ },
+ {
+  "slug": "commerce",
+  "name": "Commerce, Management & Finance",
+  "key": "Commerce, Management & Finance",
+  "short": "Commerce",
+  "oneLiner": "B.Com, BMS, BBA and finance courses.",
+  "about": "Commerce, Management & Finance covers B.Com and its specialised forms such as BAF, BBI and BFM, along with BMS and BBA business degrees. It also includes economics, finance, FinTech, retail and tourism management, and integrated BBA+MBA programmes.",
+  "forWho": "For students who like numbers, business and money and want to study commerce, management or finance.",
+  "careers": [
+   "Accountant",
+   "Auditor",
+   "Financial analyst",
+   "Investment Analyst",
+   "Management Trainee",
+   "Business Analyst",
+   "Economist",
+   "Wealth Management Associate"
+  ],
+  "colleges": [
+   "Anil Surendra Modi School of Commerce (ASMSOC)",
+   "H.R. College of Commerce & Economics",
+   "ISME School of Management & Entrepreneurship",
+   "Jai Hind College",
+   "K.C. College",
+   "K.P.B. Hinduja College of Commerce",
+   "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics",
+   "NMIMS Centre for International Studies (CIS)",
+   "NMIMS Navi Mumbai Campus (Kharghar)",
+   "Narsee Monjee College of Commerce & Economics",
+   "Pravin Dalal School of Entrepreneurship & Family Business Management (PDSE&FBM)",
+   "SVKM's Usha Pravin Gandhi College of Arts, Science & Commerce",
+   "Sarla Anil Modi School of Economics (SAMSOE)",
+   "School of Branding and Advertising (SOBA)",
+   "St. Xavier's College, Mumbai",
+   "Sydenham College of Commerce & Economics",
+   "Wilson College"
+  ],
+  "exams": [
+   "Atlas BAT",
+   "Atlas Online Aptitude Test (BSc)",
+   "H-CET 2",
+   "HBSU-CET",
+   "JHC-CEE",
+   "MAH BBA/BMS CET",
+   "NPAT",
+   "XET"
+  ],
+  "programs": [
+   {
+    "code": "B.Com (Hons.) Business Analytics",
+    "name": "Bachelor of Commerce (Honours) with Minor in Business Analytics",
+    "level": "Bachelor-Honours",
+    "offeredAt": [
+     "Anil Surendra Modi School of Commerce (ASMSOC)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": ""
+   },
+   {
+    "code": "B.Com Banking & Financial Analytics",
+    "name": "Bachelor of Commerce (Banking & Financial Analytics)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Sydenham College of Commerce & Economics"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "HBSU-CET"
+    ],
+    "study": [
+     "Banking",
+     "Analytics",
+     "Statistics",
+     "Financial Modelling",
+     "Risk"
+    ],
+    "careers": [
+     "Banking analyst",
+     "Financial analyst",
+     "Risk analyst"
+    ],
+    "about": "Banking and finance with quantitative analytics."
+   },
+   {
+    "code": "B.Com E&A",
+    "name": "Bachelor of Commerce (Economics & Analytics)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Narsee Monjee College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Economics",
+     "Business Statistics",
+     "Econometrics",
+     "Data Analytics (Excel, R/Python)",
+     "Data Visualisation"
+    ],
+    "careers": [
+     "Data/economic analyst",
+     "Business analyst",
+     "Research associate"
+    ],
+    "about": "Commerce degree combining economics with data analytics tools."
+   },
+   {
+    "code": "B.Com Economics",
+    "name": "Bachelor of Commerce (Economics)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Narsee Monjee College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Micro & Macroeconomics",
+     "Indian Economy",
+     "Monetary Economics",
+     "International Trade",
+     "Accounting",
+     "Statistics"
+    ],
+    "careers": [
+     "Economic/research analyst",
+     "Banking",
+     "Policy research",
+     "MA Economics, MBA"
+    ],
+    "about": "Commerce degree with economics as the main specialisation."
+   },
+   {
+    "code": "B.Com Retail Management",
+    "name": "Bachelor of Commerce (Retail Management)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "H.R. College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Retail Operations",
+     "Merchandising",
+     "Marketing",
+     "Customer Relations",
+     "Business Management"
+    ],
+    "careers": [
+     "Retail Manager",
+     "Store Operations Executive",
+     "Merchandiser"
+    ],
+    "about": "Combines commerce fundamentals with retail operations, merchandising and customer management."
+   },
+   {
+    "code": "B.Com Sports Management",
+    "name": "Bachelor of Commerce (Sports Management)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Sydenham College of Commerce & Economics"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "HBSU-CET"
+    ],
+    "study": [
+     "Sports Marketing",
+     "Events",
+     "Management",
+     "Finance"
+    ],
+    "careers": [
+     "Sports marketing",
+     "Event management",
+     "Operations"
+    ],
+    "about": "Commerce and business in sports operations and events."
+   },
+   {
+    "code": "B.Com Tourism & Hospitality Management",
+    "name": "Bachelor of Commerce (Tourism & Hospitality Management)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "H.R. College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Tourism Management",
+     "Hospitality Operations",
+     "Travel Services",
+     "Marketing"
+    ],
+    "careers": [
+     "Hotel Operations Executive",
+     "Travel Consultant",
+     "Tourism Manager"
+    ],
+    "about": "Focuses on tourism operations, hospitality services and customer experience management."
+   },
+   {
+    "code": "B.Com Wealth Management",
+    "name": "Bachelor of Commerce (Wealth Management)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "H.R. College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Financial Planning",
+     "Investments",
+     "Portfolio Management",
+     "Wealth Advisory"
+    ],
+    "careers": [
+     "Wealth Management Associate",
+     "Financial Planner",
+     "Investment Advisor"
+    ],
+    "about": "Studies financial planning, investments and personal wealth advisory services."
+   },
+   {
+    "code": "B.Com",
+    "name": "Bachelor of Commerce",
+    "level": "Bachelor",
+    "offeredAt": [
+     "H.R. College of Commerce & Economics",
+     "Jai Hind College",
+     "K.C. College",
+     "K.P.B. Hinduja College of Commerce",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics",
+     "NMIMS Navi Mumbai Campus (Kharghar)",
+     "Narsee Monjee College of Commerce & Economics",
+     "St. Xavier's College, Mumbai",
+     "Sydenham College of Commerce & Economics",
+     "Wilson College"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Merit"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [
+     "Financial Accounting",
+     "Business Economics",
+     "Business Mathematics",
+     "Management",
+     "Business Communication",
+     "Statistics"
+    ],
+    "careers": [
+     "Accountant",
+     "Banking associate",
+     "Finance executive",
+     "Business analyst",
+     "CA, CS, CMA or MBA pathways"
+    ],
+    "about": "Covers accounting, economics, business operations and financial management."
+   },
+   {
+    "code": "BA Economics",
+    "name": "Bachelor of Arts (Economics)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Jai Hind College",
+     "K.C. College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Microeconomics",
+     "Macroeconomics",
+     "Statistics",
+     "Mathematics",
+     "Economic Policy"
+    ],
+    "careers": [
+     "Economist",
+     "Research Analyst",
+     "Policy Analyst",
+     "Banking",
+     "Consulting"
+    ],
+    "about": "Studies economic systems, markets, public finance and policymaking. Builds quantitative and analytical skills."
+   },
+   {
+    "code": "BAF + CMA",
+    "name": "B.Com Accounting & Finance with Cost & Management Accountant",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.P.B. Hinduja College of Commerce"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Financial & Cost Accounting",
+     "Taxation",
+     "Auditing",
+     "Management Accounting",
+     "Corporate Finance"
+    ],
+    "careers": [
+     "Cost accountant",
+     "Management accountant",
+     "Audit associate",
+     "CMA"
+    ],
+    "about": "BAF degree with embedded CMA preparation."
+   },
+   {
+    "code": "BAF",
+    "name": "Bachelor of Commerce (Accounting and Finance)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "H.R. College of Commerce & Economics",
+     "Jai Hind College",
+     "K.C. College",
+     "K.P.B. Hinduja College of Commerce",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics",
+     "Narsee Monjee College of Commerce & Economics",
+     "St. Xavier's College, Mumbai",
+     "Sydenham College of Commerce & Economics",
+     "Wilson College"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Merit"
+    ],
+    "exams": [
+     "JHC-CEE"
+    ],
+    "study": [
+     "Financial Accounting",
+     "Financial Markets",
+     "Taxation",
+     "Business Law",
+     "Spreadsheets",
+     "Financial Management"
+    ],
+    "careers": [
+     "Auditor",
+     "Tax associate",
+     "Financial analyst",
+     "Accountant",
+     "CA, CFA or finance postgraduate pathways"
+    ],
+    "about": "Specialised commerce degree focused on accounting, financial markets, auditing and taxation."
+   },
+   {
+    "code": "BBA Branding & Advertising",
+    "name": "Bachelor of Business Administration in Branding & Advertising",
+    "level": "Bachelor",
+    "offeredAt": [
+     "School of Branding and Advertising (SOBA)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "Marketing course about brands, ads, social media and creative campaigns."
+   },
+   {
+    "code": "BBA FinTech",
+    "name": "Bachelor of Business Administration (FinTech)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Anil Surendra Modi School of Commerce (ASMSOC)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "Business + finance technology – digital payments, UPI, banking apps, blockchain."
+   },
+   {
+    "code": "BBA Finance",
+    "name": "Bachelor of Business Administration in Finance",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Pravin Dalal School of Entrepreneurship & Family Business Management (PDSE&FBM)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "BBA focused on finance – investments, company finance, markets."
+   },
+   {
+    "code": "BBA Hospitality",
+    "name": "Bachelor of Business Administration (Hospitality Management)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "NMIMS Navi Mumbai Campus (Kharghar)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [
+     "Hospitality Operations",
+     "Food & Beverage",
+     "Front Office",
+     "Hospitality Marketing",
+     "Revenue Management"
+    ],
+    "careers": [
+     "Hotel management trainee",
+     "Guest relations",
+     "F&B manager",
+     "Events"
+    ],
+    "about": "BBA focused on hotel, hospitality and service-industry management."
+   },
+   {
+    "code": "BBA IB&F",
+    "name": "Bachelor of Business Administration (International Business and Finance)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "NMIMS Centre for International Studies (CIS)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [
+     "International Business",
+     "Corporate Finance",
+     "Global Economics",
+     "International Marketing",
+     "Financial Markets"
+    ],
+    "careers": [
+     "International business analyst",
+     "Finance analyst",
+     "Global marketing associate",
+     "Master's abroad / MBA"
+    ],
+    "about": "BBA in International Business and Finance offered by NMIMS CIS in collaboration with the University of Essex, UK (subject to approval)."
+   },
+   {
+    "code": "BBA International Business",
+    "name": "Bachelor of Business Administration (International Business)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "NMIMS Centre for International Studies (CIS)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "Business course with 2 years in Mumbai + 1 year in London (Kingston University). You get two degrees."
+   },
+   {
+    "code": "BBA LL.B.",
+    "name": "Bachelor of Business Administration and Bachelor of Laws (BBA LL.B.)",
+    "level": "Integrated",
+    "offeredAt": [],
+    "routes": [],
+    "exams": [],
+    "study": [
+     "Law",
+     "Management",
+     "Policy",
+     "Legal reasoning"
+    ],
+    "careers": [
+     "Lawyer (subject to licensing)",
+     "Legal analyst"
+    ],
+    "about": "Integrated law and business degree with practical legal training."
+   },
+   {
+    "code": "BBA Tourism",
+    "name": "Bachelor of Business Administration (Tourism Management)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "NMIMS Navi Mumbai Campus (Kharghar)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [
+     "Tourism Management",
+     "Travel Operations",
+     "Destination Marketing",
+     "Aviation & Ticketing",
+     "Events"
+    ],
+    "careers": [
+     "Travel consultant",
+     "Tour operations",
+     "Tourism marketing",
+     "Airline/airport services"
+    ],
+    "about": "BBA focused on travel, tourism and destination management."
+   },
+   {
+    "code": "BBA",
+    "name": "Bachelor of Business Administration",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Anil Surendra Modi School of Commerce (ASMSOC)",
+     "H.R. College of Commerce & Economics",
+     "ISME School of Management & Entrepreneurship",
+     "Jai Hind College",
+     "K.C. College",
+     "NMIMS Navi Mumbai Campus (Kharghar)"
+    ],
+    "routes": [
+     "Cap Round",
+     "Entrance Exam"
+    ],
+    "exams": [
+     "Atlas BAT",
+     "H-CET 2",
+     "MAH BBA/BMS CET",
+     "NPAT"
+    ],
+    "study": [
+     "Business Management",
+     "Accounting",
+     "Business Statistics",
+     "Marketing",
+     "Entrepreneurship",
+     "Operations"
+    ],
+    "careers": [
+     "Business Analyst",
+     "Management Trainee",
+     "Operations Executive",
+     "Consultant"
+    ],
+    "about": "Industry-oriented business degree with management, analytics and business-process applications."
+   },
+   {
+    "code": "BBA-DB",
+    "name": "Bachelor of Business Administration (Digital Business)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.P.B. Hinduja College of Commerce"
+    ],
+    "routes": [
+     "Cap Round",
+     "Entrance Exam"
+    ],
+    "exams": [
+     "MAH BBA/BMS CET"
+    ],
+    "study": [
+     "Management",
+     "Digital Marketing",
+     "E-commerce",
+     "Business Analytics",
+     "Digital Transformation"
+    ],
+    "careers": [
+     "Digital marketing executive",
+     "E-commerce manager",
+     "Business analyst"
+    ],
+    "about": "AICTE BBA focused on digital business, e-commerce and digital marketing."
+   },
+   {
+    "code": "BBI",
+    "name": "Bachelor of Commerce (Banking & Insurance)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "H.R. College of Commerce & Economics",
+     "Jai Hind College",
+     "K.C. College",
+     "K.P.B. Hinduja College of Commerce",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics",
+     "Sydenham College of Commerce & Economics"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Merit"
+    ],
+    "exams": [
+     "JHC-CEE"
+    ],
+    "study": [
+     "Banking",
+     "Insurance",
+     "Risk Management",
+     "Financial Services",
+     "Business Law"
+    ],
+    "careers": [
+     "Banking Officer",
+     "Insurance Analyst",
+     "Risk Analyst",
+     "Financial Services Associate"
+    ],
+    "about": "Covers banking operations, insurance products, risk management and financial services."
+   },
+   {
+    "code": "BBMM",
+    "name": "Bachelor in Business Management & Marketing (BBMM)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Pravin Dalal School of Entrepreneurship & Family Business Management (PDSE&FBM)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [
+     "Principles of Management",
+     "Marketing Management",
+     "Consumer Behaviour",
+     "Entrepreneurship",
+     "Family Business Management",
+     "Finance basics",
+     "Sales & Distribution"
+    ],
+    "careers": [
+     "Family-business leader",
+     "Entrepreneur",
+     "Marketing executive",
+     "Business development associate"
+    ],
+    "about": "3-year management programme with a marketing focus, aimed at entrepreneurs and family-business successors."
+   },
+   {
+    "code": "BDS",
+    "name": "Bachelor in Digital Strategy",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Jai Hind College"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "JHC-CEE"
+    ],
+    "study": [
+     "Digital Marketing",
+     "Business Strategy",
+     "Consumer Insights",
+     "Digital Analytics"
+    ],
+    "careers": [
+     "Digital Strategist",
+     "Growth Marketing Associate",
+     "Brand Executive"
+    ],
+    "about": "Combines digital marketing, business strategy and data-driven communication."
+   },
+   {
+    "code": "BFM + CFP",
+    "name": "B.Com Financial Markets with Certified Financial Planner",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.P.B. Hinduja College of Commerce"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Equity & Debt Markets",
+     "Derivatives",
+     "Financial Planning",
+     "Retirement & Tax Planning",
+     "Insurance"
+    ],
+    "careers": [
+     "Financial planner",
+     "Wealth advisor",
+     "Investment associate"
+    ],
+    "about": "BFM degree with embedded Certified Financial Planner preparation."
+   },
+   {
+    "code": "BFM",
+    "name": "Bachelor of Commerce (Financial Markets)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "H.R. College of Commerce & Economics",
+     "Jai Hind College",
+     "K.C. College",
+     "K.P.B. Hinduja College of Commerce",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics",
+     "Narsee Monjee College of Commerce & Economics",
+     "Wilson College"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Merit"
+    ],
+    "exams": [
+     "JHC-CEE"
+    ],
+    "study": [
+     "Equity Markets",
+     "Derivatives",
+     "Portfolio Management",
+     "Investment Analysis",
+     "Economics"
+    ],
+    "careers": [
+     "Investment Analyst",
+     "Equity Research Associate",
+     "Wealth Manager",
+     "Trader"
+    ],
+    "about": "Studies investment markets, securities, trading and financial analysis."
+   },
+   {
+    "code": "BIA (Actuarial)",
+    "name": "Bachelor of Commerce (Banking, Insurance & Actuarial Studies)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Banking Operations",
+     "Insurance",
+     "Actuarial Mathematics",
+     "Probability & Statistics",
+     "Risk Management"
+    ],
+    "careers": [
+     "Actuarial/insurance analyst",
+     "Banking officer",
+     "Risk analyst",
+     "Actuarial exams (IAI)"
+    ],
+    "about": "Banking and insurance degree with an actuarial (maths and statistics) track. Needs Maths & Stats in Class 12."
+   },
+   {
+    "code": "BIA",
+    "name": "Bachelor in International Accounting",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Jai Hind College"
+    ],
+    "routes": [],
+    "exams": [],
+    "study": [
+     "International Accounting",
+     "Financial Reporting",
+     "Audit",
+     "Taxation"
+    ],
+    "careers": [
+     "International Accounting Associate",
+     "Audit Associate",
+     "Finance Analyst"
+    ],
+    "about": "Focuses on accounting practices and financial reporting in an international business context."
+   },
+   {
+    "code": "BIM",
+    "name": "Bachelor of Commerce (Investment Management)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.P.B. Hinduja College of Commerce"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Financial Markets",
+     "Security Analysis",
+     "Portfolio Management",
+     "Mutual Funds",
+     "Derivatives",
+     "Financial Planning"
+    ],
+    "careers": [
+     "Investment analyst",
+     "Wealth/portfolio associate",
+     "Mutual-fund executive",
+     "CFA, CFP"
+    ],
+    "about": "Commerce degree on investing, portfolio management and capital markets."
+   },
+   {
+    "code": "BLSCM",
+    "name": "Bachelor of Commerce (Logistics & Supply Chain Management)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.P.B. Hinduja College of Commerce"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Logistics Management",
+     "Supply Chain",
+     "Warehousing",
+     "Shipping & Freight",
+     "Procurement",
+     "Inventory Management"
+    ],
+    "careers": [
+     "Logistics executive",
+     "Supply chain analyst",
+     "Procurement associate",
+     "Freight forwarding"
+    ],
+    "about": "Commerce degree on logistics, shipping, warehousing and supply chains."
+   },
+   {
+    "code": "BMF",
+    "name": "Bachelor of Commerce (Management & Finance)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics",
+     "Narsee Monjee College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Financial Accounting",
+     "Corporate Finance",
+     "Management",
+     "Economics",
+     "Business Statistics",
+     "Research Project (Year 4)"
+    ],
+    "careers": [
+     "Finance executive",
+     "Analyst",
+     "Management trainee",
+     "CA, CFA or MBA pathways"
+    ],
+    "about": "Honours-track commerce degree (renamed from B.Com Hons. under NEP) with management and finance focus; honours after year 4."
+   },
+   {
+    "code": "BMS",
+    "name": "Bachelor of Commerce (Management Studies)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "H.R. College of Commerce & Economics",
+     "Jai Hind College",
+     "K.C. College",
+     "K.P.B. Hinduja College of Commerce",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics",
+     "Narsee Monjee College of Commerce & Economics",
+     "SVKM's Usha Pravin Gandhi College of Arts, Science & Commerce",
+     "St. Xavier's College, Mumbai",
+     "Sydenham College of Commerce & Economics",
+     "Wilson College"
+    ],
+    "routes": [
+     "Cap Round",
+     "Entrance Exam",
+     "Merit"
+    ],
+    "exams": [
+     "H-CET 2",
+     "HBSU-CET",
+     "MAH BBA/BMS CET",
+     "XET"
+    ],
+    "study": [
+     "Management",
+     "Marketing",
+     "Finance",
+     "HR",
+     "Business Economics",
+     "Entrepreneurship"
+    ],
+    "careers": [
+     "Marketing executive",
+     "Management trainee",
+     "Business analyst",
+     "Entrepreneur",
+     "HR associate",
+     "MBA"
+    ],
+    "about": "Business-focused programme covering marketing, management, finance and organisational decision-making."
+   },
+   {
+    "code": "BSc (Hons.) Finance",
+    "name": "Bachelor of Science (Honours) in Finance",
+    "level": "Bachelor-Honours",
+    "offeredAt": [
+     "ISME School of Management & Entrepreneurship"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "Atlas Online Aptitude Test (BSc)"
+    ],
+    "study": [
+     "Financial analysis",
+     "Investments",
+     "Statistics",
+     "Business"
+    ],
+    "careers": [
+     "Financial analyst",
+     "Investment associate"
+    ],
+    "about": "Finance-focused quantitative and business education."
+   },
+   {
+    "code": "BSc Economics & Data Analytics",
+    "name": "Bachelor of Science (Economics & Data Analytics)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "ISME School of Management & Entrepreneurship"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "Atlas BAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "Economics combined with data analytics – 3 years, or 4 years with Honours."
+   },
+   {
+    "code": "BSc Economics",
+    "name": "Bachelor of Science (Economics)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "NMIMS Navi Mumbai Campus (Kharghar)",
+     "Sarla Anil Modi School of Economics (SAMSOE)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "Economics with strong Maths and Stats – how countries, markets and money work."
+   },
+   {
+    "code": "BSc FMA",
+    "name": "Bachelor of Science (Financial Markets & Analytics)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.P.B. Hinduja College of Commerce"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Financial Markets",
+     "Statistics",
+     "Financial Modelling",
+     "Data Analytics",
+     "Investment Analysis"
+    ],
+    "careers": [
+     "Financial/data analyst",
+     "Research associate",
+     "Trading operations"
+    ],
+    "about": "Science-track finance degree combining markets with quantitative analytics."
+   },
+   {
+    "code": "BSc Finance",
+    "name": "Bachelor of Science (Finance)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Anil Surendra Modi School of Commerce (ASMSOC)",
+     "NMIMS Navi Mumbai Campus (Kharghar)",
+     "Sydenham College of Commerce & Economics"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Merit"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [
+     "Financial Mathematics",
+     "Statistics",
+     "Corporate Finance",
+     "Investments"
+    ],
+    "careers": [
+     "Financial analyst",
+     "Risk analyst",
+     "Investment research"
+    ],
+    "about": "Quantitative finance, modelling and financial decisions."
+   },
+   {
+    "code": "BSc Fintech (AEDP)",
+    "name": "Bachelor of Science (Fintech) – Apprenticeship Embedded",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Sydenham College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Fintech",
+     "Digital Payments",
+     "Banking Technology",
+     "Data Analytics",
+     "Apprenticeship"
+    ],
+    "careers": [
+     "Fintech operations/analyst",
+     "Digital banking associate"
+    ],
+    "about": "Fintech degree with an industry apprenticeship built into the programme."
+   },
+   {
+    "code": "BSc Luxury Brand & Retail Management",
+    "name": "Bachelor of Science (Luxury Brand & Retail Management)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Sydenham College of Commerce & Economics"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "HBSU-CET"
+    ],
+    "study": [
+     "Luxury Branding",
+     "Retail",
+     "Consumer Behaviour",
+     "Marketing"
+    ],
+    "careers": [
+     "Luxury brand executive",
+     "Retail manager",
+     "Strategist"
+    ],
+    "about": "Luxury branding, consumer behaviour and retail."
+   },
+   {
+    "code": "IBCOM",
+    "name": "B.Com International Accounting (ACCA embedded)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.P.B. Hinduja College of Commerce"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Financial Reporting (IFRS)",
+     "Audit & Assurance",
+     "Taxation",
+     "Performance Management",
+     "Business Law"
+    ],
+    "careers": [
+     "Audit associate (Big 4)",
+     "International accountant",
+     "ACCA"
+    ],
+    "about": "Commerce degree with integrated ACCA (UK) papers."
+   },
+   {
+    "code": "Integrated BBA+MBA (Family Business)",
+    "name": "Integrated BBA + MBA in Family Business",
+    "level": "Integrated",
+    "offeredAt": [
+     "Pravin Dalal School of Entrepreneurship & Family Business Management (PDSE&FBM)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": ""
+   },
+   {
+    "code": "Integrated BBA+MBA",
+    "name": "Integrated BBA + MBA",
+    "level": "Integrated",
+    "offeredAt": [
+     "Anil Surendra Modi School of Commerce (ASMSOC)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "One 5-year course that gives you both BBA and MBA – no separate MBA entrance needed."
+   }
+  ]
+ },
+ {
+  "slug": "arts",
+  "name": "Arts, Psychology & Media",
+  "key": "Arts, Psychology & Media",
+  "short": "Arts",
+  "oneLiner": "Humanities, psychology and mass communication courses.",
+  "about": "Arts, Psychology & Media covers humanities degrees such as English Literature, History, Political Science, Sociology and Hindi, plus Psychology and Applied Psychology. It also includes mass communication degrees (BMM and BAMMC), filmmaking, entertainment and sports management, Liberal Arts and BA Economics.",
+  "forWho": "For students who like reading, writing, people and media and want to work with ideas or communication.",
+  "careers": [
+   "Journalist",
+   "Copywriter",
+   "PR Executive",
+   "Content Creator",
+   "Researcher",
+   "Policy analyst",
+   "Writer",
+   "Editor"
+  ],
+  "colleges": [
+   "Elphinstone College",
+   "H.R. College of Commerce & Economics",
+   "Jai Hind College",
+   "Jyoti Dalal School of Liberal Arts (JDSOLA)",
+   "K.C. College",
+   "K.P.B. Hinduja College of Commerce",
+   "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics",
+   "NMIMS Navi Mumbai Campus (Kharghar)",
+   "SVKM's Usha Pravin Gandhi College of Arts, Science & Commerce",
+   "St. Xavier's College, Mumbai",
+   "Wilson College"
+  ],
+  "exams": [
+   "JDSOLA Applied Psychology Entrance Test",
+   "JHC-CEE",
+   "NPAT",
+   "XET"
+  ],
+  "programs": [
+   {
+    "code": "BA Economics",
+    "name": "Bachelor of Arts (Economics)",
+    "level": "Bachelor",
+    "offeredAt": [],
+    "routes": [],
+    "exams": [],
+    "study": [
+     "Microeconomics",
+     "Macroeconomics",
+     "Statistics",
+     "Mathematics",
+     "Economic Policy"
+    ],
+    "careers": [
+     "Economist",
+     "Research Analyst",
+     "Policy Analyst",
+     "Banking",
+     "Consulting"
+    ],
+    "about": "Studies economic systems, markets, public finance and policymaking. Builds quantitative and analytical skills."
+   },
+   {
+    "code": "BA English (Hons.) + Media",
+    "name": "Bachelor of Arts (English Hons.) with Media as Minor",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "English Literature",
+     "Literary Theory",
+     "Writing",
+     "Media Studies"
+    ],
+    "careers": [
+     "Writer",
+     "Editor",
+     "Content strategist",
+     "Journalist"
+    ],
+    "about": "English honours degree with a media-studies minor (started 2025-26)."
+   },
+   {
+    "code": "BA English Literature",
+    "name": "Bachelor of Arts (English Literature)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College",
+     "Jai Hind College",
+     "K.C. College",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "English Literature",
+     "Literary Criticism",
+     "Poetry",
+     "Drama",
+     "Communication"
+    ],
+    "careers": [
+     "Writer",
+     "Editor",
+     "Journalist",
+     "Content Strategist",
+     "Publishing"
+    ],
+    "about": "Studies literature, language, criticism and communication. Develops research, writing and interpretation skills."
+   },
+   {
+    "code": "BA Entertainment & Sports Management",
+    "name": "Bachelor of Arts (Entertainment & Sports Management)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.C. College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Event Management",
+     "Sports Marketing",
+     "Entertainment Business",
+     "Operations"
+    ],
+    "careers": [
+     "Event Executive",
+     "Sports Marketing Associate",
+     "Entertainment Manager"
+    ],
+    "about": "Focuses on entertainment businesses, events, sports operations and marketing."
+   },
+   {
+    "code": "BA FTNMP",
+    "name": "Bachelor of Arts (Film, Television & New Media Production)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "SVKM's Usha Pravin Gandhi College of Arts, Science & Commerce"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Screenwriting",
+     "Direction",
+     "Cinematography",
+     "Editing",
+     "Sound",
+     "TV Production",
+     "New Media"
+    ],
+    "careers": [
+     "Filmmaker",
+     "Video editor",
+     "Assistant director",
+     "Content producer"
+    ],
+    "about": "Hands-on degree in film, TV and digital-media production."
+   },
+   {
+    "code": "BA Filmmaking & Media Production",
+    "name": "Bachelor of Arts (Filmmaking & Media Production)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "K.C. College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Film Production",
+     "Screenwriting",
+     "Cinematography",
+     "Editing",
+     "Media Studies"
+    ],
+    "careers": [
+     "Filmmaker",
+     "Video Editor",
+     "Production Assistant"
+    ],
+    "about": "Studies filmmaking, audiovisual storytelling and media production."
+   },
+   {
+    "code": "BA Geography",
+    "name": "Bachelor of Arts (Geography)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Physical Geography",
+     "Human Geography",
+     "Cartography",
+     "GIS",
+     "Environmental Studies"
+    ],
+    "careers": [
+     "GIS analyst",
+     "Urban planning assistant",
+     "Environmental researcher",
+     "Civil services"
+    ],
+    "about": "Studies physical and human geography, maps and environment."
+   },
+   {
+    "code": "BA Gujarati",
+    "name": "Bachelor of Arts (Gujarati)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Gujarati Literature",
+     "Poetry",
+     "Prose",
+     "Grammar",
+     "Literary Criticism"
+    ],
+    "careers": [
+     "Writer",
+     "Translator",
+     "Editor",
+     "Journalist",
+     "Teacher (after B.Ed)"
+    ],
+    "about": "Studies Gujarati language and literature."
+   },
+   {
+    "code": "BA Hindi",
+    "name": "Bachelor of Arts (Hindi)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College",
+     "K.C. College",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Hindi Literature",
+     "Poetry",
+     "Prose",
+     "Literary Criticism"
+    ],
+    "careers": [
+     "Writer",
+     "Translator",
+     "Editor",
+     "Teacher after required qualifications"
+    ],
+    "about": "Studies Hindi literature, language, culture and communication."
+   },
+   {
+    "code": "BA History",
+    "name": "Bachelor of Arts (History)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College",
+     "Jai Hind College",
+     "K.C. College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Indian History",
+     "World History",
+     "Historical Research",
+     "Political and Cultural History"
+    ],
+    "careers": [
+     "Historian",
+     "Researcher",
+     "Archivist",
+     "Heritage Professional",
+     "Civil Services"
+    ],
+    "about": "Studies historical events, societies and political developments. Builds historical research and critical analysis skills."
+   },
+   {
+    "code": "BA Liberal Arts",
+    "name": "Bachelor of Arts (Liberal Arts)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Jyoti Dalal School of Liberal Arts (JDSOLA)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NPAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "A mix-and-match degree – try many subjects first, then pick your main subject."
+   },
+   {
+    "code": "BA Marathi",
+    "name": "Bachelor of Arts (Marathi)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Marathi Literature",
+     "Poetry",
+     "Prose",
+     "Grammar",
+     "Literary Criticism"
+    ],
+    "careers": [
+     "Writer",
+     "Translator",
+     "Editor",
+     "Journalist",
+     "Teacher (after B.Ed)"
+    ],
+    "about": "Studies Marathi language and literature."
+   },
+   {
+    "code": "BA Philosophy",
+    "name": "Bachelor of Arts (Philosophy)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Logic",
+     "Ethics",
+     "Indian Philosophy",
+     "Western Philosophy",
+     "Political Philosophy"
+    ],
+    "careers": [
+     "Researcher",
+     "Writer",
+     "Policy/ethics roles",
+     "Law, civil services, postgraduate study"
+    ],
+    "about": "Studies logic, ethics and major philosophical traditions."
+   },
+   {
+    "code": "BA Political Science",
+    "name": "Bachelor of Arts (Political Science)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College",
+     "K.C. College",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Political Theory",
+     "Indian Politics",
+     "Public Administration",
+     "International Relations"
+    ],
+    "careers": [
+     "Policy Analyst Trainee",
+     "Research Assistant",
+     "Civil Services"
+    ],
+    "about": "Studies governance, political institutions, public policy and international relations."
+   },
+   {
+    "code": "BA Psychology",
+    "name": "Bachelor of Arts (Psychology)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College",
+     "Jai Hind College",
+     "K.C. College",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "General Psychology",
+     "Social Psychology",
+     "Developmental Psychology",
+     "Research Methods",
+     "Statistics"
+    ],
+    "careers": [
+     "HR",
+     "Behavioural Research",
+     "Research Assistant",
+     "Further Psychology Studies"
+    ],
+    "about": "Studies human behaviour, cognition, emotion and psychological research. Provides a foundation for postgraduate psychology training."
+   },
+   {
+    "code": "BA Sociology",
+    "name": "Bachelor of Arts (Sociology)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College",
+     "K.C. College",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Social Theory",
+     "Indian Society",
+     "Research Methods",
+     "Social Institutions"
+    ],
+    "careers": [
+     "Social Researcher",
+     "NGO Associate",
+     "Policy Research Assistant"
+    ],
+    "about": "Studies society, culture, inequality and social institutions."
+   },
+   {
+    "code": "BA",
+    "name": "Bachelor of Arts",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Elphinstone College",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics",
+     "St. Xavier's College, Mumbai",
+     "Wilson College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Economics",
+     "Psychology",
+     "English",
+     "History",
+     "Political Science",
+     "Sociology",
+     "AIHCA"
+    ],
+    "careers": [
+     "Researcher",
+     "Journalist",
+     "Policy analyst",
+     "Content writer",
+     "Social-sector professional",
+     "Postgraduate study"
+    ],
+    "about": "Studies humanities and social sciences, with subjects such as Economics, Psychology, History and Political Science."
+   },
+   {
+    "code": "BAMMC",
+    "name": "Bachelor of Arts (Multimedia & Mass Communication)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "H.R. College of Commerce & Economics",
+     "K.C. College",
+     "K.P.B. Hinduja College of Commerce",
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics",
+     "SVKM's Usha Pravin Gandhi College of Arts, Science & Commerce",
+     "Wilson College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Journalism",
+     "Advertising",
+     "Public Relations",
+     "Media Studies",
+     "Digital Communication"
+    ],
+    "careers": [
+     "Journalist",
+     "Copywriter",
+     "PR Executive",
+     "Content Creator",
+     "Media Planner"
+    ],
+    "about": "Covers journalism, advertising, public relations and digital media. Develops writing and media production skills."
+   },
+   {
+    "code": "BMM",
+    "name": "Bachelor of Arts (Mass Communication & Journalism)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Jai Hind College",
+     "St. Xavier's College, Mumbai"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "JHC-CEE",
+     "XET"
+    ],
+    "study": [
+     "Journalism",
+     "Mass Communication",
+     "Media Research",
+     "Advertising",
+     "Media Production",
+     "Digital Communication"
+    ],
+    "careers": [
+     "Journalist",
+     "PR executive",
+     "Copywriter",
+     "Content creator",
+     "Advertising executive",
+     "Media producer"
+    ],
+    "about": "Studies journalism, advertising, digital media and content production. Previously called BMM."
+   },
+   {
+    "code": "BSc Applied Psychology",
+    "name": "Bachelor of Science (Applied Psychology)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Jyoti Dalal School of Liberal Arts (JDSOLA)",
+     "NMIMS Navi Mumbai Campus (Kharghar)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "JDSOLA Applied Psychology Entrance Test"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "Study how people think, feel and behave."
+   },
+   {
+    "code": "BSc Psychology (Hons.)",
+    "name": "Bachelor of Science (Psychology) (Hons.)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Mithibai College of Arts, Chauhan Institute of Science & Amrutben Jivanlal College of Commerce & Economics"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "General & Biological Psychology",
+     "Cognitive Psychology",
+     "Statistics",
+     "Research Methods",
+     "Abnormal Psychology"
+    ],
+    "careers": [
+     "Research assistant",
+     "HR",
+     "Counselling/clinical (after MA/M.Sc)"
+    ],
+    "about": "Science-faculty psychology honours degree."
+   }
+  ]
+ },
+ {
+  "slug": "law",
+  "name": "Law",
+  "key": "Law",
+  "short": "Law",
+  "oneLiner": "BBA LL.B. and BA LL.B. integrated law degrees.",
+  "about": "Law covers integrated law degrees: BBA LL.B. and BA LL.B. The BBA LL.B. combines law with business subjects.",
+  "forWho": "For students who want to study law, with or without a business component.",
+  "careers": [
+   "Lawyer (subject to licensing)",
+   "Legal analyst"
+  ],
+  "colleges": [
+   "ATLAS School of Law",
+   "Government Law College, Mumbai",
+   "Kirit P. Mehta School of Law (KPMSOL)",
+   "NMIMS Navi Mumbai Campus (Kharghar)",
+   "SVKM's Jitendra Chauhan College of Law",
+   "SVKM's Pravin Gandhi College of Law"
+  ],
+  "exams": [
+   "Atlas LAT",
+   "MAH-LL.B. 3-Yr CET",
+   "MAH-LL.B. 5-Yr CET",
+   "NLAT"
+  ],
+  "programs": [
+   {
+    "code": "BA LL.B.",
+    "name": "Bachelor of Arts and Bachelor of Laws (BA LL.B.)",
+    "level": "Integrated",
+    "offeredAt": [
+     "Government Law College, Mumbai",
+     "Kirit P. Mehta School of Law (KPMSOL)",
+     "NMIMS Navi Mumbai Campus (Kharghar)",
+     "SVKM's Pravin Gandhi College of Law"
+    ],
+    "routes": [
+     "Cap Round",
+     "Entrance Exam"
+    ],
+    "exams": [
+     "MAH-LL.B. 5-Yr CET",
+     "NLAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "5-year law degree right after Class 12 – arts subjects + law."
+   },
+   {
+    "code": "BBA LL.B.",
+    "name": "Bachelor of Business Administration and Bachelor of Laws (BBA LL.B.)",
+    "level": "Integrated",
+    "offeredAt": [
+     "ATLAS School of Law",
+     "Kirit P. Mehta School of Law (KPMSOL)",
+     "NMIMS Navi Mumbai Campus (Kharghar)"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "Atlas LAT",
+     "NLAT"
+    ],
+    "study": [
+     "Law",
+     "Management",
+     "Policy",
+     "Legal reasoning"
+    ],
+    "careers": [
+     "Lawyer (subject to licensing)",
+     "Legal analyst"
+    ],
+    "about": "Integrated law and business degree with practical legal training."
+   },
+   {
+    "code": "LL.B. (3-yr)",
+    "name": "Bachelor of Laws (3 years, after graduation)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Government Law College, Mumbai",
+     "SVKM's Jitendra Chauhan College of Law"
+    ],
+    "routes": [
+     "Cap Round",
+     "Entrance Exam"
+    ],
+    "exams": [
+     "MAH-LL.B. 3-Yr CET"
+    ],
+    "study": [
+     "Constitutional Law",
+     "Contracts",
+     "Torts",
+     "Criminal Law",
+     "Family Law",
+     "Jurisprudence",
+     "Procedural Laws",
+     "Moot Court"
+    ],
+    "careers": [
+     "Advocate",
+     "Corporate/legal associate",
+     "Judiciary (after judicial exams)",
+     "Legal advisor"
+    ],
+    "about": "Law degree for graduates of any stream – not open to Class 12 students."
+   }
+  ]
+ },
+ {
+  "slug": "extra",
+  "name": "Design, Architecture & More",
+  "key": "Extra",
+  "short": "Extra",
+  "oneLiner": "Design, vocational, architecture and actuarial courses.",
+  "about": "Extra covers courses outside the main streams. These include BDes degrees at ISDI, the two B.Tech courses at ISDI (Design Engineering and AI Integrated Design), BVoc programmes in software development, travel and tourism and theatre, the B.Arch, and actuarial science and quantitative finance (BAQF).",
+  "forWho": "For students who want a design, vocational or niche route.",
+  "careers": [
+   "Product designer",
+   "UX designer",
+   "Interior designer",
+   "Animator",
+   "Actuarial Analyst",
+   "Software Developer",
+   "Travel Consultant",
+   "Fashion designer"
+  ],
+  "colleges": [
+   "Balwant Sheth School of Architecture (BSSA)",
+   "ISDI School of Design & Innovation",
+   "Jai Hind College",
+   "National Institute of Fashion Technology (NIFT) Mumbai",
+   "School of Design (SOD)",
+   "Wilson College"
+  ],
+  "exams": [
+   "ISDI DAT",
+   "JHC-CEE",
+   "NIFTEE",
+   "uGDX Challenge"
+  ],
+  "programs": [
+   {
+    "code": "B.Arch",
+    "name": "Bachelor of Architecture",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Balwant Sheth School of Architecture (BSSA)"
+    ],
+    "routes": [],
+    "exams": [],
+    "study": [],
+    "careers": [],
+    "about": "5-year course to become an architect – design buildings and spaces."
+   },
+   {
+    "code": "B.F.Tech",
+    "name": "Bachelor of Fashion Technology (Apparel Production)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "National Institute of Fashion Technology (NIFT) Mumbai"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "NIFTEE"
+    ],
+    "study": [
+     "Apparel Manufacturing",
+     "Production Planning",
+     "Quality",
+     "Industrial Engineering",
+     "Supply Chain",
+     "CAD/CAM"
+    ],
+    "careers": [
+     "Production manager",
+     "Quality manager",
+     "Merchandiser",
+     "Supply-chain/sourcing executive"
+    ],
+    "about": "Technology and management of apparel manufacturing. Maths needed in Class 12."
+   },
+   {
+    "code": "B.Tech",
+    "name": "Bachelor of Technology",
+    "level": "Bachelor",
+    "offeredAt": [
+     "ISDI School of Design & Innovation"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "uGDX Challenge"
+    ],
+    "study": [
+     "Computing, engineering, AI and technology (track-specific)"
+    ],
+    "careers": [
+     "Software engineer",
+     "Technologist"
+    ],
+    "about": "Engineering and technology with applied projects."
+   },
+   {
+    "code": "BAQF",
+    "name": "Bachelor in Actuarial Science & Quantitative Finance",
+    "level": "Bachelor",
+    "offeredAt": [
+     "Jai Hind College"
+    ],
+    "routes": [
+     "Entrance Exam"
+    ],
+    "exams": [
+     "JHC-CEE"
+    ],
+    "study": [
+     "Probability",
+     "Statistics",
+     "Financial Mathematics",
+     "Risk Modelling",
+     "Quantitative Finance"
+    ],
+    "careers": [
+     "Actuarial Analyst",
+     "Risk Analyst",
+     "Quantitative Finance Associate"
+    ],
+    "about": "Combines mathematics, statistics and finance to analyse financial risk and uncertainty."
+   },
+   {
+    "code": "BDes Accessory Design",
+    "name": "Bachelor of Design (Accessory Design)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "ISDI School of Design & Innovation",
+     "National Institute of Fashion Technology (NIFT) Mumbai"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "ISDI DAT",
+     "NIFTEE"
+    ],
+    "study": [
+     "Accessory & Lifestyle Product Design",
+     "Materials",
+     "CAD",
+     "Prototyping"
+    ],
+    "careers": [
+     "Accessory designer",
+     "Product designer",
+     "Jewellery designer"
+    ],
+    "about": "Design of fashion and lifestyle accessories (jewellery, bags, footwear, products)."
+   },
+   {
+    "code": "BDes Animation & VFX",
+    "name": "Bachelor of Design (Animation & VFX)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "ISDI School of Design & Innovation"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "ISDI DAT"
+    ],
+    "study": [
+     "3D animation",
+     "VFX",
+     "Motion",
+     "Storytelling"
+    ],
+    "careers": [
+     "Animator",
+     "VFX artist"
+    ],
+    "about": "Create digital animation, motion graphics and visual effects."
+   },
+   {
+    "code": "BDes Communication Design",
+    "name": "Bachelor of Design (Communication Design)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "ISDI School of Design & Innovation"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "ISDI DAT"
+    ],
+    "study": [
+     "Typography",
+     "Visual design",
+     "Digital interfaces"
+    ],
+    "careers": [
+     "Communication designer",
+     "UI/UX designer"
+    ],
+    "about": "Visual communication, digital media and interaction design."
+   },
+   {
+    "code": "BDes Fashion Brand Management",
+    "name": "Bachelor of Design (Fashion Brand Management)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "ISDI School of Design & Innovation"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "ISDI DAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "Design degree on building and managing fashion brands."
+   },
+   {
+    "code": "BDes Fashion Communication & Styling",
+    "name": "Bachelor of Design (Fashion Communication & Styling)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "ISDI School of Design & Innovation"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "ISDI DAT"
+    ],
+    "study": [
+     "Fashion media",
+     "Styling",
+     "Creative direction"
+    ],
+    "careers": [
+     "Fashion media strategist",
+     "Stylist"
+    ],
+    "about": "Fashion storytelling, creative direction and media."
+   },
+   {
+    "code": "BDes Fashion Communication",
+    "name": "Bachelor of Design (Fashion Communication)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "National Institute of Fashion Technology (NIFT) Mumbai"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "NIFTEE"
+    ],
+    "study": [
+     "Graphic Design",
+     "Visual Merchandising",
+     "Styling",
+     "Fashion Journalism",
+     "Branding"
+    ],
+    "careers": [
+     "Fashion communicator",
+     "Visual merchandiser",
+     "Stylist",
+     "Brand/creative executive"
+    ],
+    "about": "Fashion branding, visual merchandising, styling and fashion media."
+   },
+   {
+    "code": "BDes Fashion Design",
+    "name": "Bachelor of Design (Fashion Design)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "ISDI School of Design & Innovation",
+     "National Institute of Fashion Technology (NIFT) Mumbai"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "ISDI DAT",
+     "NIFTEE"
+    ],
+    "study": [
+     "Fashion design",
+     "Materials",
+     "Sustainability"
+    ],
+    "careers": [
+     "Fashion designer",
+     "Fashion entrepreneur"
+    ],
+    "about": "Design fashion collections with emerging technologies."
+   },
+   {
+    "code": "BDes Health & Care Design",
+    "name": "Bachelor of Design (Health & Care Design)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "ISDI School of Design & Innovation"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "ISDI DAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "Design degree on products, services and spaces for health and care."
+   },
+   {
+    "code": "BDes Humanising Technology",
+    "name": "Bachelor of Design (Humanising Technology)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "School of Design (SOD)"
+    ],
+    "routes": [],
+    "exams": [],
+    "study": [],
+    "careers": [],
+    "about": "Creative design degree – fashion, communication, products, interiors, animation."
+   },
+   {
+    "code": "BDes Interior Design",
+    "name": "Bachelor of Design (Interior Design)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "ISDI School of Design & Innovation"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "ISDI DAT"
+    ],
+    "study": [
+     "Spatial design",
+     "Materials",
+     "Built environments"
+    ],
+    "careers": [
+     "Interior designer",
+     "Spatial designer"
+    ],
+    "about": "Plan human-centred interior and spatial experiences."
+   },
+   {
+    "code": "BDes Knitwear Design",
+    "name": "Bachelor of Design (Knitwear Design)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "National Institute of Fashion Technology (NIFT) Mumbai"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "NIFTEE"
+    ],
+    "study": [
+     "Knit Structures",
+     "Knitwear Design",
+     "Pattern Making",
+     "Textile Science"
+    ],
+    "careers": [
+     "Knitwear designer",
+     "Merchandiser",
+     "Product developer"
+    ],
+    "about": "Design and technology of knitted garments and textiles."
+   },
+   {
+    "code": "BDes Luxury Brand Strategy",
+    "name": "Bachelor of Design (Luxury Brand Strategy)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "ISDI School of Design & Innovation"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "ISDI DAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "Design degree on strategy and branding for luxury products."
+   },
+   {
+    "code": "BDes Product Design",
+    "name": "Bachelor of Design (Product Design)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "ISDI School of Design & Innovation"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "ISDI DAT"
+    ],
+    "study": [
+     "Prototyping",
+     "User research",
+     "Product systems"
+    ],
+    "careers": [
+     "Product designer",
+     "UX designer"
+    ],
+    "about": "Design physical and digital products through prototyping."
+   },
+   {
+    "code": "BDes Service & Experience Design",
+    "name": "Bachelor of Design (Service & Experience Design)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "ISDI School of Design & Innovation"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "ISDI DAT"
+    ],
+    "study": [],
+    "careers": [],
+    "about": "Design degree on designing services and customer experiences."
+   },
+   {
+    "code": "BDes Strategic Design & Management",
+    "name": "Bachelor of Design (Strategic Design & Management)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "ISDI School of Design & Innovation"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "ISDI DAT"
+    ],
+    "study": [
+     "Design research",
+     "Strategy",
+     "Innovation"
+    ],
+    "careers": [
+     "Design strategist",
+     "Innovation consultant"
+    ],
+    "about": "Connect design methods with innovation and business strategy."
+   },
+   {
+    "code": "BDes Textile Design",
+    "name": "Bachelor of Design (Textile Design)",
+    "level": "Bachelor",
+    "offeredAt": [
+     "National Institute of Fashion Technology (NIFT) Mumbai"
+    ],
+    "routes": [
+     "Entrance Exam",
+     "Portfolio Interview"
+    ],
+    "exams": [
+     "NIFTEE"
+    ],
+    "study": [
+     "Weaving",
+     "Printing",
+     "Surface Design",
+     "Textile Science",
+     "CAD"
+    ],
+    "careers": [
+     "Textile designer",
+     "Print designer",
+     "Home-furnishing designer"
+    ],
+    "about": "Design of woven, printed and surface-designed textiles."
+   },
+   {
+    "code": "BVoc Software Development",
+    "name": "Bachelor of Vocation (Software Development)",
+    "level": "Vocational",
+    "offeredAt": [
+     "Jai Hind College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "C++",
+     "Java",
+     "Web Design",
+     "Databases",
+     "Operating Systems",
+     "Algorithms"
+    ],
+    "careers": [
+     "Software Developer",
+     "Web Developer",
+     "Application Support",
+     "QA Tester"
+    ],
+    "about": "Practical technology programme focused on programming and building software applications."
+   },
+   {
+    "code": "BVoc Theatre & Stage Craft",
+    "name": "Bachelor of Vocation (Theatre & Stage Craft)",
+    "level": "Vocational",
+    "offeredAt": [
+     "Wilson College"
+    ],
+    "routes": [],
+    "exams": [],
+    "study": [],
+    "careers": [],
+    "about": "Job-focused degree with lots of practical, hands-on training."
+   },
+   {
+    "code": "BVoc Travel & Tourism Management",
+    "name": "Bachelor of Vocation (Travel & Tourism Management)",
+    "level": "Vocational",
+    "offeredAt": [
+     "Jai Hind College"
+    ],
+    "routes": [
+     "Merit"
+    ],
+    "exams": [],
+    "study": [
+     "Tourism Management",
+     "Travel Operations",
+     "Hospitality",
+     "Marketing",
+     "Customer Service"
+    ],
+    "careers": [
+     "Travel Consultant",
+     "Tour Operator",
+     "Tourism Executive",
+     "Hospitality Associate"
+    ],
+    "about": "Industry-focused programme covering travel operations, tourism and hospitality services."
+   }
+  ]
+ }
+]

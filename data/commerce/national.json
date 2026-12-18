@@ -1,0 +1,2509 @@
+{
+ "reviewed": "2026-12-18",
+ "note": "Hand-written, not built from the workbook (build_data.py does not touch this file). Top national and private-university commerce entrance exams and the institutes that use them. 2027 dates marked Tentative are expected from the 2026 cycle; only dates announced by the conducting body are Confirmed. Fees and patterns are from the 2026 cycle unless stated.",
+ "exams": [
+  {
+   "slug": "cuet-ug",
+   "name": "CUET UG",
+   "fullName": "Common University Entrance Test (Undergraduate)",
+   "group": "top",
+   "body": "National Testing Agency (NTA)",
+   "acceptedBy": [
+    "University of Delhi",
+    "GGSIPU",
+    "Banaras Hindu University",
+    "Jamia Millia Islamia",
+    "Other central and participating universities"
+   ],
+   "mode": "online",
+   "language": "13 languages",
+   "duration": 60,
+   "questions": 50,
+   "totalMarks": 250,
+   "negative": "Yes (−1)",
+   "skills": [
+    "English (language test)",
+    "Accountancy",
+    "Business Studies",
+    "Economics",
+    "Mathematics / Applied Maths",
+    "General aptitude"
+   ],
+   "about": "CUET UG is the national entrance test for undergraduate admission to central universities, including Delhi University's B.Com (Hons), BMS, BBA (FIA) and Business Economics seats. You pick up to five papers (a language, domain subjects and the General Aptitude Test) to match the courses you want.",
+   "notes": "Used for: B.Com (Hons), B.Com, BMS, BBA (FIA), BA (Hons) Business Economics and BA (Hons) Economics at Delhi University colleges such as SRCC, Hindu, Hansraj, Kirori Mal and Shaheed Sukhdev College of Business Studies, plus commerce seats at BHU, Jamia, GGSIPU and other participating universities.\n\nPattern: Each paper has 50 compulsory multiple-choice questions in 60 minutes, 5 marks for a right answer and −1 for a wrong one. You can take up to five papers in all.\n\nSubject combination: Each university sets the papers a course needs. DU's BMS, BBA (FIA) and Business Economics usually need Mathematics or Applied Mathematics; check the DU CSAS bulletin for the exact combination.\n\nAdmission: CUET does not allot seats. You apply separately to each university (DU through CSAS) with your CUET score.\n\nThe 2026 registration ran from 3 January to 4 February 2026 (re-opened briefly in late February), with exams in May 2026. Fees depend on the number of papers and your category.",
+   "forms": [
+    {
+     "label": "CUET UG application (NTA)",
+     "url": "https://cuet.nta.nic.in/"
+    }
+   ],
+   "pattern": {
+    "Papers (choose up to five)": [
+     {
+      "section": "Language (e.g. English)",
+      "questions": 50,
+      "marks": 250,
+      "topics": [
+       "Reading comprehension",
+       "Vocabulary",
+       "Grammar"
+      ]
+     },
+     {
+      "section": "Domain subjects (pick to match your course)",
+      "questions": 50,
+      "marks": 250,
+      "topics": [
+       "Accountancy",
+       "Business Studies",
+       "Economics",
+       "Mathematics / Applied Mathematics"
+      ]
+     },
+     {
+      "section": "General Aptitude Test",
+      "questions": 50,
+      "marks": 250,
+      "topics": [
+       "General knowledge",
+       "Current affairs",
+       "Quantitative reasoning",
+       "Logical and analytical reasoning"
+      ]
+     }
+    ]
+   },
+   "links": [
+    {
+     "label": "CUET UG official website (NTA)",
+     "kind": "exam-page",
+     "url": "https://cuet.nta.nic.in/"
+    },
+    {
+     "label": "Delhi University UG admissions (CSAS)",
+     "kind": "admission-portal",
+     "url": "https://admission.uod.ac.in/"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2027-01-01",
+     "end": "2027-02-28",
+     "precision": "month",
+     "title": "CUET UG 2027 registration",
+     "kind": "Exam Registration",
+     "status": "Tentative",
+     "note": "Expected January–February 2027 (the 2026 window was 3 January – 4 February). Not announced as of 18 December 2026; watch cuet.nta.nic.in.",
+     "source": "https://cuet.nta.nic.in/"
+    },
+    {
+     "start": "2027-05-01",
+     "end": "2027-06-30",
+     "precision": "month",
+     "title": "CUET UG 2027 exam",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Expected in May–June 2027, computer-based, over several days.",
+     "source": "https://cuet.nta.nic.in/"
+    }
+   ],
+   "lastDates": [
+    {
+     "start": "2026-01-03",
+     "end": "2026-02-04",
+     "precision": "day",
+     "title": "CUET UG 2026 registration (extended)",
+     "kind": "Exam Registration",
+     "status": "Last Year",
+     "note": "Re-opened briefly from 23 to 26 February 2026.",
+     "source": ""
+    },
+    {
+     "start": "2026-05-01",
+     "end": "2026-05-31",
+     "precision": "month",
+     "title": "CUET UG 2026 exams",
+     "kind": "Exam Date",
+     "status": "Last Year",
+     "note": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "slug": "ipmat-indore",
+   "name": "IPMAT Indore",
+   "fullName": "IPM Aptitude Test, IIM Indore",
+   "group": "top",
+   "body": "Indian Institute of Management Indore",
+   "acceptedBy": [
+    "IIM Indore",
+    "IIM Ranchi",
+    "IIM Shillong",
+    "IIFT (IPM)",
+    "NIRMA University (IPM)",
+    "TAPMI Bengaluru"
+   ],
+   "mode": "online",
+   "language": "English",
+   "duration": 120,
+   "questions": 90,
+   "totalMarks": 360,
+   "negative": "Yes on MCQs (−1); none on short-answer maths",
+   "skills": [
+    "Quantitative ability",
+    "Verbal ability",
+    "Reading comprehension",
+    "Vocabulary and grammar"
+   ],
+   "about": "IPMAT Indore is IIM Indore's test for its five-year Integrated Programme in Management (IPM), which leads to a BA in Foundations of Management and an MBA. Several other IIMs and B-schools use the same score for their own IPM or BBA seats.",
+   "notes": "Used for: IIM Indore's 5-year Integrated Programme in Management (IPM). IIM Ranchi, IIM Shillong, IIFT, NIRMA University and TAPMI Bengaluru also use the score; each runs its own application and interview.\n\nPattern (2026): Three timed sections of 40 minutes each, computer-based. Quantitative Ability short answer (15 questions, no negative marking), Quantitative Ability MCQ (30 questions) and Verbal Ability MCQ (45 questions). MCQs carry +4 and −1.\n\nSelection: A shortlist from the test score, then a personal interview. The final composite gives about 65% weight to the aptitude test and 35% to the interview.\n\nEligibility: Class 12 (or appearing) with at least 60% in Class 10 and 12 (55% for SC, ST and PwD), and an upper age limit of 20 on the cut-off date (relaxed for SC, ST and PwD).\n\nApplication fee (2026): ₹4,130, or ₹2,065 for SC, ST and PwD.",
+   "forms": [
+    {
+     "label": "IPM admissions, IIM Indore",
+     "url": "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details"
+    }
+   ],
+   "pattern": {
+    "All": [
+     {
+      "section": "Quantitative Ability (short answer)",
+      "questions": 15,
+      "marks": 60,
+      "topics": [
+       "Arithmetic",
+       "Algebra",
+       "Geometry",
+       "Number systems"
+      ]
+     },
+     {
+      "section": "Quantitative Ability (MCQ)",
+      "questions": 30,
+      "marks": 120,
+      "topics": [
+       "Arithmetic",
+       "Algebra",
+       "Geometry",
+       "Modern maths"
+      ]
+     },
+     {
+      "section": "Verbal Ability (MCQ)",
+      "questions": 45,
+      "marks": 180,
+      "topics": [
+       "Reading comprehension",
+       "Vocabulary",
+       "Grammar",
+       "Para jumbles"
+      ]
+     }
+    ]
+   },
+   "links": [
+    {
+     "label": "IIM Indore IPM admissions",
+     "kind": "exam-page",
+     "url": "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details"
+    },
+    {
+     "label": "IIM Indore official website",
+     "kind": "website",
+     "url": "https://iimidr.ac.in/"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2027-02-01",
+     "end": "2027-03-31",
+     "precision": "month",
+     "title": "IPMAT Indore 2027 registration",
+     "kind": "Exam Registration",
+     "status": "Tentative",
+     "note": "Expected to open in February 2027 (2026 opened on 2 February). Not announced yet.",
+     "source": "https://iimidr.ac.in/"
+    },
+    {
+     "start": "2027-04-24",
+     "end": null,
+     "precision": "day",
+     "title": "IPMAT Indore 2027 exam",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Reported for Saturday 24 April 2027 (afternoon shift). IIM Indore confirms the date in its admission notice when registration opens.",
+     "source": "https://iimidr.ac.in/"
+    }
+   ],
+   "lastDates": [
+    {
+     "start": "2026-02-02",
+     "end": "2026-03-17",
+     "precision": "day",
+     "title": "IPMAT Indore 2026 registration",
+     "kind": "Exam Registration",
+     "status": "Last Year",
+     "note": "",
+     "source": ""
+    },
+    {
+     "start": "2026-05-04",
+     "end": null,
+     "precision": "day",
+     "title": "IPMAT Indore 2026 exam",
+     "kind": "Exam Date",
+     "status": "Last Year",
+     "note": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "slug": "ipmat-rohtak",
+   "name": "IPMAT Rohtak",
+   "fullName": "IPM Aptitude Test, IIM Rohtak",
+   "group": "top",
+   "body": "Indian Institute of Management Rohtak",
+   "acceptedBy": [
+    "IIM Rohtak"
+   ],
+   "mode": "online",
+   "language": "English",
+   "duration": 120,
+   "questions": 120,
+   "totalMarks": 480,
+   "negative": "Yes (−1)",
+   "skills": [
+    "Quantitative ability",
+    "Logical reasoning",
+    "Verbal ability"
+   ],
+   "about": "IPMAT Rohtak is IIM Rohtak's own test for its five-year Integrated Programme in Management (IPM). It is separate from the Indore test, has a different pattern and is usually held a couple of weeks later.",
+   "notes": "Used for: IIM Rohtak's 5-year Integrated Programme in Management (IPM).\n\nPattern (2026): 120 multiple-choice questions in 120 minutes, computer-based: Quantitative Ability, Logical Reasoning and Verbal Ability with 40 questions each. +4 for a right answer, −1 for a wrong one.\n\nSelection: Aptitude test score, personal interview and past academics. In the last published scheme the weights were test 55%, interview 15%, Class 10 marks 10% and Class 12 marks 20%; confirm in the 2027 brochure.\n\nEligibility: Class 12 (or appearing) with at least 60% in Class 10 and 12 (50% for SC, ST and PwD), with an upper age limit set in the brochure.\n\nApplication fee (2026): ₹4,937.",
+   "forms": [
+    {
+     "label": "IPM admissions, IIM Rohtak",
+     "url": "https://www.iimrohtak.ac.in/"
+    }
+   ],
+   "pattern": {
+    "All": [
+     {
+      "section": "Quantitative Ability",
+      "questions": 40,
+      "marks": 160,
+      "topics": [
+       "Arithmetic",
+       "Algebra",
+       "Geometry"
+      ]
+     },
+     {
+      "section": "Logical Reasoning",
+      "questions": 40,
+      "marks": 160,
+      "topics": [
+       "Arrangements",
+       "Series",
+       "Coding",
+       "Blood relations"
+      ]
+     },
+     {
+      "section": "Verbal Ability",
+      "questions": 40,
+      "marks": 160,
+      "topics": [
+       "Reading comprehension",
+       "Vocabulary",
+       "Grammar"
+      ]
+     }
+    ]
+   },
+   "links": [
+    {
+     "label": "IIM Rohtak official website",
+     "kind": "website",
+     "url": "https://www.iimrohtak.ac.in/"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2027-02-01",
+     "end": "2027-04-30",
+     "precision": "month",
+     "title": "IPMAT Rohtak 2027 registration",
+     "kind": "Exam Registration",
+     "status": "Tentative",
+     "note": "Expected February–April 2027 (2026: 6 February – 6 April). Not announced yet.",
+     "source": "https://www.iimrohtak.ac.in/"
+    },
+    {
+     "start": "2027-05-01",
+     "end": "2027-05-31",
+     "precision": "month",
+     "title": "IPMAT Rohtak 2027 exam",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Expected in May 2027 (2026: 10 May).",
+     "source": "https://www.iimrohtak.ac.in/"
+    }
+   ],
+   "lastDates": [
+    {
+     "start": "2026-02-06",
+     "end": "2026-04-06",
+     "precision": "day",
+     "title": "IPMAT Rohtak 2026 registration",
+     "kind": "Exam Registration",
+     "status": "Last Year",
+     "note": "",
+     "source": ""
+    },
+    {
+     "start": "2026-05-10",
+     "end": null,
+     "precision": "day",
+     "title": "IPMAT Rohtak 2026 exam",
+     "kind": "Exam Date",
+     "status": "Last Year",
+     "note": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "slug": "jipmat",
+   "name": "JIPMAT",
+   "fullName": "Joint Integrated Programme in Management Admission Test",
+   "group": "top",
+   "body": "National Testing Agency (NTA), for IIM Jammu and IIM Bodh Gaya",
+   "acceptedBy": [
+    "IIM Jammu",
+    "IIM Bodh Gaya"
+   ],
+   "mode": "online",
+   "language": "English",
+   "duration": 150,
+   "questions": 100,
+   "totalMarks": 400,
+   "negative": "Yes (−1)",
+   "skills": [
+    "Quantitative aptitude",
+    "Data interpretation and logical reasoning",
+    "Verbal ability and reading comprehension"
+   ],
+   "about": "JIPMAT is the joint test NTA runs for the five-year Integrated Programme in Management at IIM Jammu and IIM Bodh Gaya. One registration covers both institutes; each then makes its own merit list.",
+   "notes": "Used for: 5-year Integrated Programme in Management (IPM) at IIM Jammu and IIM Bodh Gaya.\n\nPattern (2026): 100 multiple-choice questions in 150 minutes, computer-based, in a single shift. +4 for a right answer, −1 for a wrong one.\n\nEligibility: Class 12 (or appearing) with at least 60% in Class 10 and 12 (55% for SC, ST and PwD); check the NTA bulletin for the years of passing allowed.\n\nSelection: Each IIM uses the JIPMAT score, and may add an interview, to prepare its own merit list. IIM Jammu had 140 and IIM Bodh Gaya 120 IPM seats in 2026.",
+   "forms": [
+    {
+     "label": "JIPMAT application (NTA)",
+     "url": "https://exams.nta.ac.in/JIPMAT/"
+    }
+   ],
+   "pattern": {
+    "All": [
+     {
+      "section": "Quantitative Aptitude",
+      "questions": 33,
+      "marks": 132,
+      "topics": [
+       "Arithmetic",
+       "Algebra",
+       "Geometry"
+      ]
+     },
+     {
+      "section": "Data Interpretation & Logical Reasoning",
+      "questions": 33,
+      "marks": 132,
+      "topics": [
+       "Charts and tables",
+       "Puzzles",
+       "Arrangements"
+      ]
+     },
+     {
+      "section": "Verbal Ability & Reading Comprehension",
+      "questions": 34,
+      "marks": 136,
+      "topics": [
+       "Reading comprehension",
+       "Vocabulary",
+       "Grammar"
+      ]
+     }
+    ]
+   },
+   "links": [
+    {
+     "label": "JIPMAT official website (NTA)",
+     "kind": "exam-page",
+     "url": "https://exams.nta.ac.in/JIPMAT/"
+    },
+    {
+     "label": "IIM Jammu",
+     "kind": "website",
+     "url": "https://www.iimj.ac.in/"
+    },
+    {
+     "label": "IIM Bodh Gaya",
+     "kind": "website",
+     "url": "https://iimbg.ac.in/"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2027-04-01",
+     "end": "2027-05-31",
+     "precision": "month",
+     "title": "JIPMAT 2027 registration",
+     "kind": "Exam Registration",
+     "status": "Tentative",
+     "note": "Expected April–May 2027 (2026: 16 April – 10 May). Not announced yet.",
+     "source": "https://exams.nta.ac.in/JIPMAT/"
+    },
+    {
+     "start": "2027-06-01",
+     "end": "2027-06-30",
+     "precision": "month",
+     "title": "JIPMAT 2027 exam",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Expected in June 2027 (2026: 7 June).",
+     "source": "https://exams.nta.ac.in/JIPMAT/"
+    }
+   ],
+   "lastDates": [
+    {
+     "start": "2026-04-16",
+     "end": "2026-05-10",
+     "precision": "day",
+     "title": "JIPMAT 2026 registration",
+     "kind": "Exam Registration",
+     "status": "Last Year",
+     "note": "",
+     "source": ""
+    },
+    {
+     "start": "2026-06-07",
+     "end": null,
+     "precision": "day",
+     "title": "JIPMAT 2026 exam",
+     "kind": "Exam Date",
+     "status": "Last Year",
+     "note": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "slug": "iimb-ugat",
+   "name": "IIMB UGAT",
+   "fullName": "IIM Bangalore Undergraduate Admission Test",
+   "group": "top",
+   "body": "Indian Institute of Management Bangalore",
+   "acceptedBy": [
+    "IIM Bangalore"
+   ],
+   "mode": "online",
+   "language": "English",
+   "duration": 135,
+   "questions": 60,
+   "totalMarks": null,
+   "negative": null,
+   "skills": [
+    "Mathematics",
+    "Quantitative reasoning",
+    "Verbal ability and reading",
+    "Logical reasoning"
+   ],
+   "about": "IIMB UGAT is IIM Bangalore's entrance test for its four-year BSc (Hons) programmes in Economics and in Data Science. Shortlisted candidates are interviewed, and the final list combines the test and the interview.",
+   "notes": "Used for: BSc (Hons) Economics and BSc (Hons) Data Science at IIM Bangalore (40 seats each in the first batch).\n\nPattern: A computer-based test of about 60 multiple-choice questions in 135 minutes (2026 cycle, as reported); IIMB publishes the syllabus areas in its admissions FAQ.\n\nSelection: Entrance test (60%) and personal interview (40%).\n\nEligibility: Class 12 with Mathematics; minimum marks and the age limit are set in the IIMB admissions FAQ.\n\nTest fee (2026 FAQ): ₹3,000, or ₹2,000 for EWS, NC-OBC, SC, ST and PwD.\n\nFor the 2027 batch, applications ran from 17 August to 15 October 2026 and the test was scheduled for November 2026, so the next chance is the 2028 cycle, which should open around August 2027.",
+   "forms": [
+    {
+     "label": "IIMB UG admissions",
+     "url": "https://ug.iimb.ac.in/"
+    }
+   ],
+   "pattern": {},
+   "links": [
+    {
+     "label": "IIMB UG programmes",
+     "kind": "exam-page",
+     "url": "https://ug.iimb.ac.in/"
+    },
+    {
+     "label": "IIMB UG admissions FAQ 2026",
+     "kind": "brochure",
+     "url": "https://ug.iimb.ac.in/wp-content/uploads/2026/08/UG-Admissions-FAQ-2026.pdf"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2026-08-17",
+     "end": "2026-10-15",
+     "precision": "day",
+     "title": "IIMB UG 2027 applications",
+     "kind": "Exam Registration",
+     "status": "Confirmed",
+     "note": "Closed 15 October 2026, 5 pm.",
+     "source": "https://ug.iimb.ac.in/"
+    },
+    {
+     "start": "2026-11-15",
+     "end": null,
+     "precision": "day",
+     "title": "IIMB UG Admission Test 2027",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Scheduled for 15 November 2026 (tentative in the notice).",
+     "source": "https://ug.iimb.ac.in/"
+    },
+    {
+     "start": "2027-01-01",
+     "end": "2027-01-31",
+     "precision": "month",
+     "title": "IIMB UG interviews",
+     "kind": "Interview",
+     "status": "Tentative",
+     "note": "Shortlisted candidates are interviewed; offers follow by March 2027.",
+     "source": "https://ug.iimb.ac.in/"
+    }
+   ],
+   "lastDates": [
+    {
+     "start": "2025-12-13",
+     "end": null,
+     "precision": "day",
+     "title": "First IIMB UG Admission Test (2026 batch)",
+     "kind": "Exam Date",
+     "status": "Last Year",
+     "note": "",
+     "source": ""
+    },
+    {
+     "start": "2026-03-15",
+     "end": null,
+     "precision": "day",
+     "title": "IIMB UG final results (2026 batch)",
+     "kind": "Result",
+     "status": "Last Year",
+     "note": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "slug": "iimk-bmsat",
+   "name": "IIMK BMS AT",
+   "fullName": "IIM Kozhikode BMS Aptitude Test (BMSAT)",
+   "group": "top",
+   "body": "Indian Institute of Management Kozhikode",
+   "acceptedBy": [
+    "IIM Kozhikode"
+   ],
+   "mode": "online",
+   "language": "English",
+   "duration": 120,
+   "questions": 100,
+   "totalMarks": null,
+   "negative": null,
+   "skills": [
+    "Verbal ability",
+    "Quantitative aptitude"
+   ],
+   "about": "The BMS Aptitude Test is IIM Kozhikode's entrance test for its four-year Bachelor of Management Studies at the Kochi campus, which leads to BMS (Honours) or, with a dissertation, BMS (Honours with Research).",
+   "notes": "Used for: 4-year BMS (Honours / Honours with Research), IIM Kozhikode Kochi campus.\n\nPattern (2026): Computer-based, 120 minutes, two sections: Verbal Ability and Quantitative Aptitude, each with about 50 multiple-choice questions and 60 minutes.\n\nSelection: Past academics, the aptitude test and a personal interview.\n\nEligibility: Class 12 or a diploma after 10 years of schooling from a recognised board; see the admission notice for minimum marks.\n\nFees (2026): Application ₹4,250 (₹2,125 for SC, ST and PwD); programme fee about ₹7 lakh a year plus hostel and one-time charges.",
+   "forms": [
+    {
+     "label": "IIM Kozhikode admissions",
+     "url": "https://iimk.ac.in/"
+    }
+   ],
+   "pattern": {
+    "All": [
+     {
+      "section": "Verbal Ability",
+      "questions": 50,
+      "marks": null,
+      "topics": [
+       "Reading comprehension",
+       "Grammar",
+       "Vocabulary"
+      ]
+     },
+     {
+      "section": "Quantitative Aptitude",
+      "questions": 50,
+      "marks": null,
+      "topics": [
+       "Arithmetic",
+       "Algebra",
+       "Data interpretation"
+      ]
+     }
+    ]
+   },
+   "links": [
+    {
+     "label": "IIM Kozhikode official website",
+     "kind": "website",
+     "url": "https://iimk.ac.in/"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2027-02-01",
+     "end": "2027-04-30",
+     "precision": "month",
+     "title": "IIMK BMS 2027 applications",
+     "kind": "Exam Registration",
+     "status": "Tentative",
+     "note": "Expected February–April 2027 (2026: 20 February – April). Not announced yet.",
+     "source": "https://iimk.ac.in/"
+    },
+    {
+     "start": "2027-05-01",
+     "end": "2027-05-31",
+     "precision": "month",
+     "title": "IIMK BMS Aptitude Test 2027",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Expected in May 2027 (2026: 19 May).",
+     "source": "https://iimk.ac.in/"
+    }
+   ],
+   "lastDates": [
+    {
+     "start": "2026-02-20",
+     "end": "2026-04-25",
+     "precision": "day",
+     "title": "IIMK BMS 2026 applications",
+     "kind": "Exam Registration",
+     "status": "Last Year",
+     "note": "",
+     "source": ""
+    },
+    {
+     "start": "2026-05-19",
+     "end": null,
+     "precision": "day",
+     "title": "IIMK BMS Aptitude Test 2026",
+     "kind": "Exam Date",
+     "status": "Last Year",
+     "note": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "slug": "ipu-cet",
+   "name": "IPU CET",
+   "fullName": "GGSIPU Common Entrance Test (BBA)",
+   "group": "top",
+   "body": "Guru Gobind Singh Indraprastha University (GGSIPU), Delhi",
+   "acceptedBy": [
+    "GGSIPU"
+   ],
+   "mode": "online",
+   "language": "English",
+   "duration": 150,
+   "questions": 100,
+   "totalMarks": 400,
+   "negative": "Yes (−1)",
+   "skills": [
+    "English language and comprehension",
+    "General awareness",
+    "Logical and analytical ability",
+    "Management and communication aptitude"
+   ],
+   "about": "IPU CET is GGSIPU's own entrance test. For commerce students it is the route into BBA at the university's schools and its many affiliated institutes across Delhi; B.Com (Hons) seats are filled through CUET UG scores.",
+   "notes": "Used for: BBA at GGSIPU and its affiliated institutes in Delhi NCR. B.Com (Hons) and any BBA seats left vacant are filled through CUET UG scores; check the admission brochure each year.\n\nPattern (2026, BBA): 100 multiple-choice questions in 150 minutes, four sections of 25 questions each. +4 for a right answer, −1 for a wrong one.\n\nCounselling: Online counselling on the IPU admissions portal after results, usually May to July.\n\nIn 2026 the IPU CET exams ran from 25 April to 17 May, with the BBA paper on 9 May.",
+   "forms": [
+    {
+     "label": "GGSIPU admissions portal",
+     "url": "https://ipu.admissions.nic.in/"
+    }
+   ],
+   "pattern": {
+    "BBA": [
+     {
+      "section": "English Language & Comprehension",
+      "questions": 25,
+      "marks": 100,
+      "topics": []
+     },
+     {
+      "section": "General Awareness",
+      "questions": 25,
+      "marks": 100,
+      "topics": [
+       "Current affairs",
+       "Business and economy"
+      ]
+     },
+     {
+      "section": "Logical & Analytical Ability",
+      "questions": 25,
+      "marks": 100,
+      "topics": []
+     },
+     {
+      "section": "Management & Communication Aptitude",
+      "questions": 25,
+      "marks": 100,
+      "topics": []
+     }
+    ]
+   },
+   "links": [
+    {
+     "label": "GGSIPU official website",
+     "kind": "website",
+     "url": "https://ipu.ac.in/"
+    },
+    {
+     "label": "GGSIPU admissions portal",
+     "kind": "admission-portal",
+     "url": "https://ipu.admissions.nic.in/"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2027-02-01",
+     "end": "2027-04-30",
+     "precision": "month",
+     "title": "IPU CET 2027 registration",
+     "kind": "Exam Registration",
+     "status": "Tentative",
+     "note": "Expected February–April 2027. Not announced yet.",
+     "source": "https://ipu.ac.in/"
+    },
+    {
+     "start": "2027-04-01",
+     "end": "2027-05-31",
+     "precision": "month",
+     "title": "IPU CET 2027 exams",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Expected late April – May 2027 (2026 BBA paper: 9 May).",
+     "source": "https://ipu.ac.in/"
+    }
+   ],
+   "lastDates": [
+    {
+     "start": "2026-05-09",
+     "end": null,
+     "precision": "day",
+     "title": "IPU CET 2026 BBA exam",
+     "kind": "Exam Date",
+     "status": "Last Year",
+     "note": "Morning shift, 10:00 am – 12:30 pm.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "slug": "symbiosis-set",
+   "name": "SET",
+   "fullName": "Symbiosis Entrance Test (SET General)",
+   "group": "topuni",
+   "body": "Symbiosis International (Deemed University), Pune",
+   "acceptedBy": [
+    "Symbiosis International University"
+   ],
+   "mode": "online",
+   "language": "English",
+   "duration": 60,
+   "questions": 60,
+   "totalMarks": null,
+   "negative": "No",
+   "skills": [
+    "General English",
+    "Quantitative aptitude",
+    "General awareness",
+    "Analytical and logical reasoning"
+   ],
+   "about": "SET General is the entrance test for Symbiosis undergraduate programmes such as BBA at the Symbiosis Centre for Management Studies and B.Sc. Economics at the Symbiosis School of Economics. You take SET, then the institute you applied to calls you for its own interaction and writing test.",
+   "notes": "Used for: BBA, BBA (IB), BBA (HR) and other management programmes at Symbiosis Centre for Management Studies (Pune, Noida, Nagpur and other campuses), B.Sc. Economics at Symbiosis School of Economics and other SIU undergraduate programmes.\n\nPattern (2026): 60 questions in 60 minutes, computer-based, across four sections (General English, Quantitative, General Awareness, and Analytical & Logical Reasoning). No negative marking.\n\nTwo test dates are offered and you may take both; the better score counts.\n\nSelection: SET score, then a Personal Interaction and a Writing Ability Test at the institute.\n\nFee (2026): About ₹2,250 per test, plus a separate registration fee for each programme you apply to.",
+   "forms": [
+    {
+     "label": "SET registration",
+     "url": "https://www.set-test.org/"
+    }
+   ],
+   "pattern": {},
+   "links": [
+    {
+     "label": "SET official website",
+     "kind": "exam-page",
+     "url": "https://www.set-test.org/"
+    },
+    {
+     "label": "Symbiosis International University",
+     "kind": "website",
+     "url": "https://www.siu.edu.in/"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2026-12-01",
+     "end": "2027-04-30",
+     "precision": "month",
+     "title": "SET 2027 registration",
+     "kind": "Exam Registration",
+     "status": "Tentative",
+     "note": "Usually opens in December and closes in April. Watch set-test.org.",
+     "source": "https://www.set-test.org/"
+    },
+    {
+     "start": "2027-05-01",
+     "end": "2027-05-31",
+     "precision": "month",
+     "title": "SET 2027 tests 1 and 2",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Expected in the first half of May 2027.",
+     "source": "https://www.set-test.org/"
+    }
+   ],
+   "lastDates": [
+    {
+     "start": "2026-05-01",
+     "end": "2026-05-31",
+     "precision": "month",
+     "title": "SET 2026 tests 1 and 2",
+     "kind": "Exam Date",
+     "status": "Last Year",
+     "note": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "slug": "christ-et",
+   "name": "Christ ET",
+   "fullName": "CHRIST University Entrance Test",
+   "group": "topuni",
+   "body": "CHRIST (Deemed to be University), Bengaluru",
+   "acceptedBy": [
+    "CHRIST University"
+   ],
+   "mode": "online",
+   "language": "English",
+   "duration": null,
+   "questions": null,
+   "totalMarks": null,
+   "negative": "No",
+   "skills": [
+    "English",
+    "General knowledge",
+    "Fundamental accounting",
+    "Reasoning",
+    "Mathematics",
+    "Data analysis and interpretation"
+   ],
+   "about": "CHRIST University runs its own entrance test for BBA, B.Com and its other undergraduate programmes at the Bengaluru, Delhi NCR and Pune Lavasa campuses. Candidates who clear the online test go on to a skill assessment, a micro presentation and an interview.",
+   "notes": "Used for: BBA (with specialisations), B.Com (with specialisations) and other undergraduate programmes at CHRIST University campuses.\n\nSelection: Online entrance test, then a skill assessment, micro presentation and personal interview.\n\nRounds: Selection Process I runs in December; Selection Process II runs in March–April for the remaining seats.\n\nFee: About ₹1,800 per application in the last cycle.",
+   "forms": [
+    {
+     "label": "CHRIST University admissions",
+     "url": "https://christuniversity.in/"
+    }
+   ],
+   "pattern": {},
+   "links": [
+    {
+     "label": "CHRIST University official website",
+     "kind": "website",
+     "url": "https://christuniversity.in/"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2026-12-05",
+     "end": null,
+     "precision": "day",
+     "title": "Christ ET 2027, Selection Process I test",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Applications for this round closed on 25 November 2026; skill assessment and interviews followed on 11–13 December.",
+     "source": "https://christuniversity.in/"
+    },
+    {
+     "start": "2026-12-08",
+     "end": "2027-03-24",
+     "precision": "month",
+     "title": "Christ ET 2027, Selection Process II applications",
+     "kind": "Exam Registration",
+     "status": "Tentative",
+     "note": "Reported to run from 8 December 2026 to 24 March 2027 for entrance-test programmes; confirm on christuniversity.in.",
+     "source": "https://christuniversity.in/"
+    },
+    {
+     "start": "2027-04-01",
+     "end": "2027-04-30",
+     "precision": "month",
+     "title": "Christ ET 2027, Selection Process II test",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Expected in early April 2027.",
+     "source": "https://christuniversity.in/"
+    }
+   ],
+   "lastDates": []
+  },
+  {
+   "slug": "ashoka-aaa",
+   "name": "AAA (Ashoka)",
+   "fullName": "Ashoka Aptitude Assessment",
+   "group": "topuni",
+   "body": "Ashoka University, Sonipat",
+   "acceptedBy": [
+    "Ashoka University"
+   ],
+   "mode": "online",
+   "language": "English",
+   "duration": 90,
+   "questions": 40,
+   "totalMarks": null,
+   "negative": "No",
+   "skills": [
+    "Critical thinking",
+    "Problem solving",
+    "Essay writing"
+   ],
+   "about": "The Ashoka Aptitude Assessment is part of Ashoka University's holistic undergraduate admission, alongside an on-the-spot essay, your school record, application essays and an interview. Ashoka admits in several rounds, and each round has its own assessment date.",
+   "notes": "Used for: All Ashoka undergraduate programmes, including the Economics and the Economics & Finance majors.\n\nPattern: 40 multiple-choice questions in 90 minutes (20 critical thinking, 20 problem solving), with no negative marking, plus an On-the-Spot Essay. You may take the Ashoka Mathematics Challenge, a centre-based maths test on the Class 11–12 syllabus, in place of the AAA.\n\nRounds: Application deadlines of 23 November 2026 (Round 1), 20 January 2027 (Round 2), 14 April 2027 (Round 3) and 23 May 2027 (Round 4, subject to change).\n\nSelection: Holistic. School marks, application essays, the assessment and an interview all count.",
+   "forms": [
+    {
+     "label": "Ashoka University undergraduate application",
+     "url": "https://www.ashoka.edu.in/undergraduate-admissions-timelines"
+    }
+   ],
+   "pattern": {
+    "All": [
+     {
+      "section": "Critical Thinking",
+      "questions": 20,
+      "marks": null,
+      "topics": []
+     },
+     {
+      "section": "Problem Solving",
+      "questions": 20,
+      "marks": null,
+      "topics": []
+     }
+    ]
+   },
+   "links": [
+    {
+     "label": "Ashoka UG admissions timeline",
+     "kind": "exam-page",
+     "url": "https://www.ashoka.edu.in/undergraduate-admissions-timelines"
+    },
+    {
+     "label": "Ashoka Mathematics Challenge",
+     "kind": "exam-page",
+     "url": "https://www.ashoka.edu.in/ashoka-mathematics-challenge/"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2026-11-23",
+     "end": null,
+     "precision": "day",
+     "title": "Ashoka Round 1 application deadline",
+     "kind": "Application Deadline",
+     "status": "Confirmed",
+     "note": "",
+     "source": "https://www.ashoka.edu.in/undergraduate-admissions-timelines"
+    },
+    {
+     "start": "2026-12-06",
+     "end": null,
+     "precision": "day",
+     "title": "Ashoka Round 1 assessment",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Candidates are told the test date and time by email.",
+     "source": ""
+    },
+    {
+     "start": "2026-11-24",
+     "end": "2027-01-20",
+     "precision": "day",
+     "title": "Ashoka Round 2 applications",
+     "kind": "Exam Registration",
+     "status": "Confirmed",
+     "note": "Round 2 deadline: 20 January 2027.",
+     "source": "https://www.ashoka.edu.in/undergraduate-admissions-timelines"
+    },
+    {
+     "start": "2027-01-31",
+     "end": null,
+     "precision": "day",
+     "title": "Ashoka Round 2 assessment",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "",
+     "source": ""
+    },
+    {
+     "start": "2027-04-14",
+     "end": null,
+     "precision": "day",
+     "title": "Ashoka Round 3 application deadline",
+     "kind": "Application Deadline",
+     "status": "Confirmed",
+     "note": "",
+     "source": "https://www.ashoka.edu.in/undergraduate-admissions-timelines"
+    },
+    {
+     "start": "2027-05-23",
+     "end": null,
+     "precision": "day",
+     "title": "Ashoka Round 4 application deadline",
+     "kind": "Application Deadline",
+     "status": "Tentative",
+     "note": "Ashoka says Round 4 dates may change.",
+     "source": "https://www.ashoka.edu.in/undergraduate-admissions-timelines"
+    }
+   ],
+   "lastDates": []
+  },
+  {
+   "slug": "flame-feat",
+   "name": "FEAT",
+   "fullName": "FLAME Entrance Aptitude Test",
+   "group": "topuni",
+   "body": "FLAME University, Pune",
+   "acceptedBy": [
+    "FLAME University"
+   ],
+   "mode": "online",
+   "language": "English",
+   "duration": null,
+   "questions": null,
+   "totalMarks": null,
+   "negative": null,
+   "skills": [
+    "Verbal ability",
+    "Quantitative ability",
+    "Analytical reasoning",
+    "General awareness"
+   ],
+   "about": "FEAT is FLAME University's online aptitude test for its undergraduate programmes, including the BBA. FLAME admits in several cycles from December to May; each cycle has an application deadline, a FEAT window, an interview and a result date.",
+   "notes": "Used for: BBA and other undergraduate programmes at FLAME University, Pune. SAT or ACT scores can be used instead of FEAT.\n\nSelection: FEAT (or SAT/ACT) score, then a personal interview, alongside your school record.\n\nCycles: An Early Decision cycle in December 2026, then online cycles from early 2027 to May 2027. See FLAME's admission schedule for each cycle's dates.",
+   "forms": [
+    {
+     "label": "FLAME University UG application",
+     "url": "https://www.flame.edu.in/admissions/ug/admission-schedule"
+    }
+   ],
+   "pattern": {},
+   "links": [
+    {
+     "label": "FLAME UG admission schedule",
+     "kind": "exam-page",
+     "url": "https://www.flame.edu.in/admissions/ug/admission-schedule"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2026-11-29",
+     "end": null,
+     "precision": "day",
+     "title": "FLAME Early Decision application deadline",
+     "kind": "Application Deadline",
+     "status": "Confirmed",
+     "note": "",
+     "source": "https://www.flame.edu.in/admissions/ug/admission-schedule"
+    },
+    {
+     "start": "2026-12-04",
+     "end": "2026-12-06",
+     "precision": "day",
+     "title": "FEAT, Early Decision cycle",
+     "kind": "Exam Date",
+     "status": "Confirmed",
+     "note": "Interviews on 11–13 December 2026.",
+     "source": "https://www.flame.edu.in/admissions/ug/admission-schedule"
+    },
+    {
+     "start": "2027-01-12",
+     "end": null,
+     "precision": "day",
+     "title": "FLAME Early Decision result",
+     "kind": "Result",
+     "status": "Confirmed",
+     "note": "",
+     "source": "https://www.flame.edu.in/admissions/ug/admission-schedule"
+    },
+    {
+     "start": "2027-01-01",
+     "end": "2027-05-31",
+     "precision": "month",
+     "title": "FEAT online cycles",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Further cycles run from early 2027 to May 2027, each with its own deadline, FEAT window and interviews.",
+     "source": "https://www.flame.edu.in/admissions/ug/admission-schedule"
+    },
+    {
+     "start": "2026-12-01",
+     "end": "2027-05-31",
+     "precision": "month",
+     "title": "FLAME UG applications, later cycles",
+     "kind": "Exam Registration",
+     "status": "Tentative",
+     "note": "After Early Decision, FLAME admits in further cycles until May 2027, each with its own deadline. FLAME marks these dates as provisional.",
+     "source": "https://www.flame.edu.in/admissions/ug/admission-schedule"
+    },
+    {
+     "start": "2027-03-28",
+     "end": null,
+     "precision": "day",
+     "title": "FLAME Cycle I application deadline",
+     "kind": "Application Deadline",
+     "status": "Tentative",
+     "note": "Provisional.",
+     "source": "https://www.flame.edu.in/admissions/ug/admission-schedule"
+    },
+    {
+     "start": "2027-04-02",
+     "end": "2027-04-04",
+     "precision": "day",
+     "title": "FEAT, Cycle I",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Provisional.",
+     "source": "https://www.flame.edu.in/admissions/ug/admission-schedule"
+    }
+   ],
+   "lastDates": []
+  },
+  {
+   "slug": "jain-jet",
+   "name": "JET",
+   "fullName": "JAIN Entrance Test (UG)",
+   "group": "topuni",
+   "body": "JAIN (Deemed-to-be University), Bengaluru",
+   "acceptedBy": [
+    "JAIN University"
+   ],
+   "mode": "online (remote proctored)",
+   "language": "English",
+   "duration": 120,
+   "questions": null,
+   "totalMarks": 100,
+   "negative": "No",
+   "skills": [
+    "Reading comprehension",
+    "Basic mathematics",
+    "General knowledge",
+    "Subject knowledge"
+   ],
+   "about": "JET is JAIN University's entrance test for its BBA, B.Com and other undergraduate programmes in Bengaluru. The written test is followed by a group discussion and a personal interview.",
+   "notes": "Used for: BBA, B.Com and other undergraduate programmes at JAIN (Deemed-to-be University), Bengaluru.\n\nPattern (UG): A 100-mark online test in 120 minutes, taken from home with remote proctoring, covering reading comprehension, basic mathematics, general knowledge and subject-based questions. No negative marking.\n\nSelection: Written test, group discussion and personal interview.\n\nEach course has its own test dates between February and April.",
+   "forms": [
+    {
+     "label": "JET UG application",
+     "url": "https://jainuniversity.ac.in/jet-ug"
+    }
+   ],
+   "pattern": {},
+   "links": [
+    {
+     "label": "JET UG official page",
+     "kind": "exam-page",
+     "url": "https://jainuniversity.ac.in/jet-ug"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2027-02-01",
+     "end": "2027-04-30",
+     "precision": "month",
+     "title": "JET 2027 UG tests",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Each course has its own test date between February and April 2027.",
+     "source": "https://jainuniversity.ac.in/jet-ug"
+    }
+   ],
+   "lastDates": []
+  },
+  {
+   "slug": "mit-wpu-cet",
+   "name": "MIT-WPU CET",
+   "fullName": "MIT World Peace University Common Entrance Test",
+   "group": "topuni",
+   "body": "MIT World Peace University (MIT-WPU), Pune",
+   "acceptedBy": [
+    "MIT-WPU"
+   ],
+   "mode": "online",
+   "language": "English",
+   "duration": null,
+   "questions": null,
+   "totalMarks": 100,
+   "negative": null,
+   "skills": [
+    "Logical reasoning",
+    "Quantitative aptitude",
+    "English",
+    "General awareness"
+   ],
+   "about": "MIT-WPU CET is MIT World Peace University's own online test for its undergraduate programmes, including BBA and B.Com at its School of Commerce and School of Business. It is followed by a personal interaction.",
+   "notes": "Used for: BBA, B.Com (Hons) and other undergraduate programmes at MIT-WPU, Pune.\n\nPattern: An online computer-based test of 100 marks (60–120 minutes depending on the programme), followed by a 50-mark, 15-minute personal interaction.\n\nEligibility: For B.Com, class 12 with at least 50%.\n\nThe early round for 2027 closed on 14 December 2026; later rounds follow through 2027.",
+   "forms": [
+    {
+     "label": "MIT-WPU CET application",
+     "url": "https://mitwpu.edu.in/mit-wpu-cet-2026"
+    }
+   ],
+   "pattern": {},
+   "links": [
+    {
+     "label": "MIT-WPU CET official page",
+     "kind": "exam-page",
+     "url": "https://mitwpu.edu.in/mit-wpu-cet-2026"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2026-12-14",
+     "end": null,
+     "precision": "day",
+     "title": "MIT-WPU CET 2027 early round, last date to apply",
+     "kind": "Application Deadline",
+     "status": "Confirmed",
+     "note": "",
+     "source": "https://mitwpu.edu.in/mit-wpu-cet-2026"
+    },
+    {
+     "start": "2027-01-01",
+     "end": "2027-06-30",
+     "precision": "month",
+     "title": "MIT-WPU CET 2027 later rounds",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Further rounds run through the first half of 2027.",
+     "source": "https://mitwpu.edu.in/mit-wpu-cet-2026"
+    },
+    {
+     "start": "2026-12-15",
+     "end": "2027-06-30",
+     "precision": "month",
+     "title": "MIT-WPU CET 2027 applications, later rounds",
+     "kind": "Exam Registration",
+     "status": "Tentative",
+     "note": "After the early round, applications continue in rounds through the first half of 2027.",
+     "source": "https://mitwpu.edu.in/mit-wpu-cet-2026"
+    }
+   ],
+   "lastDates": []
+  },
+  {
+   "slug": "snusat",
+   "name": "SNUSAT",
+   "fullName": "Shiv Nadar University Scholastic Aptitude Test",
+   "group": "topuni",
+   "body": "Shiv Nadar Institution of Eminence, Delhi NCR",
+   "acceptedBy": [
+    "Shiv Nadar University"
+   ],
+   "mode": "online (home proctored)",
+   "language": "English",
+   "duration": 120,
+   "questions": null,
+   "totalMarks": null,
+   "negative": "No",
+   "skills": [
+    "Verbal reasoning",
+    "Quantitative ability",
+    "Abstract reasoning",
+    "Essay writing"
+   ],
+   "about": "SNUSAT is Shiv Nadar University's own online aptitude test for its undergraduate programmes, including the Bachelor of Management Studies. It is held in several cycles between January and July, and shortlisted candidates are interviewed.",
+   "notes": "Used for: BMS and other undergraduate programmes at Shiv Nadar University, Delhi NCR (B.Tech uses a separate maths and physics test).\n\nPattern: An online, home-proctored test of about 120 minutes with no negative marking.\n\nSelection (BMS): SNUSAT, then an interview for shortlisted candidates. SAT, ACT, JEE and CUET scores are accepted for some programmes instead.\n\nRegistration for 2027 opened in November 2026 and runs in phases until about March 2027.",
+   "forms": [
+    {
+     "label": "Shiv Nadar University admissions",
+     "url": "https://snuadmissions.com/"
+    }
+   ],
+   "pattern": {},
+   "links": [
+    {
+     "label": "Shiv Nadar University admissions",
+     "kind": "exam-page",
+     "url": "https://snuadmissions.com/"
+    },
+    {
+     "label": "Shiv Nadar University official website",
+     "kind": "website",
+     "url": "https://snu.edu.in/"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2026-11-21",
+     "end": "2027-03-31",
+     "precision": "month",
+     "title": "SNUSAT 2027 registration (phases)",
+     "kind": "Exam Registration",
+     "status": "Tentative",
+     "note": "Reported to have opened on 21 November 2026, with a final deadline around 31 March 2027.",
+     "source": "https://snuadmissions.com/"
+    },
+    {
+     "start": "2027-01-01",
+     "end": "2027-07-31",
+     "precision": "month",
+     "title": "SNUSAT 2027 test cycles",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Several cycles between January and July 2027.",
+     "source": "https://snuadmissions.com/"
+    }
+   ],
+   "lastDates": []
+  },
+  {
+   "slug": "lpunest",
+   "name": "LPUNEST",
+   "fullName": "LPU National Entrance and Scholarship Test",
+   "group": "topuni",
+   "body": "Lovely Professional University (LPU), Punjab",
+   "acceptedBy": [
+    "Lovely Professional University"
+   ],
+   "mode": "online",
+   "language": "English",
+   "duration": null,
+   "questions": null,
+   "totalMarks": null,
+   "negative": "No",
+   "skills": [
+    "English",
+    "Two subjects of your choice"
+   ],
+   "about": "LPUNEST is Lovely Professional University's admission and scholarship test. For BBA and B.Com it decides both your admission and the tuition scholarship you get, so an early, good score matters.",
+   "notes": "Used for: BBA, B.Com (Hons) and other programmes at Lovely Professional University, Phagwara (Punjab), and for LPU's tuition-fee scholarships.\n\nPattern (UG): English is compulsory and you choose two more subjects; no negative marking. Duration depends on the programme.\n\nLPUNEST runs in phases; earlier phases usually carry higher scholarship slabs. Online slot booking for the 2027 cycle began on 10 December 2026.",
+   "forms": [
+    {
+     "label": "LPUNEST registration",
+     "url": "https://www.lpu.in/nest/under-graduate/important-dates.php"
+    }
+   ],
+   "pattern": {},
+   "links": [
+    {
+     "label": "LPUNEST undergraduate dates",
+     "kind": "exam-page",
+     "url": "https://www.lpu.in/nest/under-graduate/important-dates.php"
+    },
+    {
+     "label": "LPUNEST undergraduate pattern",
+     "kind": "brochure",
+     "url": "https://www.lpu.in/nest/under-graduate/question-paper-pattern-for-lpunest.php"
+    }
+   ],
+   "dates": [
+    {
+     "start": "2026-12-10",
+     "end": "2027-05-31",
+     "precision": "month",
+     "title": "LPUNEST 2027 registration and slot booking",
+     "kind": "Exam Registration",
+     "status": "Tentative",
+     "note": "Slot booking for the 2027 phases opened on 10 December 2026; registration runs in phases until about May 2027. Confirm on lpu.in.",
+     "source": "https://www.lpu.in/nest/under-graduate/important-dates.php"
+    },
+    {
+     "start": "2027-01-01",
+     "end": "2027-06-30",
+     "precision": "month",
+     "title": "LPUNEST 2027 test phases",
+     "kind": "Exam Date",
+     "status": "Tentative",
+     "note": "Online tests in phases through the first half of 2027.",
+     "source": "https://www.lpu.in/nest/under-graduate/important-dates.php"
+    }
+   ],
+   "lastDates": []
+  }
+ ],
+ "colleges": [
+  {
+   "slug": "university-of-delhi",
+   "name": "University of Delhi",
+   "short": "Delhi University",
+   "kind": "university",
+   "type": "central university",
+   "affiliation": "",
+   "city": "New Delhi",
+   "address": "North Campus, University of Delhi, Delhi",
+   "exams": [
+    "CUET UG"
+   ],
+   "aka": [
+    "DU",
+    "Delhi University",
+    "University of Delhi"
+   ],
+   "about": "Delhi University admits undergraduates to its colleges, including SRCC, Hindu, Hansraj, Kirori Mal, Lady Shri Ram and Shaheed Sukhdev College of Business Studies, through CUET UG scores and its Common Seat Allocation System (CSAS). Commerce options include B.Com (Hons), B.Com, BMS, BBA (FIA) and BA (Hons) Business Economics.",
+   "website": "https://www.du.ac.in/",
+   "links": [
+    {
+     "label": "DU UG admissions (CSAS)",
+     "kind": "admission-portal",
+     "url": "https://admission.uod.ac.in/"
+    }
+   ],
+   "courses": [
+    {
+     "code": "B.Com (Hons)",
+     "program": "Bachelor of Commerce (Honours)",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "CUET UG"
+     ],
+     "examNote": "CUET UG score, then DU CSAS",
+     "study": [
+      "Accounting",
+      "Corporate law",
+      "Taxation",
+      "Finance",
+      "Economics"
+     ],
+     "careers": [
+      "Chartered accountancy",
+      "Finance",
+      "Consulting",
+      "MBA"
+     ]
+    },
+    {
+     "code": "BMS",
+     "program": "Bachelor of Management Studies",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "CUET UG"
+     ],
+     "examNote": "CUET UG with Mathematics / Applied Mathematics; check the CSAS bulletin",
+     "study": [
+      "Management",
+      "Marketing",
+      "Finance",
+      "Economics",
+      "Statistics"
+     ],
+     "careers": [
+      "Management trainee",
+      "Consulting",
+      "Marketing",
+      "MBA"
+     ]
+    },
+    {
+     "code": "BBA (FIA)",
+     "program": "Bachelor of Business Administration (Financial Investment Analysis)",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "CUET UG"
+     ],
+     "examNote": "CUET UG with Mathematics / Applied Mathematics",
+     "study": [
+      "Investment analysis",
+      "Financial markets",
+      "Accounting",
+      "Economics"
+     ],
+     "careers": [
+      "Equity research",
+      "Investment banking",
+      "Financial analyst"
+     ]
+    },
+    {
+     "code": "BA (Hons) Business Economics",
+     "program": "Bachelor of Arts (Honours) in Business Economics",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "CUET UG"
+     ],
+     "examNote": "CUET UG with Mathematics / Applied Mathematics",
+     "study": [
+      "Microeconomics",
+      "Macroeconomics",
+      "Econometrics",
+      "Business statistics"
+     ],
+     "careers": [
+      "Economist",
+      "Analyst",
+      "Consulting",
+      "Banking"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "iim-indore",
+   "name": "Indian Institute of Management Indore",
+   "short": "IIM Indore",
+   "kind": "college",
+   "type": "institute of national importance",
+   "affiliation": "",
+   "city": "Indore",
+   "address": "Prabandh Shikhar, Rau-Pithampur Road, Indore, Madhya Pradesh",
+   "exams": [
+    "IPMAT Indore"
+   ],
+   "aka": [
+    "IIM Indore",
+    "IIM-I"
+   ],
+   "about": "IIM Indore started India's first five-year Integrated Programme in Management (IPM) for students straight after Class 12. The first three years build foundations in maths, statistics, economics and humanities; the last two follow the MBA curriculum.",
+   "website": "https://iimidr.ac.in/",
+   "links": [
+    {
+     "label": "IPM admissions details",
+     "kind": "admission-portal",
+     "url": "https://iimidr.ac.in/programmes/academic-programmes/five-year-integrated-programme-in-management-ipm/ipm-admissions-details"
+    }
+   ],
+   "courses": [
+    {
+     "code": "IPM",
+     "program": "Five-year Integrated Programme in Management (BA + MBA)",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "IPMAT Indore"
+     ],
+     "examNote": "IPMAT Indore, then personal interview",
+     "study": [
+      "Mathematics",
+      "Statistics",
+      "Economics",
+      "Humanities",
+      "Management core"
+     ],
+     "careers": [
+      "Consulting",
+      "Finance",
+      "Product and general management"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "iim-rohtak",
+   "name": "Indian Institute of Management Rohtak",
+   "short": "IIM Rohtak",
+   "kind": "college",
+   "type": "institute of national importance",
+   "affiliation": "",
+   "city": "Rohtak",
+   "address": "Southern Bypass, Sunaria, Rohtak, Haryana",
+   "exams": [
+    "IPMAT Rohtak"
+   ],
+   "aka": [
+    "IIM Rohtak"
+   ],
+   "about": "IIM Rohtak runs a five-year Integrated Programme in Management (IPM) with its own entrance test, IPMAT Rohtak. Selection combines the test, an interview and Class 10 and 12 marks.",
+   "website": "https://www.iimrohtak.ac.in/",
+   "links": [],
+   "courses": [
+    {
+     "code": "IPM",
+     "program": "Five-year Integrated Programme in Management (BBA + MBA)",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "IPMAT Rohtak"
+     ],
+     "examNote": "IPMAT Rohtak, interview and past academics",
+     "study": [
+      "Mathematics",
+      "Economics",
+      "Business foundations",
+      "Management core"
+     ],
+     "careers": [
+      "Consulting",
+      "Finance",
+      "Marketing",
+      "General management"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "iim-jammu",
+   "name": "Indian Institute of Management Jammu",
+   "short": "IIM Jammu",
+   "kind": "college",
+   "type": "institute of national importance",
+   "affiliation": "",
+   "city": "Jammu",
+   "address": "Jagti, PO Nagrota, Jammu, Jammu & Kashmir",
+   "exams": [
+    "JIPMAT"
+   ],
+   "aka": [
+    "IIM Jammu"
+   ],
+   "about": "IIM Jammu admits students to its five-year Integrated Programme in Management through JIPMAT, which NTA conducts jointly for IIM Jammu and IIM Bodh Gaya.",
+   "website": "https://www.iimj.ac.in/",
+   "links": [],
+   "courses": [
+    {
+     "code": "IPM",
+     "program": "Five-year Integrated Programme in Management (BBA + MBA)",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "JIPMAT"
+     ],
+     "examNote": "JIPMAT score",
+     "study": [
+      "Mathematics",
+      "Economics",
+      "Business foundations",
+      "Management core"
+     ],
+     "careers": [
+      "Consulting",
+      "Finance",
+      "General management"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "iim-bodh-gaya",
+   "name": "Indian Institute of Management Bodh Gaya",
+   "short": "IIM Bodh Gaya",
+   "kind": "college",
+   "type": "institute of national importance",
+   "affiliation": "",
+   "city": "Bodh Gaya",
+   "address": "Uruvela, Prabandh Vihar, Bodh Gaya, Bihar",
+   "exams": [
+    "JIPMAT"
+   ],
+   "aka": [
+    "IIM Bodh Gaya",
+    "IIM BG"
+   ],
+   "about": "IIM Bodh Gaya admits students to its five-year Integrated Programme in Management through JIPMAT, which NTA conducts jointly for IIM Bodh Gaya and IIM Jammu.",
+   "website": "https://iimbg.ac.in/",
+   "links": [],
+   "courses": [
+    {
+     "code": "IPM",
+     "program": "Five-year Integrated Programme in Management (BBA + MBA)",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "JIPMAT"
+     ],
+     "examNote": "JIPMAT score",
+     "study": [
+      "Mathematics",
+      "Economics",
+      "Business foundations",
+      "Management core"
+     ],
+     "careers": [
+      "Consulting",
+      "Finance",
+      "General management"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "iim-bangalore",
+   "name": "Indian Institute of Management Bangalore",
+   "short": "IIM Bangalore",
+   "kind": "college",
+   "type": "institute of national importance",
+   "affiliation": "",
+   "city": "Bengaluru",
+   "address": "Bannerghatta Road, Bengaluru, Karnataka",
+   "exams": [
+    "IIMB UGAT"
+   ],
+   "aka": [
+    "IIM Bangalore",
+    "IIMB"
+   ],
+   "about": "IIM Bangalore launched four-year BSc (Hons) programmes in Economics and in Data Science in 2026. Admission is through its own UG Admission Test and an interview.",
+   "website": "https://ug.iimb.ac.in/",
+   "links": [
+    {
+     "label": "UG admissions FAQ 2026",
+     "kind": "brochure",
+     "url": "https://ug.iimb.ac.in/wp-content/uploads/2026/08/UG-Admissions-FAQ-2026.pdf"
+    }
+   ],
+   "courses": [
+    {
+     "code": "BSc (Hons) Economics",
+     "program": "Bachelor of Science (Honours) in Economics",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "IIMB UGAT"
+     ],
+     "examNote": "IIMB UGAT (60%) and interview (40%)",
+     "study": [
+      "Economics",
+      "Mathematics",
+      "Statistics",
+      "Econometrics"
+     ],
+     "careers": [
+      "Economist",
+      "Policy",
+      "Finance",
+      "Research"
+     ]
+    },
+    {
+     "code": "BSc (Hons) Data Science",
+     "program": "Bachelor of Science (Honours) in Data Science",
+     "stream": "Science & Maths",
+     "exams": [
+      "IIMB UGAT"
+     ],
+     "examNote": "IIMB UGAT (60%) and interview (40%)",
+     "study": [
+      "Programming",
+      "Statistics",
+      "Machine learning",
+      "Business analytics"
+     ],
+     "careers": [
+      "Data scientist",
+      "Analyst",
+      "Product roles"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "iim-kozhikode",
+   "name": "Indian Institute of Management Kozhikode",
+   "short": "IIM Kozhikode",
+   "kind": "college",
+   "type": "institute of national importance",
+   "affiliation": "",
+   "city": "Kochi",
+   "address": "IIM Kozhikode Kochi campus, Kerala",
+   "exams": [
+    "IIMK BMS AT"
+   ],
+   "aka": [
+    "IIM Kozhikode",
+    "IIMK"
+   ],
+   "about": "IIM Kozhikode runs a four-year Bachelor of Management Studies at its Kochi campus, leading to BMS (Honours) or BMS (Honours with Research). Admission is through its BMS Aptitude Test and an interview.",
+   "website": "https://iimk.ac.in/",
+   "links": [],
+   "courses": [
+    {
+     "code": "BMS",
+     "program": "Bachelor of Management Studies (Honours / Honours with Research)",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "IIMK BMS AT"
+     ],
+     "examNote": "BMS Aptitude Test and interview",
+     "study": [
+      "Management",
+      "Economics",
+      "Quantitative methods",
+      "Research"
+     ],
+     "careers": [
+      "Management trainee",
+      "Consulting",
+      "Research",
+      "MBA"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ggsipu",
+   "name": "Guru Gobind Singh Indraprastha University",
+   "short": "GGSIPU",
+   "kind": "university",
+   "type": "state university (Delhi)",
+   "affiliation": "",
+   "city": "New Delhi",
+   "address": "Sector 16C, Dwarka, New Delhi",
+   "exams": [
+    "IPU CET",
+    "CUET UG"
+   ],
+   "aka": [
+    "IP University",
+    "IPU",
+    "GGSIPU"
+   ],
+   "about": "GGSIPU is the Delhi state university with more than a hundred affiliated institutes across Delhi NCR. BBA seats are filled through IPU CET and online counselling; B.Com (Hons) and any vacant BBA seats use CUET UG scores.",
+   "website": "https://ipu.ac.in/",
+   "links": [
+    {
+     "label": "GGSIPU admissions portal",
+     "kind": "admission-portal",
+     "url": "https://ipu.admissions.nic.in/"
+    }
+   ],
+   "courses": [
+    {
+     "code": "BBA",
+     "program": "Bachelor of Business Administration",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "IPU CET"
+     ],
+     "examNote": "IPU CET (BBA), then online counselling",
+     "study": [
+      "Management",
+      "Accounting",
+      "Marketing",
+      "Economics"
+     ],
+     "careers": [
+      "Management trainee",
+      "Sales and marketing",
+      "MBA"
+     ]
+    },
+    {
+     "code": "B.Com (Hons)",
+     "program": "Bachelor of Commerce (Honours)",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "CUET UG"
+     ],
+     "examNote": "CUET UG score, then IPU counselling",
+     "study": [
+      "Accounting",
+      "Taxation",
+      "Business law",
+      "Finance"
+     ],
+     "careers": [
+      "Accountant",
+      "Finance executive",
+      "CA, CS or CMA pathways"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "symbiosis-international-university",
+   "name": "Symbiosis International (Deemed University)",
+   "short": "Symbiosis",
+   "kind": "university",
+   "type": "deemed university",
+   "affiliation": "",
+   "city": "Pune",
+   "address": "Lavale, Mulshi, Pune, Maharashtra",
+   "exams": [
+    "SET"
+   ],
+   "aka": [
+    "Symbiosis International University",
+    "SIU",
+    "Symbiosis",
+    "SCMS"
+   ],
+   "about": "Symbiosis International University admits undergraduates through SET General. Its Symbiosis Centre for Management Studies runs BBA programmes in Pune, Noida, Nagpur and other campuses, and the Symbiosis School of Economics offers B.Sc. Economics.",
+   "website": "https://www.siu.edu.in/",
+   "links": [
+    {
+     "label": "SET official website",
+     "kind": "exam-page",
+     "url": "https://www.set-test.org/"
+    }
+   ],
+   "courses": [
+    {
+     "code": "BBA",
+     "program": "Bachelor of Business Administration (Symbiosis Centre for Management Studies)",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "SET"
+     ],
+     "examNote": "SET, then Personal Interaction and Writing Ability Test",
+     "study": [
+      "Management",
+      "Marketing",
+      "Finance",
+      "Human resources"
+     ],
+     "careers": [
+      "Management trainee",
+      "Marketing",
+      "MBA"
+     ]
+    },
+    {
+     "code": "BSc Economics",
+     "program": "B.Sc. (Hons) Economics (Symbiosis School of Economics)",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "SET"
+     ],
+     "examNote": "SET, then Personal Interaction and Writing Ability Test",
+     "study": [
+      "Economics",
+      "Mathematics",
+      "Statistics",
+      "Econometrics"
+     ],
+     "careers": [
+      "Economist",
+      "Analyst",
+      "Banking",
+      "Policy"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "christ-university",
+   "name": "CHRIST (Deemed to be University)",
+   "short": "CHRIST University",
+   "kind": "university",
+   "type": "deemed university",
+   "affiliation": "",
+   "city": "Bengaluru",
+   "address": "Hosur Road, Bengaluru, Karnataka",
+   "exams": [
+    "Christ ET"
+   ],
+   "aka": [
+    "Christ University",
+    "CHRIST University",
+    "CHRIST"
+   ],
+   "about": "CHRIST University in Bengaluru (with campuses in Delhi NCR and Pune Lavasa) is known for its BBA and B.Com programmes. Admission is through its own entrance test, a skill assessment, a micro presentation and an interview.",
+   "website": "https://christuniversity.in/",
+   "links": [],
+   "courses": [
+    {
+     "code": "BBA",
+     "program": "Bachelor of Business Administration (with specialisations)",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "Christ ET"
+     ],
+     "examNote": "Christ ET, skill assessment, micro presentation and interview",
+     "study": [
+      "Management",
+      "Finance",
+      "Marketing",
+      "Analytics"
+     ],
+     "careers": [
+      "Management trainee",
+      "Business analyst",
+      "MBA"
+     ]
+    },
+    {
+     "code": "B.Com",
+     "program": "Bachelor of Commerce (with specialisations)",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "Christ ET"
+     ],
+     "examNote": "Christ ET, skill assessment, micro presentation and interview",
+     "study": [
+      "Accounting",
+      "Finance",
+      "Taxation",
+      "Business law"
+     ],
+     "careers": [
+      "Accountant",
+      "Finance executive",
+      "CA, CS or CMA pathways"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ashoka-university",
+   "name": "Ashoka University",
+   "short": "Ashoka University",
+   "kind": "university",
+   "type": "private university",
+   "affiliation": "",
+   "city": "Sonipat",
+   "address": "Rajiv Gandhi Education City, Sonipat, Haryana",
+   "exams": [
+    "AAA (Ashoka)"
+   ],
+   "aka": [
+    "Ashoka",
+    "Ashoka University"
+   ],
+   "about": "Ashoka University is a liberal arts and sciences university near Delhi. Its undergraduate majors include Economics and Economics & Finance. Admission is holistic and in rounds, using the Ashoka Aptitude Assessment, an on-the-spot essay, school marks, application essays and an interview.",
+   "website": "https://www.ashoka.edu.in/",
+   "links": [
+    {
+     "label": "UG admissions timeline",
+     "kind": "admission-portal",
+     "url": "https://www.ashoka.edu.in/undergraduate-admissions-timelines"
+    }
+   ],
+   "courses": [
+    {
+     "code": "BA (Hons) Economics",
+     "program": "BA / BSc (Hons) with an Economics or Economics & Finance major",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "AAA (Ashoka)"
+     ],
+     "examNote": "Holistic: AAA (or Ashoka Mathematics Challenge), essay, school record and interview",
+     "study": [
+      "Economics",
+      "Finance",
+      "Mathematics",
+      "Liberal arts foundation courses"
+     ],
+     "careers": [
+      "Economist",
+      "Finance",
+      "Consulting",
+      "Research"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "jain-university",
+   "name": "JAIN (Deemed-to-be University)",
+   "short": "JAIN University",
+   "kind": "university",
+   "type": "deemed university",
+   "affiliation": "",
+   "city": "Bengaluru",
+   "address": "Bengaluru, Karnataka",
+   "exams": [
+    "JET"
+   ],
+   "aka": [
+    "Jain University",
+    "JAIN University",
+    "JAIN"
+   ],
+   "about": "JAIN University in Bengaluru offers BBA and B.Com programmes, many with professional integration (for example with CA, ACCA or CMA coaching). Admission is through JET, a group discussion and an interview.",
+   "website": "https://www.jainuniversity.ac.in/",
+   "links": [
+    {
+     "label": "JET UG official page",
+     "kind": "exam-page",
+     "url": "https://jainuniversity.ac.in/jet-ug"
+    }
+   ],
+   "courses": [
+    {
+     "code": "BBA",
+     "program": "Bachelor of Business Administration",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "JET"
+     ],
+     "examNote": "JET, group discussion and interview",
+     "study": [
+      "Management",
+      "Marketing",
+      "Finance"
+     ],
+     "careers": [
+      "Management trainee",
+      "Sales and marketing",
+      "MBA"
+     ]
+    },
+    {
+     "code": "B.Com",
+     "program": "Bachelor of Commerce",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "JET"
+     ],
+     "examNote": "JET, group discussion and interview",
+     "study": [
+      "Accounting",
+      "Taxation",
+      "Finance"
+     ],
+     "careers": [
+      "Accountant",
+      "CA, ACCA or CMA pathways"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "flame-university",
+   "name": "FLAME University",
+   "short": "FLAME University",
+   "kind": "university",
+   "type": "private university",
+   "affiliation": "",
+   "city": "Pune",
+   "address": "Lavale, Pune, Maharashtra",
+   "exams": [
+    "FEAT"
+   ],
+   "aka": [
+    "FLAME",
+    "FLAME University"
+   ],
+   "about": "FLAME University in Pune is a liberal education university. Its BBA combines a business core with liberal arts courses. Admission is through FEAT (or SAT/ACT) and a personal interview, in several cycles from December to May.",
+   "website": "https://www.flame.edu.in/",
+   "links": [
+    {
+     "label": "UG admission schedule",
+     "kind": "admission-portal",
+     "url": "https://www.flame.edu.in/admissions/ug/admission-schedule"
+    }
+   ],
+   "courses": [
+    {
+     "code": "BBA",
+     "program": "Bachelor of Business Administration",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "FEAT"
+     ],
+     "examNote": "FEAT (or SAT/ACT) and personal interview",
+     "study": [
+      "Business core",
+      "Liberal arts",
+      "Economics",
+      "Analytics"
+     ],
+     "careers": [
+      "Management trainee",
+      "Consulting",
+      "Entrepreneurship",
+      "MBA"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "mit-wpu",
+   "name": "MIT World Peace University",
+   "short": "MIT-WPU",
+   "kind": "university",
+   "type": "private university",
+   "affiliation": "",
+   "city": "Pune",
+   "address": "Kothrud, Pune, Maharashtra",
+   "exams": [
+    "MIT-WPU CET"
+   ],
+   "aka": [
+    "MIT-WPU",
+    "MIT WPU",
+    "MIT World Peace University"
+   ],
+   "about": "MIT World Peace University in Pune offers BBA and B.Com programmes through its schools of business and commerce. Admission is through MIT-WPU CET and a personal interaction, in several rounds.",
+   "website": "https://mitwpu.edu.in/",
+   "links": [
+    {
+     "label": "MIT-WPU CET official page",
+     "kind": "exam-page",
+     "url": "https://mitwpu.edu.in/mit-wpu-cet-2026"
+    }
+   ],
+   "courses": [
+    {
+     "code": "BBA",
+     "program": "Bachelor of Business Administration",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "MIT-WPU CET"
+     ],
+     "examNote": "MIT-WPU CET and personal interaction",
+     "study": [
+      "Management",
+      "Marketing",
+      "Finance"
+     ],
+     "careers": [
+      "Management trainee",
+      "MBA"
+     ]
+    },
+    {
+     "code": "B.Com (Hons)",
+     "program": "Bachelor of Commerce (Honours)",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "MIT-WPU CET"
+     ],
+     "examNote": "MIT-WPU CET and personal interaction; Class 12 with 50%",
+     "study": [
+      "Accounting",
+      "Finance",
+      "Taxation"
+     ],
+     "careers": [
+      "Accountant",
+      "Finance executive",
+      "CA, CS or CMA pathways"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "shiv-nadar-university",
+   "name": "Shiv Nadar Institution of Eminence",
+   "short": "Shiv Nadar University",
+   "kind": "university",
+   "type": "institution of eminence (deemed university)",
+   "affiliation": "",
+   "city": "Greater Noida",
+   "address": "Gautam Buddha Nagar, Greater Noida, Uttar Pradesh",
+   "exams": [
+    "SNUSAT"
+   ],
+   "aka": [
+    "Shiv Nadar University",
+    "SNU",
+    "Shiv Nadar"
+   ],
+   "about": "Shiv Nadar University in Delhi NCR is an Institution of Eminence. Its School of Management and Entrepreneurship offers a Bachelor of Management Studies; admission is through SNUSAT and an interview.",
+   "website": "https://snu.edu.in/",
+   "links": [
+    {
+     "label": "Admissions portal",
+     "kind": "admission-portal",
+     "url": "https://snuadmissions.com/"
+    }
+   ],
+   "courses": [
+    {
+     "code": "BMS",
+     "program": "Bachelor of Management Studies",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "SNUSAT"
+     ],
+     "examNote": "SNUSAT and interview",
+     "study": [
+      "Management",
+      "Entrepreneurship",
+      "Economics",
+      "Analytics"
+     ],
+     "careers": [
+      "Management trainee",
+      "Entrepreneurship",
+      "MBA"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "lovely-professional-university",
+   "name": "Lovely Professional University",
+   "short": "LPU",
+   "kind": "university",
+   "type": "private university",
+   "affiliation": "",
+   "city": "Phagwara",
+   "address": "Jalandhar–Delhi GT Road, Phagwara, Punjab",
+   "exams": [
+    "LPUNEST"
+   ],
+   "aka": [
+    "LPU",
+    "Lovely Professional University"
+   ],
+   "about": "Lovely Professional University in Punjab offers BBA and B.Com programmes. LPUNEST decides admission and the tuition scholarship, which is higher in earlier phases.",
+   "website": "https://www.lpu.in/",
+   "links": [
+    {
+     "label": "LPUNEST undergraduate dates",
+     "kind": "exam-page",
+     "url": "https://www.lpu.in/nest/under-graduate/important-dates.php"
+    }
+   ],
+   "courses": [
+    {
+     "code": "BBA",
+     "program": "Bachelor of Business Administration",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "LPUNEST"
+     ],
+     "examNote": "LPUNEST (admission and scholarship)",
+     "study": [
+      "Management",
+      "Marketing",
+      "Finance"
+     ],
+     "careers": [
+      "Management trainee",
+      "Sales and marketing",
+      "MBA"
+     ]
+    },
+    {
+     "code": "B.Com (Hons)",
+     "program": "Bachelor of Commerce (Honours)",
+     "stream": "Commerce, Management & Finance",
+     "exams": [
+      "LPUNEST"
+     ],
+     "examNote": "LPUNEST (admission and scholarship)",
+     "study": [
+      "Accounting",
+      "Taxation",
+      "Finance"
+     ],
+     "careers": [
+      "Accountant",
+      "CA, CS or CMA pathways"
+     ]
+    }
+   ]
+  }
+ ],
+ "programs": [
+  {
+   "code": "IPM",
+   "name": "Five-year Integrated Programme in Management",
+   "level": "Integrated",
+   "stream": "Commerce, Management & Finance",
+   "offeredAt": [
+    "IIM Indore",
+    "IIM Rohtak",
+    "IIM Jammu",
+    "IIM Bodh Gaya"
+   ],
+   "routes": [
+    "Entrance Exam"
+   ],
+   "exams": [
+    "IPMAT Indore",
+    "IPMAT Rohtak",
+    "JIPMAT"
+   ],
+   "study": [
+    "Mathematics",
+    "Statistics",
+    "Economics",
+    "Humanities",
+    "MBA core"
+   ],
+   "careers": [
+    "Consulting",
+    "Finance",
+    "General management"
+   ],
+   "about": "A five-year programme straight after Class 12: three years of foundations in maths, economics and humanities, then two years of the MBA curriculum, with a bachelor's and an MBA at the end."
+  },
+  {
+   "code": "BBA",
+   "offeredAt": [
+    "GGSIPU",
+    "Symbiosis",
+    "CHRIST University",
+    "JAIN University",
+    "FLAME University",
+    "MIT-WPU",
+    "LPU"
+   ],
+   "exams": [
+    "IPU CET",
+    "SET",
+    "Christ ET",
+    "JET",
+    "FEAT",
+    "MIT-WPU CET",
+    "LPUNEST"
+   ]
+  },
+  {
+   "code": "BMS",
+   "offeredAt": [
+    "Delhi University",
+    "IIM Kozhikode",
+    "Shiv Nadar University"
+   ],
+   "exams": [
+    "CUET UG",
+    "IIMK BMS AT",
+    "SNUSAT"
+   ]
+  },
+  {
+   "code": "B.Com",
+   "offeredAt": [
+    "Delhi University",
+    "GGSIPU",
+    "CHRIST University",
+    "JAIN University",
+    "MIT-WPU",
+    "LPU"
+   ],
+   "exams": [
+    "CUET UG",
+    "Christ ET",
+    "JET",
+    "MIT-WPU CET",
+    "LPUNEST"
+   ]
+  },
+  {
+   "code": "BSc Economics",
+   "offeredAt": [
+    "Symbiosis",
+    "IIM Bangalore"
+   ],
+   "exams": [
+    "SET",
+    "IIMB UGAT"
+   ]
+  },
+  {
+   "code": "BA Economics",
+   "offeredAt": [
+    "Ashoka University"
+   ],
+   "exams": [
+    "AAA (Ashoka)"
+   ]
+  },
+  {
+   "code": "BSc Data Science",
+   "stream": "Science & Maths",
+   "offeredAt": [
+    "IIM Bangalore"
+   ],
+   "exams": [
+    "IIMB UGAT"
+   ]
+  }
+ ]
+}

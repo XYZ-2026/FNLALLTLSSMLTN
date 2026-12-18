@@ -23,6 +23,14 @@
 - [JEE Main Marks vs Percentile 2027](https://counselling.collegesimplified.in/josaa_marks): JEE Main marks vs percentile 2027: estimated percentile for marks out of 300 on an easy, moderate or difficult shift, with the full table.
 - [JEE Main Percentile vs Rank 2027](https://counselling.collegesimplified.in/josaa_rank): JEE Main percentile vs rank 2027: estimated All India Rank for each percentile, for JoSAA and CSAB planning.
 
+## Commerce admissions
+
+- [Commerce admissions 2027](https://counselling.collegesimplified.in/commerce): entrance exams, colleges and dates for BMS, BBA, B.Com, IPM, law and design
+- [Commerce entrance exams](https://counselling.collegesimplified.in/commerce/exams): CUET UG, IPMAT, JIPMAT, SET, NPAT, MAH BBA/BMS CET and more
+- [Professional courses](https://counselling.collegesimplified.in/commerce/professional-courses): CA, CS, CMA, CFA, ACCA, US CMA, US CPA, FRM, actuarial science, CFP and CIMA compared
+- [Commerce colleges](https://counselling.collegesimplified.in/commerce/colleges): IIMs, Delhi University, Symbiosis, Christ and Mumbai colleges, with courses, entrance exams and dates
+- [Commerce admissions calendar](https://counselling.collegesimplified.in/commerce/calendar): every application, exam and result date
+
 ## About
 
 - [Methodology](https://counselling.collegesimplified.in/methodology): sources and limits

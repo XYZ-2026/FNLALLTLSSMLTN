@@ -68,7 +68,7 @@ HUB = {'cet': ('MHT-CET', 'cet-landing'), 'josaa': ('JoSAA', 'josaa-landing'), '
        'comedk': ('COMEDK', 'comedk-landing'), 'dse': ('DSE', 'dse-landing'), '': None, 'manipal': None}
 OG = {'cet': 'mht-cet', 'josaa': 'josaa', 'csab': 'josaa', 'comedk': 'comedk', 'dse': 'dse', 'manipal': 'manipal', '': 'home'}
 PAGES = {
- 'index': ('Engineering Counselling 2027: Predictors & Cutoffs', 'Engineering counselling 2027: college predictors, cutoffs and guides for MHT-CET, JoSAA, CSAB, COMEDK, DSE and Manipal MET admissions.', '', 'Home'),
+ 'index': ('Engineering Counselling 2027: Predictors & Cutoffs, plus Commerce', 'Engineering counselling 2027: college predictors and cutoffs for MHT-CET, JoSAA, CSAB, COMEDK, DSE and Manipal MET, plus commerce admissions, CA and CFA.', '', 'Home'),
  'cet-landing': ('MHT-CET Counselling Tools 2027', 'MHT-CET 2027 counselling tools: college predictor, latest CAP cutoffs, marks vs percentile, percentile vs rank, college comparison and checklist.', 'cet', 'MHT-CET'),
  'mht_cet_college_predictor': ('MHT-CET College Predictor 2027 (CAP 2026 Cutoffs)', 'Free MHT-CET college predictor for 2027: enter your percentile or rank, category and home university to see colleges from CAP 2026 cutoffs.', 'cet', 'College Predictor'),
  'percentile_vs_college_predictor': ('JEE Main All India Seats in Maharashtra 2027', 'Maharashtra engineering colleges on All India seats for 2027 admission, by JEE Main percentile, from CAP 2026 Round 1 cutoffs.', 'cet', 'All India Seats Predictor'),
@@ -479,7 +479,7 @@ S['non-cap-admissions'] = ('<h2>What is non-CAP (institute-level) admission?</h2
  'Source: State CET Cell admission rules and FRA Maharashtra; check the 2027 brochure and each college’s notice.')
 
 GUIDE = {
- 'index': ('Engineering counselling 2027', [('/counselling-2027/', 'Counselling 2027 guides'), ('/colleges/', 'MHT-CET cutoffs by college'), ('/compare/', 'College vs college comparisons'), ('/mht-cet-cutoff/', 'MHT-CET cutoffs by branch and region'), ('/mht-cet-colleges/', 'Colleges by MHT-CET percentile'), ('/dse-cutoff/', 'DSE cutoffs by college'), ('/josaa-cutoff/', 'JoSAA cutoffs: IIT, NIT, IIIT, GFTI'), ('/comedk-cutoff/', 'COMEDK cutoffs and fees'), ('/calendar', 'Exam calendar 2027'), ('/document_checklist', 'Documents required for admission'), ('/cet_marks', 'MHT-CET marks vs percentile'), ('/josaa_rank', 'JEE Main percentile vs rank'), ('/about', 'About and contact'), ('/methodology', 'Methodology')]),
+ 'index': ('Engineering counselling 2027', [('/counselling-2027/', 'Counselling 2027 guides'), ('/colleges/', 'MHT-CET cutoffs by college'), ('/compare/', 'College vs college comparisons'), ('/mht-cet-cutoff/', 'MHT-CET cutoffs by branch and region'), ('/mht-cet-colleges/', 'Colleges by MHT-CET percentile'), ('/dse-cutoff/', 'DSE cutoffs by college'), ('/josaa-cutoff/', 'JoSAA cutoffs: IIT, NIT, IIIT, GFTI'), ('/comedk-cutoff/', 'COMEDK cutoffs and fees'), ('/calendar', 'Exam calendar 2027'), ('/document_checklist', 'Documents required for admission'), ('/cet_marks', 'MHT-CET marks vs percentile'), ('/josaa_rank', 'JEE Main percentile vs rank'), ('/commerce', 'Commerce admissions 2027: BMS, BBA, B.Com'), ('/commerce/professional-courses', 'CA, CS, CMA and CFA courses compared'), ('/about', 'About and contact'), ('/methodology', 'Methodology')]),
  'cet-landing': ('MHT-CET 2027 cutoffs and guide', [('/counselling-2027/mht-cet', 'MHT-CET counselling 2027 guide'), ('/colleges/', 'Cutoffs for all colleges'), ('/compare/', 'Compare colleges: cutoffs side by side'), ('/mht-cet-cutoff/', 'Cutoffs by branch and region'), ('/mht-cet-colleges/', 'Colleges by percentile'), ('/air', 'College predictor by JEE Main All India Rank'), ('/non-cap-admissions', 'Non-CAP (institute-level) admission')]),
  'josaa-landing': ('JoSAA 2027 cutoffs and guide', [('/counselling-2027/josaa', 'JoSAA counselling 2027 guide'), ('/josaa-cutoff/', 'JoSAA cutoffs for all institutes'), ('/air', 'Maharashtra colleges by JEE Main All India Rank')]),
  'csab-landing': ('CSAB 2027 cutoffs and guide', [('/counselling-2027/csab', 'CSAB counselling 2027 guide'), ('/josaa-cutoff/', 'JoSAA and CSAB ranks by institute')]),
@@ -673,10 +673,19 @@ items += [(BASE + p, f) for p, f, index, q in pages if index] + [(BASE + '/metho
 # Entrance exam pages are rendered by a function from the exams sheet; the seed CSV stands in for their content hash
 _exams = [r['slug'] for r in csv.DictReader(open('data/exams/exams.csv', encoding='utf-8')) if r.get('slug') and r.get('show', 'yes').strip().lower() in ('yes', 'y', 'true', '1', '')]
 items += [(BASE + '/exams', 'data/exams/dates.csv'), (BASE + '/exams/prep', 'data/exams/exams.csv')] + [(BASE + '/exams/' + s, 'data/exams/exams.csv') for s in _exams]
+# Commerce pages (/commerce/...) are rendered by a function from data/commerce/*.json, which stand in for their content hash
+_cj = lambda n: json.load(open(f'data/commerce/{n}.json', encoding='utf-8'))
+# (national.json is merged into the hubs, so they hash both files: 'a.json|b.json')
+_cf = lambda *ns: '|'.join(f'data/commerce/{n}.json' for n in ns)
+_N = 'national'
+items += [(BASE + '/commerce' + p, _cf(*f)) for p, f in [('', ('calendar', _N)), ('/exams', ('exams', _N)), ('/exams/prep', ('exams', _N)), ('/calendar', ('calendar', _N)), ('/calendar/2026-27', ('last_year', _N)), ('/colleges', ('colleges', _N)), ('/streams', ('programs', _N)), ('/forms', ('forms', _N)), ('/professional-courses', ('professional',))]]
+items += [(BASE + '/commerce/exams/' + r['slug'], _cf(_N)) for r in _cj(_N)['exams']] + [(BASE + '/commerce/exams/' + r['slug'], _cf('exams')) for r in _cj('exams')]
+items += [(BASE + '/commerce/colleges/' + r['slug'], _cf('colleges')) for r in _cj('colleges')] + [(BASE + '/commerce/colleges/' + r['slug'], _cf(_N)) for r in _cj(_N)['colleges']]
+items += [(BASE + '/commerce/streams/' + r['slug'], _cf('programs', _N)) for r in _cj('streams')] + [(BASE + '/commerce/professional-courses/' + r['slug'], _cf('professional')) for r in _cj('professional')['courses']]
 hidden = [(BASE + p, f) for p, f, index, q in pages if not index]  # noindexed data pages: dated, not listed
 new = {}
 for u, f in items + hidden:
-    t = open(f, encoding='utf8').read()
+    t = ''.join(open(x, encoding='utf8').read() for x in f.split('|'))
     if f.endswith('.html'): t = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', t))  # text only: a name becoming a link is not an update
     h = hashlib.sha1(t.encode()).hexdigest()[:16]
     new[u] = {'hash': h, 'date': state[u]['date'] if state.get(u, {}).get('hash') == h else today}
@@ -687,7 +696,7 @@ for u, f in items + hidden:
         s, crlf = read(f)
         write(f, s.replace(LASTMOD, new[u]['date']).replace(UPDATED, long_date(new[u]['date'])), crlf)
 # One sitemap per section, so Search Console reports indexing for each; sitemap.xml is the index.
-SECTION = {'colleges': 'colleges', 'mht-cet-cutoff': 'mht-cet', 'mht-cet-colleges': 'mht-cet', 'dse-cutoff': 'dse', 'compare': 'compare', 'josaa-cutoff': 'josaa', 'comedk-cutoff': 'comedk'}
+SECTION = {'commerce': 'commerce', 'colleges': 'colleges', 'mht-cet-cutoff': 'mht-cet', 'mht-cet-colleges': 'mht-cet', 'dse-cutoff': 'dse', 'compare': 'compare', 'josaa-cutoff': 'josaa', 'comedk-cutoff': 'comedk'}
 groups = {}
 for u, f in items:
     rest = u[len(BASE) + 1:]
@@ -703,5 +712,6 @@ write('sitemap.xml', '\n'.join(index + ['</sitemapindex>', '']))
 write(STATE, json.dumps(new, indent=1) + '\n')
 write('llms.txt', f'# {BRAND}\n\n> Engineering admission predictors, cutoffs and counselling tools for India: MHT-CET, DSE, JoSAA, CSAB, COMEDK and Manipal MET.\n\n## Cutoffs and data\n\n'
       + ''.join(f'- [{t}]({u}): {d}\n' for t, u, d in [('Counselling 2027', BASE + '/counselling-2027/', 'Guides for each exam'), ('MHT-CET cutoffs by college', BASE + '/colleges/', 'CAP 2026 Rounds 1 to 4'), ('MHT-CET cutoffs by branch and region', BASE + '/mht-cet-cutoff/', 'CAP 2026'), ('Colleges by MHT-CET percentile', BASE + '/mht-cet-colleges/', 'CAP 2026'), ('JoSAA and CSAB closing ranks', BASE + '/josaa-cutoff/', '2026'), ('COMEDK cutoffs and fees', BASE + '/comedk-cutoff/', 'By college')] + [(t, BASE + u, d) for t, u, d in [('DSE cutoffs by college', '/dse-cutoff/', 'Direct Second Year CAP 2026'), ('College comparisons', '/compare/', 'MHT-CET colleges side by side')] if u in RELEASED] + [(PAGES[n][0], url_of(n), PAGES[n][1]) for n in ('josaa_cutoff', 'josaa_iit', 'csab', 'comedk_cutoff', 'dse_cutoff_checker', 'manipal_cutoff', 'cet_marks', 'cet_rank', 'josaa_marks', 'josaa_rank')])
+      + f'\n## Commerce admissions\n\n- [Commerce admissions 2027]({BASE}/commerce): entrance exams, colleges and dates for BMS, BBA, B.Com, IPM, law and design\n- [Commerce entrance exams]({BASE}/commerce/exams): CUET UG, IPMAT, JIPMAT, SET, NPAT, MAH BBA/BMS CET and more\n- [Professional courses]({BASE}/commerce/professional-courses): CA, CS, CMA, CFA, ACCA, US CMA, US CPA, FRM, actuarial science, CFP and CIMA compared\n- [Commerce colleges]({BASE}/commerce/colleges): IIMs, Delhi University, Symbiosis, Christ and Mumbai colleges, with courses, entrance exams and dates\n- [Commerce admissions calendar]({BASE}/commerce/calendar): every application, exam and result date\n'
       + f'\n## About\n\n- [Methodology]({BASE}/methodology): sources and limits\n- [About]({BASE}/about): who we are and contact\n')
 print(f'Release day {day} of {max(plan["days"].values())} (start {plan["start"]}): {len(pages)} of {len(draft)} data pages live, {len(items)} URLs in sitemap')

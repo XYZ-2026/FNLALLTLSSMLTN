@@ -1,0 +1,762 @@
+{
+ "reviewed": "2026-12-18",
+ "note": "Written by hand from the official websites of each body (ICAI, ICSI, ICMAI, CFA Institute, ACCA, IMA, AICPA/NASBA, GARP, IAI, FPSB India, AICPA & CIMA). Fees are approximate and change every year: confirm on the official site before paying. Month numbers in 'months' drive the exam-month chart (1 = January).",
+ "courses": [
+  {
+   "slug": "ca",
+   "name": "CA",
+   "fullName": "Chartered Accountancy",
+   "body": "The Institute of Chartered Accountants of India (ICAI)",
+   "bodyShort": "ICAI",
+   "scope": "India",
+   "tags": ["12th", "graduation", "india"],
+   "startAfter": "Class 12 (Foundation) or graduation (direct entry)",
+   "duration": "About 4.5–5 years after Class 12",
+   "durationNote": "About 3.5–4 years through direct entry after graduation. Most students take one or two papers more than once, so plan for some slack.",
+   "levels": "Foundation → Intermediate → 2-year articleship → Final",
+   "exams": "16 papers over 3 levels",
+   "examMonths": "Foundation & Intermediate: Jan, May, Sep · Final: May, Nov",
+   "fees": "About ₹60,000–₹80,000 in ICAI fees",
+   "bestFor": "Audit, tax, accounting and finance roles in India",
+   "oneLiner": "India's best-known accounting qualification: audit, taxation, financial reporting and corporate finance.",
+   "about": "Chartered Accountancy is run by ICAI, the statutory body set up under the Chartered Accountants Act, 1949. Only a member of ICAI can sign a statutory audit report in India, which is why CAs are in demand at audit firms, banks and companies of every size. The course mixes exams with two years of paid practical training (articleship) under a practising CA.",
+   "whoFor": "Commerce students who enjoy accounts, numbers and law, and who are ready for a long, exam-heavy path. Students from science or arts can join too: there is no stream restriction for Foundation.",
+   "months": { "Foundation": [1, 5, 9], "Intermediate": [1, 5, 9], "Final": [5, 11] },
+   "entry": [
+    { "route": "Foundation route (after Class 12)", "text": "Register for Foundation after Class 12 (you can register provisionally after Class 10 and confirm once you pass Class 12). After Foundation you move to Intermediate." },
+    { "route": "Direct entry (after graduation)", "text": "Commerce graduates and postgraduates with at least 55% marks, and other graduates with at least 60%, can skip Foundation and register straight for Intermediate." },
+    { "route": "Direct entry (other institutes)", "text": "Students who have passed the Intermediate level of ICSI (CS) or ICMAI (CMA) can also register directly for CA Intermediate." }
+   ],
+   "stages": [
+    {
+     "name": "CA Foundation",
+     "when": "After Class 12, with a four-month study period between registration and your first exam",
+     "papers": ["Accounting", "Business Laws", "Quantitative Aptitude (Business Mathematics, Logical Reasoning and Statistics)", "Business Economics"],
+     "format": "4 papers of 100 marks. Papers 1 and 2 are written (3 hours); Papers 3 and 4 are multiple choice (2 hours) with 0.25 marks deducted for a wrong answer.",
+     "pass": "40% in each paper and 50% overall, in one sitting",
+     "fee": "Registration about ₹9,000; exam about ₹1,500 per attempt",
+     "months": "January, May and September"
+    },
+    {
+     "name": "CA Intermediate",
+     "when": "After Foundation, or directly after graduation; eight-month study period before your first attempt",
+     "groups": [
+      { "name": "Group I", "papers": ["Advanced Accounting", "Corporate and Other Laws", "Taxation (Income Tax and GST)"] },
+      { "name": "Group II", "papers": ["Cost and Management Accounting", "Auditing and Ethics", "Financial Management and Strategic Management"] }
+     ],
+     "format": "6 papers of 100 marks in two groups, 3 hours each. About 30% of each paper is multiple choice; the rest is written. You can take one group or both in an attempt.",
+     "pass": "40% in each paper and 50% overall in each group",
+     "fee": "Registration about ₹15,000–₹18,000; exam about ₹1,500 for one group or ₹2,700 for both",
+     "months": "January, May and September"
+    },
+    {
+     "name": "Practical training (articleship)",
+     "when": "After you clear CA Intermediate",
+     "text": "Two years of practical training under a practising Chartered Accountant or an approved firm, with a monthly stipend. Before it you complete ICITSS (IT and orientation courses); after it, AICITSS (advanced IT and management & communication skills). ICAI's self-paced online modules are completed alongside."
+    },
+    {
+     "name": "CA Final",
+     "when": "After completing practical training",
+     "groups": [
+      { "name": "Group I", "papers": ["Financial Reporting", "Advanced Financial Management", "Advanced Auditing, Assurance and Professional Ethics"] },
+      { "name": "Group II", "papers": ["Direct Tax Laws and International Taxation", "Indirect Tax Laws", "Integrated Business Solutions (multi-disciplinary case study, including strategic management)"] }
+     ],
+     "format": "6 papers of 100 marks in two groups. Most papers mix multiple-choice and written answers; Integrated Business Solutions is case-study based.",
+     "pass": "40% in each paper and 50% overall in each group",
+     "fee": "Registration about ₹22,000; exam about ₹1,800 for one group or ₹3,300 for both",
+     "months": "May and November (ICAI dropped the January sitting for Final in 2026)"
+    },
+    {
+     "name": "Membership",
+     "when": "After Final and training",
+     "text": "Pass both groups of Final and complete training to become an Associate member of ICAI (ACA). To practise on your own or sign audit reports, take a Certificate of Practice."
+    }
+   ],
+   "costs": [["Foundation registration", "≈ ₹9,000"], ["Intermediate registration (both groups)", "≈ ₹15,000–₹18,000"], ["Final registration", "≈ ₹22,000"], ["Exam fees per attempt", "≈ ₹1,500–₹3,300"], ["ICITSS / AICITSS courses", "Extra, paid to ICAI"], ["Coaching (optional)", "Varies widely"]],
+   "careers": ["Statutory auditor", "Tax consultant", "Financial controller", "Internal auditor", "Forensic accountant", "Transaction advisory", "Investment banking", "CFO track"],
+   "employers": ["Big Four firms (Deloitte, EY, KPMG, PwC)", "Mid-size CA firms", "Banks and NBFCs", "Listed companies", "Consulting firms", "Own practice"],
+   "pairsWith": ["B.Com", "BAF", "BMS", "BBI"],
+   "goodToKnow": [
+    "Many students do a B.Com (regular or distance) alongside CA so that they also hold a degree.",
+    "ICAI's study material and mock test papers are free on its Board of Studies portal.",
+    "CA Final pass rates are low, so most students plan for more than one attempt per group.",
+    "Articleship gives real work experience: many students get job offers from the firm where they trained."
+   ],
+   "faqs": [
+    { "q": "Can I do CA after Class 12 science or arts?", "a": "Yes. CA Foundation is open to Class 12 students of any stream. Commerce students find Accounting and Business Laws more familiar, but nothing stops a science or arts student from registering." },
+    { "q": "How long does CA take after Class 12?", "a": "About 4.5 to 5 years if you clear each level at the first attempt: Foundation, Intermediate, two years of articleship and Final. Graduates who enter directly at Intermediate save the Foundation stage." },
+    { "q": "How many times a year are CA exams held?", "a": "Foundation and Intermediate are held three times a year (January, May and September). CA Final is held twice a year, in May and November." },
+    { "q": "Can I do CA and a degree together?", "a": "Yes. Many students take a B.Com through a regular college or distance learning while studying for CA. Check your college's attendance rules before you plan both." }
+   ],
+   "links": [{ "label": "ICAI official website", "url": "https://www.icai.org/" }, { "label": "ICAI student registration (eServices)", "url": "https://eservices.icai.org/" }, { "label": "ICAI Board of Studies (study material)", "url": "https://boslive.icai.org/" }]
+  },
+  {
+   "slug": "cs",
+   "name": "CS",
+   "fullName": "Company Secretary",
+   "body": "The Institute of Company Secretaries of India (ICSI)",
+   "bodyShort": "ICSI",
+   "scope": "India",
+   "tags": ["12th", "graduation", "india"],
+   "startAfter": "Class 12 (CSEET)",
+   "duration": "About 3–4 years after Class 12",
+   "durationNote": "Includes CSEET, two programmes and a long-term internship. Some candidates may register directly for the Executive Programme: check ICSI's current exemption list.",
+   "levels": "CSEET → Executive → Professional → internship",
+   "exams": "4 + 7 + 7 papers",
+   "examMonths": "CSEET: Feb, Jun, Oct · Executive & Professional: Jun, Dec",
+   "fees": "About ₹30,000–₹50,000 in ICSI fees",
+   "bestFor": "Corporate law, compliance and governance",
+   "oneLiner": "Company law, securities law and corporate governance: the professional who keeps a company compliant.",
+   "about": "A Company Secretary looks after a company's legal and regulatory compliance, board meetings, filings with the Registrar of Companies and SEBI, and corporate governance. Listed companies and companies above set size limits must appoint a whole-time Company Secretary, so the role is required by law. ICSI is the statutory body that trains and regulates Company Secretaries.",
+   "whoFor": "Students who like law, reading regulations and working with boards and management more than with numbers. It pairs well with a law degree (LLB) or B.Com.",
+   "months": { "CSEET": [2, 6, 10], "Executive": [6, 12], "Professional": [6, 12] },
+   "entry": [
+    { "route": "After Class 12", "text": "Pass the CS Executive Entrance Test (CSEET), then register for the Executive Programme. You can register for CSEET while you are in Class 12." },
+    { "route": "After graduation", "text": "Graduates also usually start with CSEET. Some categories of candidates (for example those who have passed the Final or Intermediate of CA or CMA) can register straight for the Executive Programme: check ICSI's exemption rules for your case." }
+   ],
+   "stages": [
+    {
+     "name": "CSEET (entrance test)",
+     "when": "During or after Class 12",
+     "papers": ["Business Communication", "Fundamentals of Accounting", "Economic and Business Environment", "Business Laws and Management"],
+     "format": "Restructured from June 2026: 4 papers of 100 marks (400 in all), taken offline at test centres. The first three are written; Business Laws and Management is an OMR multiple-choice paper.",
+     "pass": "40% in each paper and 50% overall, in one sitting",
+     "fee": "Small registration fee; check ICSI",
+     "months": "February, June and October"
+    },
+    {
+     "name": "Executive Programme",
+     "when": "After passing CSEET",
+     "groups": [
+      { "name": "Group 1", "papers": ["Jurisprudence, Interpretation and General Laws", "Company Law and Practice", "Setting up of Business, Industrial and Labour Laws", "Corporate Accounting and Financial Management"] },
+      { "name": "Group 2", "papers": ["Capital Market and Securities Laws", "Economic, Commercial and Intellectual Property Laws", "Tax Laws and Practice"] }
+     ],
+     "format": "7 papers of 100 marks in two groups (Syllabus 2022), a mix of multiple-choice and written answers",
+     "pass": "40% in each paper and 50% overall in each group",
+     "fee": "Registration and exam fees paid to ICSI per group",
+     "months": "June and December"
+    },
+    {
+     "name": "Professional Programme",
+     "when": "After passing both Executive groups",
+     "groups": [
+      { "name": "Group 1", "papers": ["Environmental, Social and Governance (ESG): Principles and Practice", "Drafting, Pleadings and Appearances", "Compliance Management, Audit and Due Diligence", "Elective 1 (one of four, such as Banking, Insurance, IPR or Forensic Audit)"] },
+      { "name": "Group 2", "papers": ["Strategic Management and Corporate Finance", "Corporate Restructuring, Valuation and Insolvency", "Elective 2 (one of five, such as Direct Tax, Labour Laws or Valuation)"] }
+     ],
+     "format": "7 papers including two electives (Syllabus 2022). Elective papers are open-book.",
+     "pass": "40% in each paper and 50% overall in each group",
+     "fee": "Registration and exam fees paid to ICSI per group",
+     "months": "June and December"
+    },
+    {
+     "name": "Training and membership",
+     "when": "Alongside or after the programmes",
+     "text": "A long-term internship with a company or a practising Company Secretary, plus short ICSI skill programmes, is required before membership. Experienced professionals can get the internship reduced or waived. You then become an Associate member of ICSI (ACS)."
+    }
+   ],
+   "costs": [["CSEET", "Small registration fee"], ["Executive Programme", "≈ ₹10,000–₹15,000 registration plus exam fees"], ["Professional Programme", "≈ ₹10,000–₹15,000 registration plus exam fees"], ["Training programmes", "Extra, paid to ICSI"]],
+   "careers": ["Company Secretary", "Compliance officer", "Corporate legal advisor", "Secretarial auditor", "Corporate governance specialist", "IPO and listing compliance", "Insolvency professional"],
+   "employers": ["Listed companies", "Large private companies", "Stock exchanges and SEBI-regulated entities", "Law firms", "Consulting firms", "Own practice (Practising Company Secretary)"],
+   "pairsWith": ["B.Com", "BMS", "LLB", "BBA LLB"],
+   "goodToKnow": [
+    "CSEET moved to a centre-based, four-paper format from the June 2026 session; older guides describe the earlier online test.",
+    "CS and law (LLB) complement each other well: many Company Secretaries hold both.",
+    "Elective papers in the Professional Programme are open-book, but you still need to know where to look fast."
+   ],
+   "faqs": [
+    { "q": "Is CS easier than CA?", "a": "They are different rather than easier or harder. CS is law and compliance heavy with less accounting, and it is usually shorter. CA is more numbers heavy and includes two years of articleship." },
+    { "q": "When is CSEET held?", "a": "Three times a year, in February, June and October, at test centres." },
+    { "q": "Can I do CS with a B.Com?", "a": "Yes. Many students take CS alongside a B.Com or BMS, since the Executive and Professional exams are held only in June and December." }
+   ],
+   "links": [{ "label": "ICSI official website", "url": "https://www.icsi.edu/" }, { "label": "ICSI student registration portal", "url": "https://smash.icsi.edu/" }]
+  },
+  {
+   "slug": "cma",
+   "name": "CMA",
+   "fullName": "Cost and Management Accountant (India)",
+   "body": "The Institute of Cost Accountants of India (ICMAI)",
+   "bodyShort": "ICMAI",
+   "scope": "India",
+   "tags": ["12th", "graduation", "india"],
+   "startAfter": "Class 12 (Foundation) or graduation (Intermediate)",
+   "duration": "About 3.5–4 years after Class 12",
+   "durationNote": "Graduates can register straight for Intermediate and save the Foundation stage.",
+   "levels": "Foundation → Intermediate → Final → training",
+   "exams": "4 + 8 + 8 papers",
+   "examMonths": "June and December (all levels)",
+   "fees": "About ₹55,000–₹65,000 in ICMAI course fees",
+   "bestFor": "Cost accounting, cost audit and management accounting",
+   "oneLiner": "Costing, cost audit and management accounting: how a business plans, controls and reduces its costs.",
+   "about": "CMA India is the qualification of the Institute of Cost Accountants of India, the statutory body under the Cost and Works Accountants Act, 1959. Certain companies must have their cost records audited by a practising Cost Accountant, and CMAs also work in budgeting, pricing, financial planning and as finance managers in manufacturing and public sector companies.",
+   "whoFor": "Commerce students who like accounts and analysis and are interested in how businesses make and control money. Good for those aiming at manufacturing, PSUs or management accounting roles.",
+   "months": { "Foundation": [6, 12], "Intermediate": [6, 12], "Final": [6, 12] },
+   "entry": [
+    { "route": "After Class 12", "text": "Register for CMA Foundation (you can register after Class 10, but sit the exam only after Class 12)." },
+    { "route": "After graduation", "text": "Graduates of any discipline can register directly for CMA Intermediate. Students who have passed CA or CS Foundation (or the CA Intermediate) can also enter at Intermediate." }
+   ],
+   "stages": [
+    {
+     "name": "CMA Foundation",
+     "when": "After Class 12",
+     "papers": ["Fundamentals of Business Laws and Business Communication", "Fundamentals of Financial and Cost Accounting", "Fundamentals of Business Mathematics and Statistics", "Fundamentals of Business Economics and Management"],
+     "format": "4 papers of 100 marks, multiple choice (Syllabus 2022)",
+     "pass": "40% in each paper and 50% overall",
+     "fee": "Course fee about ₹6,000 plus exam fee",
+     "months": "June and December"
+    },
+    {
+     "name": "CMA Intermediate",
+     "when": "After Foundation, or directly after graduation",
+     "groups": [
+      { "name": "Group I", "papers": ["Business Laws and Ethics", "Financial Accounting", "Direct and Indirect Taxation", "Cost Accounting"] },
+      { "name": "Group II", "papers": ["Operations Management and Strategic Management", "Corporate Accounting and Auditing", "Financial Management and Business Data Analytics", "Management Accounting"] }
+     ],
+     "format": "8 papers of 100 marks in two groups, 3 hours each",
+     "pass": "40% in each paper and 50% overall in each group",
+     "fee": "Course fee about ₹23,000 plus exam fees",
+     "months": "June and December"
+    },
+    {
+     "name": "CMA Final",
+     "when": "After Intermediate",
+     "groups": [
+      { "name": "Group III", "papers": ["Corporate and Economic Laws", "Strategic Financial Management", "Direct Tax Laws and International Taxation", "Strategic Cost Management"] },
+      { "name": "Group IV", "papers": ["Cost and Management Audit", "Corporate Financial Reporting", "Indirect Tax Laws and Practice", "Elective: Strategic Performance Management and Business Valuation, Risk Management in Banking and Insurance, or Entrepreneurship and Start Up"] }
+     ],
+     "format": "8 papers of 100 marks in two groups, including one elective chosen when you enrol for Final",
+     "pass": "40% in each paper and 50% overall in each group",
+     "fee": "Course fee about ₹25,000 plus exam fees",
+     "months": "June and December"
+    },
+    {
+     "name": "Training and membership",
+     "when": "Alongside Intermediate and Final",
+     "text": "Practical training under ICMAI's rules, plus short skill and computer training programmes, is needed before you can become an Associate member (ACMA)."
+    }
+   ],
+   "costs": [["Foundation", "≈ ₹6,000"], ["Intermediate", "≈ ₹23,000"], ["Final", "≈ ₹25,000"], ["Exam fees", "Extra per group, per attempt"]],
+   "careers": ["Cost accountant", "Cost auditor", "Management accountant", "Financial analyst", "Budgeting and planning", "Finance manager", "CFO track"],
+   "employers": ["Manufacturing companies", "Public sector undertakings (PSUs)", "Banks", "Consulting firms", "Own practice (cost audit)"],
+   "pairsWith": ["B.Com", "BAF", "BMS"],
+   "goodToKnow": [
+    "Do not confuse CMA India (ICMAI) with US CMA (IMA): they are different qualifications from different bodies.",
+    "Exams for every level are held twice a year, in June and December.",
+    "Many PSUs advertise finance posts for CA or CMA holders."
+   ],
+   "faqs": [
+    { "q": "What is the difference between CMA India and US CMA?", "a": "CMA India is a full professional course by ICMAI with three levels and practical training, and it lets you practise cost audit in India. US CMA is a two-part certification by IMA (USA) focused on management accounting, usually done after or during graduation." },
+    { "q": "Can I join CMA directly after B.Com?", "a": "Yes. Graduates of any discipline can register directly for CMA Intermediate." }
+   ],
+   "links": [{ "label": "ICMAI official website", "url": "https://icmai.in/" }, { "label": "CMA Syllabus 2022 (ICMAI)", "url": "https://icmai.in/ClntStudents/Student_Syllabus_2022" }]
+  },
+  {
+   "slug": "cfa",
+   "name": "CFA",
+   "fullName": "Chartered Financial Analyst",
+   "body": "CFA Institute (USA)",
+   "bodyShort": "CFA Institute",
+   "scope": "Global",
+   "tags": ["graduation", "global"],
+   "startAfter": "Final two years of graduation",
+   "duration": "About 2.5–4 years for the three levels",
+   "durationNote": "You also need 4,000 hours of relevant work experience (over at least 36 months) to be awarded the charter.",
+   "levels": "Level I → Level II → Level III",
+   "exams": "3 levels",
+   "examMonths": "Level I: Feb, May, Aug, Nov · Level II: May, Aug, Nov · Level III: Feb, Aug",
+   "fees": "USD 1,140 (early) or 1,490 (standard) per level",
+   "bestFor": "Investment analysis, portfolio management and equity research",
+   "oneLiner": "The global standard for investment management: valuation, portfolio management and ethics.",
+   "about": "The CFA charter is awarded by CFA Institute to people who pass three levels of exams, have the required work experience and join as members. It is recognised worldwide in asset management, equity research, investment banking and wealth management. The exams are computer-based and taken at Prometric centres, including in Mumbai and other Indian cities.",
+   "whoFor": "Students who like markets, valuation and investing, and are comfortable with self-study in English. You can begin in the last two years of your degree.",
+   "months": { "Level I": [2, 5, 8, 11], "Level II": [5, 8, 11], "Level III": [2, 8] },
+   "entry": [
+    { "route": "Students", "text": "You can register for Level I if you are in the final two years of a bachelor's degree, or already hold one." },
+    { "route": "Work experience", "text": "Without a degree, you can qualify with 4,000 hours of relevant work experience or a combination of work and higher education. You need a valid international passport to register." }
+   ],
+   "stages": [
+    {
+     "name": "Level I",
+     "when": "Final two years of graduation onwards",
+     "papers": ["Ethical and Professional Standards", "Quantitative Methods", "Economics", "Financial Statement Analysis", "Corporate Issuers", "Equity Investments", "Fixed Income", "Derivatives", "Alternative Investments", "Portfolio Management"],
+     "format": "180 multiple-choice questions over two sessions (about 4.5 hours), plus a Practical Skills Module done online",
+     "pass": "Minimum passing score set by CFA Institute after each window (not published in advance)",
+     "fee": "USD 1,140 early / 1,490 standard",
+     "months": "February, May, August and November"
+    },
+    {
+     "name": "Level II",
+     "when": "After passing Level I",
+     "text": "Same ten topics applied to valuation. Questions come in item sets: a case (vignette) followed by multiple-choice questions. A Practical Skills Module is also required.",
+     "fee": "USD 1,140 early / 1,490 standard",
+     "months": "May, August and November"
+    },
+    {
+     "name": "Level III",
+     "when": "After passing Level II",
+     "text": "Portfolio management and wealth planning, with item sets and written (constructed-response) answers. You choose a pathway: Portfolio Management, Private Markets or Private Wealth.",
+     "fee": "USD 1,140 early / 1,490 standard",
+     "months": "February and August"
+    },
+    {
+     "name": "Charter",
+     "when": "After Level III",
+     "text": "Complete 4,000 hours of relevant work experience in at least 36 months, submit references and join CFA Institute to use the CFA designation."
+    }
+   ],
+   "costs": [["Each level (early registration)", "USD 1,140"], ["Each level (standard registration)", "USD 1,490"], ["One-time enrolment fee", "None for 2026–27 registrations"], ["Study material", "Included (CFA Institute curriculum); third-party prep is extra"]],
+   "careers": ["Equity research analyst", "Portfolio manager", "Investment banking analyst", "Credit analyst", "Wealth manager", "Risk analyst", "Fund accounting"],
+   "employers": ["Asset management companies", "Investment banks", "Brokerages and research firms", "Private equity and venture capital", "Banks and wealth managers", "Global capability centres (GCCs)"],
+   "pairsWith": ["BMS", "B.Com", "BAF", "BFM", "B.Sc Economics", "BBA"],
+   "goodToKnow": [
+    "From February 2027, if you register and do not sit the exam, the fee is forfeited: there is no paid deferral any more.",
+    "Early registration closes months before each window; registering early saves USD 350 per level.",
+    "Pass rates for Level I are usually around 40–45%, so budget about 300 hours of study per level."
+   ],
+   "faqs": [
+    { "q": "Can I do CFA after 12th?", "a": "Not straight away. You can register for Level I once you are in the final two years of your bachelor's degree. In the meantime a B.Com, BMS, BAF or BFM builds a useful base." },
+    { "q": "How much does CFA cost in India?", "a": "Each level costs USD 1,140 with early registration or USD 1,490 at the standard price, so roughly ₹3–4 lakh for all three levels at current exchange rates, before any coaching." },
+    { "q": "Is CFA better than an MBA in finance?", "a": "They suit different goals. CFA is deep and focused on investments and is studied while you work; an MBA is broader and full time. Many people in investment roles do both." }
+   ],
+   "links": [{ "label": "CFA Institute: CFA Program", "url": "https://www.cfainstitute.org/programs/cfa-program" }, { "label": "CFA exam dates and fees", "url": "https://www.cfainstitute.org/programs/cfa-program/exam" }]
+  },
+  {
+   "slug": "acca",
+   "name": "ACCA",
+   "fullName": "Association of Chartered Certified Accountants",
+   "body": "ACCA (United Kingdom)",
+   "bodyShort": "ACCA",
+   "scope": "Global",
+   "tags": ["12th", "graduation", "global"],
+   "startAfter": "Class 12 (or with exemptions after B.Com / CA)",
+   "duration": "About 2.5–3.5 years for the exams",
+   "durationNote": "Membership also needs 36 months of relevant work experience, which can run alongside the exams.",
+   "levels": "Applied Knowledge → Applied Skills → Strategic Professional",
+   "exams": "13 exams (up to 9 exemptions)",
+   "examMonths": "Applied Knowledge: on demand · Others: Mar, Jun, Sep, Dec",
+   "fees": "Paid in GBP per exam, plus annual subscription",
+   "bestFor": "Global accounting, IFRS reporting and audit careers abroad",
+   "oneLiner": "A UK accounting qualification recognised in over 180 countries: financial reporting, audit, tax and strategy.",
+   "about": "ACCA is a global accountancy body based in the UK. Its qualification follows International Financial Reporting Standards (IFRS), which makes it popular with students who want to work for multinational companies, Big Four firms abroad or global capability centres in India. It can be started after Class 12 and studied alongside a degree.",
+   "whoFor": "Commerce students who want an international accounting career, or CA students and graduates who want a global qualification with exemptions.",
+   "months": { "Applied Skills": [3, 6, 9, 12], "Strategic Professional": [3, 6, 9, 12] },
+   "entry": [
+    { "route": "After Class 12", "text": "Class 12 with at least 65% in Mathematics or Accounts and English, and 50% in other subjects, lets you start the full ACCA Qualification. Otherwise you can begin with the Foundations in Accountancy route." },
+    { "route": "With exemptions", "text": "Graduates (B.Com, M.Com, BBA), CA Intermediate students and qualified CAs get exemptions from some Applied Knowledge and Applied Skills exams, up to a maximum of nine. There are no exemptions from the Strategic Professional exams." }
+   ],
+   "stages": [
+    {
+     "name": "Applied Knowledge",
+     "when": "Start of the qualification",
+     "papers": ["Business and Technology (BT)", "Management Accounting (MA)", "Financial Accounting (FA)"],
+     "format": "Computer-based exams you can book on demand",
+     "pass": "50%",
+     "months": "Any time (on demand)"
+    },
+    {
+     "name": "Applied Skills",
+     "when": "After or alongside Applied Knowledge",
+     "papers": ["Corporate and Business Law (LW)", "Performance Management (PM)", "Taxation (TX)", "Financial Reporting (FR)", "Audit and Assurance (AA)", "Financial Management (FM)"],
+     "format": "Computer-based exams in four sessions a year",
+     "pass": "50%",
+     "months": "March, June, September and December"
+    },
+    {
+     "name": "Strategic Professional",
+     "when": "Final level",
+     "groups": [
+      { "name": "Essentials (both compulsory)", "papers": ["Strategic Business Leader (SBL)", "Strategic Business Reporting (SBR)"] },
+      { "name": "Options (choose two)", "papers": ["Advanced Financial Management (AFM)", "Advanced Performance Management (APM)", "Advanced Taxation (ATX)", "Advanced Audit and Assurance (AAA)"] }
+     ],
+     "format": "Four exams in total, with case-based questions",
+     "pass": "50%",
+     "months": "March, June, September and December"
+    },
+    {
+     "name": "Ethics module and experience",
+     "when": "Alongside the exams",
+     "text": "Complete the online Ethics and Professional Skills Module and record 36 months of relevant work experience with nine performance objectives. You then become an ACCA member."
+    }
+   ],
+   "costs": [["Registration", "One-time fee (GBP)"], ["Annual subscription", "Every year while you study (GBP)"], ["Exam fees", "Per exam; Strategic Professional exams cost the most"], ["Exemption fees", "Charged for each exempted exam"]],
+   "careers": ["Auditor (Big Four, India and abroad)", "IFRS reporting accountant", "Financial analyst", "Management accountant", "Tax associate", "Finance roles in GCCs and shared services"],
+   "employers": ["Big Four firms", "Multinational companies", "Global capability centres in India", "Firms in the UK, Middle East and Singapore"],
+   "pairsWith": ["B.Com", "BAF", "BMS", "BBA"],
+   "goodToKnow": [
+    "ACCA is redesigning its qualification into Knowledge, Expertise and Strategic Professional levels, with credit for exams already passed. Check which structure applies when you register.",
+    "Qualified CAs (ICAI members) are typically exempt from nine exams and sit only the four Strategic Professional papers.",
+    "ACCA prices India fees separately from the UK; check the fee calculator on ACCA's India site."
+   ],
+   "faqs": [
+    { "q": "Is ACCA valid in India?", "a": "ACCA is widely accepted by multinational companies, Big Four firms and GCCs in India for accounting and reporting roles. It does not let you sign statutory audit reports in India; only ICAI members can." },
+    { "q": "Can I do ACCA after 12th commerce?", "a": "Yes, if you have at least 65% in Mathematics or Accounts and English and 50% in other subjects. You can study it alongside a B.Com or BAF." },
+    { "q": "ACCA or CA: which should I choose?", "a": "Choose CA if you want to practise in India (audit, tax). Choose ACCA if you want an international career, or add ACCA after CA with exemptions." }
+   ],
+   "links": [{ "label": "ACCA India", "url": "https://www.accaglobal.com/in/en.html" }, { "label": "ACCA exemptions", "url": "https://www.accaglobal.com/exemptions" }]
+  },
+  {
+   "slug": "us-cma",
+   "name": "US CMA",
+   "fullName": "Certified Management Accountant (USA)",
+   "body": "Institute of Management Accountants (IMA), USA",
+   "bodyShort": "IMA",
+   "scope": "Global",
+   "tags": ["graduation", "global"],
+   "startAfter": "During or after graduation",
+   "duration": "About 6–12 months for both parts",
+   "durationNote": "The certificate also needs a bachelor's degree and two years of professional experience, which can be completed after the exams.",
+   "levels": "Part 1 → Part 2",
+   "exams": "2 parts",
+   "examMonths": "Jan–Feb, May–Jun, Sep–Oct",
+   "fees": "About USD 1,100–1,700 in IMA fees",
+   "bestFor": "Management accounting and FP&A in multinationals",
+   "oneLiner": "A two-part US certification in management accounting, planning and financial decision-making.",
+   "about": "The US CMA is awarded by the Institute of Management Accountants. It covers budgeting, forecasting, performance management, cost management, financial analysis and corporate finance. It is short compared with CA or CMA India and is popular with B.Com graduates and CA students who want management accounting roles in multinational companies.",
+   "whoFor": "Graduates or final-year students who want a quick, globally recognised management accounting credential for corporate finance roles.",
+   "months": { "Part 1 & Part 2": [1, 2, 5, 6, 9, 10] },
+   "entry": [
+    { "route": "Exam", "text": "Join IMA and pay the CMA entrance fee. You can take the exams before finishing your degree; both parts must be passed within three years of paying the entrance fee." },
+    { "route": "Certification", "text": "To be certified you need a bachelor's degree (or an accepted professional qualification) and two continuous years of professional experience in management accounting or financial management." }
+   ],
+   "stages": [
+    {
+     "name": "Part 1: Financial Planning, Performance and Analytics",
+     "when": "Any time after joining",
+     "papers": ["External financial reporting decisions", "Planning, budgeting and forecasting", "Performance management", "Cost management", "Internal controls", "Technology and analytics"],
+     "format": "4 hours: 100 multiple-choice questions and two essay scenarios",
+     "pass": "360 on a scale of 0–500",
+     "months": "January–February, May–June and September–October"
+    },
+    {
+     "name": "Part 2: Strategic Financial Management",
+     "when": "Any order with Part 1",
+     "papers": ["Financial statement analysis", "Corporate finance", "Decision analysis", "Risk management", "Investment decisions", "Professional ethics"],
+     "format": "4 hours: 100 multiple-choice questions and two essay scenarios",
+     "pass": "360 on a scale of 0–500",
+     "months": "January–February, May–June and September–October"
+    }
+   ],
+   "costs": [["IMA membership", "≈ USD 49 a year (student) or 295 (professional)"], ["CMA entrance fee (one time)", "≈ USD 225 (student) or 300 (professional)"], ["Exam fee per part", "≈ USD 410 (student) or 545 (professional)"], ["Review course", "Extra, optional"]],
+   "careers": ["Management accountant", "FP&A analyst", "Cost controller", "Business finance manager", "Financial analyst"],
+   "employers": ["Multinational companies", "Global capability centres in India", "Consulting firms", "Companies in the Middle East and USA"],
+   "pairsWith": ["B.Com", "BAF", "BMS", "BBA"],
+   "goodToKnow": [
+    "Exams are taken at Prometric centres in major Indian cities, including Mumbai.",
+    "Student rates for membership and exams are much lower; check whether you qualify before you register.",
+    "Rescheduling inside the last few days before your slot costs extra, and late cancellation forfeits the fee."
+   ],
+   "faqs": [
+    { "q": "Can I do US CMA after B.Com?", "a": "Yes. B.Com graduates are the largest group of US CMA candidates in India. You can even start in your final year." },
+    { "q": "Is US CMA the same as CMA India?", "a": "No. CMA India is ICMAI's three-level course; US CMA is IMA's two-part exam. They are separate qualifications." }
+   ],
+   "links": [{ "label": "IMA: CMA certification", "url": "https://www.imanet.org/cma-certification" }]
+  },
+  {
+   "slug": "us-cpa",
+   "name": "US CPA",
+   "fullName": "Certified Public Accountant (USA)",
+   "body": "AICPA and NASBA; licensed by US state boards",
+   "bodyShort": "AICPA / NASBA",
+   "scope": "Global",
+   "tags": ["graduation", "global"],
+   "startAfter": "After graduation (credit requirements apply)",
+   "duration": "About 12–18 months for the exams",
+   "durationNote": "Licensing rules, including education credits and work experience, are set by each US state board.",
+   "levels": "3 Core sections + 1 Discipline section",
+   "exams": "4 sections",
+   "examMonths": "Core: year-round · Discipline: limited windows each quarter",
+   "fees": "About USD 2,000–3,000 in exam and licensing fees",
+   "bestFor": "US GAAP accounting, audit and US tax roles",
+   "oneLiner": "The US accounting licence: audit, financial reporting, tax and business law under US rules.",
+   "about": "The CPA is the licence to practise public accounting in the United States. The exam is set by the AICPA and administered with NASBA, while each US state board decides who can sit and who is licensed. In India it is valued by Big Four firms and companies that serve US clients, and the exam can be taken at Prometric centres in India.",
+   "whoFor": "Graduates aiming at US GAAP accounting, audit or US tax work, in India or abroad. It suits B.Com graduates who add a master's degree or a professional qualification to meet credit rules.",
+   "months": { "Core sections": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] },
+   "entry": [
+    { "route": "Education credits", "text": "Most state boards need about 120 semester credit hours to sit the exam and 150 to be licensed. A three-year Indian B.Com is usually evaluated at around 90 credits, so Indian candidates often add an M.Com, MBA or professional qualification (CA, CMA, CS). Some states now also allow licensing with 120 credits plus extra experience." },
+    { "route": "Evaluation", "text": "Your degree is evaluated by an approved credential evaluation agency for the state board you apply to." }
+   ],
+   "stages": [
+    {
+     "name": "Core sections (all three)",
+     "when": "After your application is approved",
+     "papers": ["Auditing and Attestation (AUD)", "Financial Accounting and Reporting (FAR)", "Taxation and Regulation (REG)"],
+     "format": "4 hours each: multiple-choice questions and task-based simulations",
+     "pass": "75 on a scale of 0–99",
+     "months": "Year-round testing"
+    },
+    {
+     "name": "Discipline section (choose one)",
+     "when": "Any order with the Core sections",
+     "papers": ["Business Analysis and Reporting (BAR)", "Information Systems and Controls (ISC)", "Tax Compliance and Planning (TCP)"],
+     "format": "4 hours: multiple-choice questions and task-based simulations",
+     "pass": "75 on a scale of 0–99",
+     "months": "Limited testing windows each quarter"
+    },
+    {
+     "name": "Licence",
+     "when": "After passing all four sections",
+     "text": "Pass all four sections within the rolling window your state allows (30 months in most states), then meet the state's experience and ethics requirements to be licensed."
+    }
+   ],
+   "costs": [["Application and evaluation", "≈ USD 200–400"], ["Exam fee per section", "≈ USD 250–350"], ["International testing surcharge", "Extra for testing outside the US"], ["Licensing", "Set by the state board"]],
+   "careers": ["US GAAP accountant", "Auditor (US engagements)", "US tax associate", "SOX and internal controls", "Financial reporting"],
+   "employers": ["Big Four firms (US practices)", "Mid-size accounting firms serving US clients", "Global capability centres", "Firms in the USA"],
+   "pairsWith": ["B.Com + M.Com", "BAF", "BMS + MBA"],
+   "goodToKnow": [
+    "The exam moved to a Core + Discipline model in 2024 (CPA Evolution).",
+    "Each state board has its own rules; pick your state carefully based on your education credits.",
+    "A CPA licence is needed to sign US audit reports, but many roles in India only need the exams passed."
+   ],
+   "faqs": [
+    { "q": "Can I do US CPA after B.Com?", "a": "You can start, but a three-year B.Com alone usually falls short of the credits most states need. Many students add an M.Com, MBA or CA/CMA to reach the requirement." },
+    { "q": "Can I take the CPA exam in India?", "a": "Yes, the exam is offered at Prometric centres in India." }
+   ],
+   "links": [{ "label": "AICPA: CPA Exam", "url": "https://www.aicpa-cima.com/resources/landing/cpa-exam" }, { "label": "NASBA: international candidates", "url": "https://nasba.org/international/" }]
+  },
+  {
+   "slug": "frm",
+   "name": "FRM",
+   "fullName": "Financial Risk Manager",
+   "body": "Global Association of Risk Professionals (GARP)",
+   "bodyShort": "GARP",
+   "scope": "Global",
+   "tags": ["graduation", "global"],
+   "startAfter": "Any time (no entry requirement to sit)",
+   "duration": "About 1–2 years for both parts",
+   "durationNote": "Certification also needs two years of full-time relevant work experience, within ten years of passing Part II.",
+   "levels": "Part I → Part II",
+   "exams": "2 parts",
+   "examMonths": "Part I: May, Nov · Part II: May, Aug, Nov",
+   "fees": "USD 400 enrolment + 600–800 per part",
+   "bestFor": "Market, credit and operational risk roles in banks",
+   "oneLiner": "The global certification for financial risk: market, credit, operational and liquidity risk.",
+   "about": "The FRM is awarded by GARP to candidates who pass two exams and show relevant work experience. It is valued by banks, regulators, consulting firms and asset managers for risk management roles. Both parts are computer-based and can be taken at test centres in India.",
+   "whoFor": "Students strong in maths and statistics who are interested in banking and risk. Often taken by B.Com, BMS, B.Sc Economics, B.Tech and MBA students.",
+   "months": { "Part I": [5, 11], "Part II": [5, 8, 11] },
+   "entry": [
+    { "route": "To sit the exams", "text": "There is no degree or experience requirement to register for Part I." },
+    { "route": "To be certified", "text": "Pass both parts (Part II within four years of Part I) and show two years of full-time work experience in a risk-related field." }
+   ],
+   "stages": [
+    {
+     "name": "FRM Part I",
+     "when": "Any time",
+     "papers": ["Foundations of Risk Management (20%)", "Quantitative Analysis (20%)", "Financial Markets and Products (30%)", "Valuation and Risk Models (30%)"],
+     "format": "100 multiple-choice questions in 4 hours",
+     "pass": "Set by GARP after each window",
+     "fee": "USD 600 early / 800 standard, plus one-time USD 400 enrolment",
+     "months": "May and November"
+    },
+    {
+     "name": "FRM Part II",
+     "when": "Can be taken in the same window as Part I, but is graded only if you pass Part I",
+     "papers": ["Market Risk Measurement and Management", "Credit Risk Measurement and Management", "Operational Risk and Resilience", "Liquidity and Treasury Risk", "Risk Management and Investment Management", "Current Issues in Financial Markets"],
+     "format": "80 multiple-choice questions in 4 hours",
+     "pass": "Set by GARP after each window",
+     "fee": "USD 600 early / 800 standard",
+     "months": "May, August and November"
+    }
+   ],
+   "costs": [["Enrolment (one time)", "USD 400"], ["Each part (early)", "USD 600"], ["Each part (standard)", "USD 800"]],
+   "careers": ["Market risk analyst", "Credit risk analyst", "Operational risk manager", "Treasury and ALM", "Model validation", "Risk consulting"],
+   "employers": ["Banks", "Investment banks", "Regulators", "Consulting firms", "Asset managers", "Global capability centres"],
+   "pairsWith": ["B.Com", "BMS", "BFM", "B.Sc Economics", "B.Sc Statistics"],
+   "goodToKnow": [
+    "If you take Part I and Part II in the same window, Part II is graded only if you pass Part I.",
+    "Early registration windows close months before the exam; standard registration costs USD 200 more per part."
+   ],
+   "faqs": [
+    { "q": "FRM or CFA: which is better?", "a": "FRM is narrower and focused on risk management, and it takes less time. CFA covers investment management broadly. Pick FRM for bank risk roles and CFA for investment and research roles." },
+    { "q": "Can I do FRM during my degree?", "a": "Yes. There is no requirement to sit the exams, so you can take Part I while studying; the work experience is needed only for the certificate." }
+   ],
+   "links": [{ "label": "GARP: FRM", "url": "https://www.garp.org/frm" }, { "label": "FRM fees and payments", "url": "https://www.garp.org/frm/fees-payments" }]
+  },
+  {
+   "slug": "actuarial-science",
+   "name": "Actuarial Science",
+   "fullName": "Actuary (Institute of Actuaries of India)",
+   "body": "Institute of Actuaries of India (IAI)",
+   "bodyShort": "IAI",
+   "scope": "India",
+   "tags": ["12th", "graduation", "india"],
+   "startAfter": "Class 12 (ACET entrance)",
+   "duration": "About 5–8 years to become a Fellow",
+   "durationNote": "Most students take the later exams while working in an insurance company or consultancy.",
+   "levels": "ACET → Core Principles → Core Practices → Specialist Principles → Specialist Advanced",
+   "exams": "About 13 subjects after ACET",
+   "examMonths": "ACET: June, December · Subjects: twice a year",
+   "fees": "Small ACET fee; per-subject exam fees",
+   "bestFor": "Insurance, pensions and risk modelling",
+   "oneLiner": "Using maths, statistics and finance to price and manage risk in insurance and pensions.",
+   "about": "Actuaries measure financial risk: they set insurance premiums, value pension funds and model uncertain future events. In India the profession is regulated by the Institute of Actuaries of India, whose syllabus is aligned with the UK's Institute and Faculty of Actuaries. Entry starts with the Actuarial Common Entrance Test (ACET).",
+   "whoFor": "Students who are strong in mathematics and statistics. Commerce students with Maths in Class 12 can apply; so can science students.",
+   "months": { "ACET": [6, 12] },
+   "entry": [
+    { "route": "After Class 12", "text": "Pass ACET (you can take it once you have passed or are appearing for Class 12), then register as a student member of IAI." },
+    { "route": "Graduates", "text": "Graduates and postgraduates in subjects such as statistics, mathematics or economics also enter through ACET and may get exemptions from some subjects based on their marks." }
+   ],
+   "stages": [
+    {
+     "name": "ACET (entrance test)",
+     "when": "During or after Class 12",
+     "papers": ["Mathematics", "Statistics", "Data Interpretation", "English", "Logical Reasoning"],
+     "format": "70 multiple-choice questions in 3 hours, computer-based",
+     "pass": "Set by IAI for each session",
+     "months": "June and December"
+    },
+    {
+     "name": "Core Principles",
+     "when": "After becoming a student member",
+     "papers": ["CS1 Actuarial Statistics", "CS2 Risk Modelling and Survival Analysis", "CM1 Actuarial Mathematics", "CM2 Financial Engineering and Loss Reserving", "CB1 Business Finance", "CB2 Business Economics", "CB3 Business Management"],
+     "format": "Written and computer-based papers"
+    },
+    {
+     "name": "Core Practices",
+     "when": "Alongside or after Core Principles",
+     "papers": ["CP1 Actuarial Practice", "CP2 Modelling Practice", "CP3 Communications Practice"]
+    },
+    {
+     "name": "Specialist Principles and Specialist Advanced",
+     "when": "Final stage",
+     "text": "Choose two Specialist Principles subjects (for example Life Insurance, Health and Care, Pensions, General Insurance, Enterprise Risk Management or Investment and Finance) and one Specialist Advanced subject. Together with work experience and professionalism courses, these lead to Fellowship (FIAI)."
+    }
+   ],
+   "costs": [["ACET", "Small registration fee"], ["IAI membership", "Annual student subscription"], ["Each subject exam", "Separate fee per paper"]],
+   "careers": ["Actuarial analyst", "Pricing actuary", "Reserving actuary", "Pensions consultant", "Risk analyst", "Appointed actuary (senior)"],
+   "employers": ["Life, general and health insurers", "Reinsurers", "Actuarial consultancies", "Global capability centres of insurers", "Regulators (IRDAI)"],
+   "pairsWith": ["B.Sc Statistics", "B.Sc Mathematics", "B.Sc Economics", "B.Com with Maths", "BMS"],
+   "goodToKnow": [
+    "You need Mathematics in Class 12 in practice: the exams are heavily mathematical.",
+    "Employers often sponsor exam fees and give study leave once you join as an actuarial analyst.",
+    "Becoming a Fellow takes years, but students who clear a few papers early find entry-level jobs quickly."
+   ],
+   "faqs": [
+    { "q": "Can a commerce student become an actuary?", "a": "Yes, if you took Mathematics in Class 12 and are comfortable with statistics. ACET tests maths, statistics, data interpretation, English and reasoning." },
+    { "q": "When is ACET held?", "a": "Twice a year, usually in June and December. Check the Institute of Actuaries of India website for the next session's registration dates." }
+   ],
+   "links": [{ "label": "Institute of Actuaries of India", "url": "https://www.actuariesindia.org/" }]
+  },
+  {
+   "slug": "cfp",
+   "name": "CFP",
+   "fullName": "Certified Financial Planner",
+   "body": "FPSB India (Financial Planning Standards Board India)",
+   "bodyShort": "FPSB India",
+   "scope": "Global",
+   "tags": ["12th", "graduation", "global"],
+   "startAfter": "Class 12 (age 18+)",
+   "duration": "About 1–1.5 years for the exams",
+   "durationNote": "Certification also needs relevant work experience, so many candidates finish the exams during graduation and certify after a few years of work.",
+   "levels": "Education modules → module exams → certification exam → experience",
+   "exams": "Modular exams + final exam",
+   "examMonths": "Booked through the year",
+   "fees": "About ₹70,000–₹1.2 lakh in FPSB fees",
+   "bestFor": "Personal finance, wealth management and financial advice",
+   "oneLiner": "Personal financial planning: investments, insurance, retirement, tax and estate planning for individuals and families.",
+   "about": "The CFP certification is awarded in India by FPSB India, part of the global Financial Planning Standards Board network. It trains you to build complete financial plans for clients, covering investments, insurance, retirement, tax and estate planning, with a strong focus on ethics.",
+   "whoFor": "Students who enjoy working with people and want a career advising individuals and families on money.",
+   "months": {},
+   "entry": [
+    { "route": "Regular pathway", "text": "Open to anyone aged 18 or over who has passed Class 12. Study the education modules through an approved provider and pass the module exams and the final certification exam." },
+    { "route": "Challenge pathway", "text": "Qualified professionals such as CAs, CFA charterholders, CSs and CMAs can take a single integrated exam instead of the modules." }
+   ],
+   "stages": [
+    {
+     "name": "Education and module exams",
+     "when": "After Class 12",
+     "papers": ["Financial planning process and ethics", "Risk analysis and insurance planning", "Investment planning", "Retirement planning and employee benefits", "Tax and estate planning"],
+     "format": "Computer-based exams booked through the year"
+    },
+    {
+     "name": "Certification exam",
+     "when": "After the module exams",
+     "text": "An integrated, case-based exam covering every module."
+    },
+    {
+     "name": "Experience and ethics",
+     "when": "After the exams",
+     "text": "Complete the relevant work experience required by FPSB India and agree to its code of ethics to use the CFP marks."
+    }
+   ],
+   "costs": [["FPSB fees (regular pathway)", "≈ ₹70,000–₹1.2 lakh"], ["Education provider", "Extra, varies by provider and mode"]],
+   "careers": ["Financial planner", "Wealth manager", "Relationship manager (private banking)", "Insurance and investment advisor", "Mutual fund research"],
+   "employers": ["Banks and private banks", "Wealth management firms", "Mutual fund distributors", "Insurance companies", "Independent advisory practice"],
+   "pairsWith": ["B.Com", "BMS", "BFM", "BBA"],
+   "goodToKnow": [
+    "Fees vary a lot between education providers, so compare what is included before you enrol.",
+    "Financial advice in India is regulated by SEBI; check SEBI's rules if you plan to set up your own advisory."
+   ],
+   "faqs": [
+    { "q": "Can I do CFP after 12th?", "a": "Yes. The regular pathway is open to anyone aged 18 or above who has passed Class 12." }
+   ],
+   "links": [{ "label": "FPSB India", "url": "https://india.fpsb.org/" }]
+  },
+  {
+   "slug": "cima",
+   "name": "CIMA",
+   "fullName": "Chartered Institute of Management Accountants (CGMA)",
+   "body": "CIMA, part of AICPA & CIMA (UK/USA)",
+   "bodyShort": "AICPA & CIMA",
+   "scope": "Global",
+   "tags": ["12th", "graduation", "global"],
+   "startAfter": "Class 12 (Certificate level) or graduation",
+   "duration": "About 2.5–3.5 years",
+   "durationNote": "The CGMA designation also needs three years of relevant work experience.",
+   "levels": "Certificate → Operational → Management → Strategic",
+   "exams": "9 objective tests + 3 case studies (plus Certificate level if needed)",
+   "examMonths": "Objective tests: on demand · Case studies: Feb, May, Aug, Nov",
+   "fees": "Paid in GBP per exam, plus annual subscription",
+   "bestFor": "Management accounting and business finance roles globally",
+   "oneLiner": "A global management accounting qualification for business partnering, strategy and performance.",
+   "about": "CIMA's CGMA Professional Qualification focuses on management accounting: planning, performance, risk and strategy, rather than audit. It is recognised by multinational companies worldwide. Each of the three professional levels ends with a case study exam that tests how you would act as a finance professional in a business scenario.",
+   "whoFor": "Students who want a finance career inside businesses (finance business partner, FP&A, strategy) rather than in audit or tax practice.",
+   "months": { "Case studies": [2, 5, 8, 11] },
+   "entry": [
+    { "route": "After Class 12", "text": "Start with the CIMA Certificate in Business Accounting (four papers) and then move to the Professional Qualification." },
+    { "route": "Graduates and professionals", "text": "Relevant degrees and qualifications give exemptions. CA and CMA (India) members can get large exemptions; check CIMA's exemption calculator for your case." }
+   ],
+   "stages": [
+    {
+     "name": "Certificate in Business Accounting",
+     "when": "If you have no relevant degree",
+     "papers": ["BA1 Fundamentals of Business Economics", "BA2 Fundamentals of Management Accounting", "BA3 Fundamentals of Financial Accounting", "BA4 Fundamentals of Ethics, Corporate Governance and Business Law"],
+     "format": "Computer-based objective tests, on demand"
+    },
+    {
+     "name": "Operational level",
+     "when": "After the Certificate or exemptions",
+     "papers": ["E1 Managing Finance in a Digital World", "P1 Management Accounting", "F1 Financial Reporting", "Operational Case Study"],
+     "format": "Three objective tests (on demand) and one case study exam"
+    },
+    {
+     "name": "Management level",
+     "when": "After Operational",
+     "papers": ["E2 Managing Performance", "P2 Advanced Management Accounting", "F2 Advanced Financial Reporting", "Management Case Study"],
+     "format": "Three objective tests (on demand) and one case study exam"
+    },
+    {
+     "name": "Strategic level",
+     "when": "After Management",
+     "papers": ["E3 Strategic Management", "P3 Risk Management", "F3 Financial Strategy", "Strategic Case Study"],
+     "format": "Three objective tests (on demand) and one case study exam"
+    },
+    {
+     "name": "CGMA designation",
+     "when": "After the Strategic level",
+     "text": "Complete three years of relevant work experience to use the CGMA designation."
+    }
+   ],
+   "costs": [["Registration and annual subscription", "In GBP"], ["Objective tests", "Fee per exam"], ["Case study exams", "Fee per exam (higher)"], ["Exemptions", "Charged per exempted exam"]],
+   "careers": ["Management accountant", "Finance business partner", "FP&A manager", "Commercial finance", "Strategy and performance analyst"],
+   "employers": ["Multinational companies", "Global capability centres", "Consulting firms", "Companies in the UK, Middle East and Asia"],
+   "pairsWith": ["B.Com", "BMS", "BBA", "BAF"],
+   "goodToKnow": [
+    "Case study exams run four times a year; objective tests can be booked on demand at Pearson VUE centres or online.",
+    "CIMA's syllabus was updated for case study exams from May 2026."
+   ],
+   "faqs": [
+    { "q": "CIMA or ACCA?", "a": "ACCA covers audit and financial reporting as well as management accounting, which suits accounting firms. CIMA focuses on management accounting and strategy inside businesses." }
+   ],
+   "links": [{ "label": "CIMA CGMA Professional Qualification", "url": "https://www.aicpa-cima.com/resources/landing/professional-qualification" }, { "label": "CGMA qualification in India", "url": "https://www.aicpa-cima.com/resources/landing/cgma-qualification-cima-india" }]
+  }
+ ]
+}
