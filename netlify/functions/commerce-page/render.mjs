@@ -431,7 +431,6 @@ ${/noindex/.test(robots) ? '' : `<link rel="canonical" href="${canonical}">`}
 <style>${CSS}</style>
 </head>
 <body>
-<script>try{var p=localStorage.getItem("cs_sidebar_pref");if(p==="true"||p===null)document.body.classList.add("sidebar-visible")}catch(e){}</script>
 <main>
 ${crumbs ? `<nav class="crumb" aria-label="Breadcrumb">${crumbs.map(([n, p], i) => (i < crumbs.length - 1 ? `<a href="${p}">${esc(n)}</a> › ` : esc(n))).join('')}</nav>` : ''}
 ${nav}
