@@ -596,8 +596,8 @@
   <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
-  <script src="firebase_config.js?v=2"></script>
-  <script src="shared_auth.js?v=2"></script>
+  <script src="firebase_config.js?v=3"></script>
+  <script src="shared_auth.js?v=3"></script>
   <script>
     'use strict';
 
@@ -605,8 +605,7 @@
     (function () {
       initTheme();
       if (isLoggedIn()) {
-        var redirect = new URLSearchParams(window.location.search).get('redirect');
-        window.location.href = redirect || AUTH_CONFIG.HOME_PAGE;
+        window.location.href = backPath() || csHomeFor(getSession());
       }
     })();
 
@@ -738,11 +737,16 @@
     }
 
     // Where to go after sign-in: the sign-up journey (onboarding) until it is done, then the page they came from
+    // or, with no such page, the home page of the stream they chose (engineering or commerce)
     function nextPage(user) {
+      var back = backPath();
+      if (user && !user.onboardedAt) return '/onboarding' + (back ? '?redirect=' + encodeURIComponent(back) : '');
+      return back || csHomeFor(user);
+    }
+    // ?redirect= as a same-site path, or '' when missing or just the common home page
+    function backPath() {
       var r = new URLSearchParams(window.location.search).get('redirect') || '';
-      var back = /^\/(?![\/\\])/.test(r) ? r : AUTH_CONFIG.HOME_PAGE; // same-site paths only
-      if (user && !user.onboardedAt) return '/onboarding?redirect=' + encodeURIComponent(back);
-      return back;
+      return /^\/(?![\/\\])/.test(r) && r !== '/' ? r : '';
     }
 
     // Reset Password - Request Reset

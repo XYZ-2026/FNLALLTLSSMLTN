@@ -285,7 +285,7 @@ async function handleRegister(e) {
    ══════════════════════════════════════════════════════════════ */
 async function loadJosaaData() {
   try {
-    const res = await fetch('josaa.json');
+    const res = await fetch('/josaa.json');
     const json = await res.json();
     josaaData = json['JOSAA DATA'] || [];
     console.log(`✅ JOSAA data loaded: ${josaaData.length} records`);

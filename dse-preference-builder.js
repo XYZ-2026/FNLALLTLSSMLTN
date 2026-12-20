@@ -241,8 +241,8 @@ async function loadData() {
     loader.innerHTML = '<div class="pb-spinner"></div><span>Loading DSE cutoff data...</span>';
     
     const [res1, res2] = await Promise.all([
-      fetch('DSE 2026/DSE_CAP_1_2026_cutoffs.json'),
-      fetch('college-data.json')
+      fetch('/DSE 2026/DSE_CAP_1_2026_cutoffs.json'),
+      fetch('/college-data.json')
     ]);
     const j1 = await res1.json();
     const j2 = await res2.json();

@@ -53,7 +53,7 @@
     "JOSAA/JOSAA_CUTOFF_CONSOLIDATED_2026.json",
   ]
 
-# Entrance exam pages (/exams, /exams/<slug>, /exams/prep, /api/exams), filled from the
+# Entrance exam pages (/engineering/exams, /engineering/exams/<slug>, /engineering/exams/prep, /api/exams), filled from the
 # exams Google Sheet. These CSVs are the fallback when the sheet is not set or unreachable.
 [functions."exams-page"]
   included_files = ["data/exams/*.csv"]
@@ -235,37 +235,42 @@
     Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
 
 [[headers]]
-  for = "/colleges/*"
+  for = "/engineering/"
   [headers.values]
     Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
 
 [[headers]]
-  for = "/josaa-cutoff/*"
+  for = "/engineering/colleges/*"
   [headers.values]
     Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
 
 [[headers]]
-  for = "/comedk-cutoff/*"
+  for = "/engineering/josaa-cutoff/*"
   [headers.values]
     Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
 
 [[headers]]
-  for = "/mht-cet-cutoff/*"
+  for = "/engineering/comedk-cutoff/*"
   [headers.values]
     Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
 
 [[headers]]
-  for = "/mht-cet-colleges/*"
+  for = "/engineering/mht-cet-cutoff/*"
   [headers.values]
     Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
 
 [[headers]]
-  for = "/dse-cutoff/*"
+  for = "/engineering/mht-cet-colleges/*"
   [headers.values]
     Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
 
 [[headers]]
-  for = "/compare/*"
+  for = "/engineering/dse-cutoff/*"
+  [headers.values]
+    Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/engineering/compare/*"
   [headers.values]
     Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
 
@@ -275,7 +280,7 @@
     Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
 
 [[headers]]
-  for = "/counselling-2027/*"
+  for = "/engineering/counselling-2027/*"
   [headers.values]
     Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000, stale-while-revalidate=86400"
 

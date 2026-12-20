@@ -106,7 +106,7 @@ function closeMobNav() {
    ══════════════════════════════════════════════════════════════ */
 async function loadJosaaData() {
   try {
-    const res = await fetch('josaa.json');
+    const res = await fetch('/josaa.json');
     const json = await res.json();
     josaaData = json['JOSAA DATA'] || [];
     console.log(`✅ JOSAA data loaded: ${josaaData.length} records`);
@@ -183,7 +183,7 @@ function matchesBranchGroup(branchName, group) {
    INSTITUTE TYPE DETECTION
    ══════════════════════════════════════════════════════════════ */
 let clgsMap = {};
-fetch('JOSAA/clgs.json').then(r => r.json()).then(data => {
+fetch('/JOSAA/clgs.json').then(r => r.json()).then(data => {
   clgsMap = {};
   for (const type in data) {
     data[type].forEach(n => { clgsMap[n.trim().toLowerCase()] = type; });

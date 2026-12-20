@@ -25,7 +25,7 @@ const CATS = {
 const FIXED_ASPIRATIONAL = [];
 
 let clgsMap = {};
-fetch('JOSAA/clgs.json').then(r => r.json()).then(data => {
+fetch('/JOSAA/clgs.json').then(r => r.json()).then(data => {
   clgsMap = {};
   for (const type in data) {
     data[type].forEach(n => { clgsMap[n.trim().toLowerCase()] = type; });
@@ -244,7 +244,7 @@ async function loadData(year = selectedYear) {
     loader.style.display = 'flex';
     loader.innerHTML = '<div class="pb-spinner"></div><span>Loading JOSAA cutoff data (~5MB)...</span>';
     const is26 = year === '2026';
-    const file = is26 ? 'JOSAA/JOSAA_CUTOFF_CONSOLIDATED_2026.json' : 'JOSAA/JOSAA_CUTOFF_CONSOLIDATED.json';
+    const file = is26 ? '/JOSAA/JOSAA_CUTOFF_CONSOLIDATED_2026.json' : '/JOSAA/JOSAA_CUTOFF_CONSOLIDATED.json';
     const key = is26 ? 'JOSAA_CUTOFF_CONSOLIDATED_2026' : 'JOSAA_CUTOFF_CONSOLIDATED';
     const res = await fetch(file);
     if (!res.ok) throw new Error('Failed to load JOSAA data');

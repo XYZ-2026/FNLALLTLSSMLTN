@@ -175,7 +175,11 @@
   function safeHref(u) {
     u = String(u || '').trim();
     if (/^https?:\/\//i.test(u)) return u;
-    if (/^\/?[a-z0-9_\-./]+\.html([#?][^\s]*)?$/i.test(u)) return '/' + u.replace(/^\/+/, '').replace(/\.html(?=$|[#?])/i, '').replace(/^index(?=$|[#?])/i, '').replace(/^Branch(?=$|[#?])/, 'branch');
+    if (/^\/?[a-z0-9_\-./]+\.html([#?][^\s]*)?$/i.test(u)) {
+      // the counsellor names pages as cet_marks.html; they live under /engineering, apart from the shared ones
+      var p = u.replace(/^\/+/, '').replace(/^engineering\//i, '').replace(/\.html(?=$|[#?])/i, '').replace(/^index(?=$|[#?])/i, '').replace(/^Branch(?=$|[#?])/, 'branch');
+      return (/^(auth|about|methodology|privacy|terms|tools|onboarding)(?=$|[#?])/i.test(p) ? '/' : '/engineering/') + p;
+    }
     return null;
   }
   function inline(s) {
@@ -581,7 +585,7 @@
 
   function signinCard() {
     var c = el('div', 'csai-card');
-    var back = location.pathname.replace(/^\//, '') + location.search;
+    var back = location.pathname + location.search;
     c.innerHTML = '<div class="csai-ci">' + ICON.lock + '</div><div class="csai-card-t">Sign in to keep chatting</div>' +
       '<div class="csai-card-d">You\'ve used your ' + GUEST_LIMIT + ' free answers. Sign in (it\'s free) for unlimited cutoff, college and rank answers.</div>' +
       '<a class="csai-cta" href="/auth?redirect=' + encodeURIComponent(back || '/') + '">Sign in / Create free account</a>';
@@ -595,7 +599,7 @@
       '<a class="csai-cta gold" href="' + esc(h) + '" target="_blank" rel="noopener">Purchase Counselling →</a>' +
       (authState().signedIn
         ? (typeof window.openClaimPremiumModal === 'function' ? '<button type="button" class="csai-cta ghost" data-act="claim">Already purchased? Link your purchase</button>' : '')
-        : '<a class="csai-cta ghost" href="/auth?redirect=' + encodeURIComponent(location.pathname.replace(/^\//, '')) + '">Already purchased? Sign in</a>');
+        : '<a class="csai-cta ghost" href="/auth?redirect=' + encodeURIComponent(location.pathname) + '">Already purchased? Sign in</a>');
     var claim = c.querySelector('[data-act="claim"]');
     if (claim) claim.addEventListener('click', function () { toggle(false); window.openClaimPremiumModal(); });
     return c;
@@ -618,7 +622,7 @@
     if (a.signedIn) { quotaEl.hidden = true; return; }
     var left = Math.max(0, GUEST_LIMIT - guestCount());
     quotaEl.hidden = false;
-    var back = encodeURIComponent(location.pathname.replace(/^\//, '') || '/');
+    var back = encodeURIComponent(location.pathname);
     quotaEl.innerHTML = '<span>' + (left ? left + ' free answer' + (left === 1 ? '' : 's') + ' left' : 'Free answers used') + '</span><a href="/auth?redirect=' + back + '">Sign in for unlimited →</a>';
   }
 

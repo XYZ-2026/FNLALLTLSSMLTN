@@ -184,8 +184,8 @@ async function loadData() {
     loader.innerHTML = '<div class="pb-spinner"></div><span>Loading COMEDK Round 1 cutoff data...</span>';
     
     const [res1, res2] = await Promise.all([
-      fetch('COMEDK/COMEDK_GM_CUTOFF.json'),
-      fetch('COMEDK/COMEDK_KKR_CUTOFF.json')
+      fetch('/COMEDK/COMEDK_GM_CUTOFF.json'),
+      fetch('/COMEDK/COMEDK_KKR_CUTOFF.json')
     ]);
     const j1 = await res1.json();
     const j2 = await res2.json();

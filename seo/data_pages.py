@@ -70,7 +70,8 @@ def build(ctx, dry=False):
         return c
 
     def emit(folder, slug, title, desc, og, trail, inner, src, index=True, prio=0):
-        path = f'/{folder}/' + (slug or '')
+        path = f'/engineering/{folder}/' + (slug or '')
+        folder = f'engineering/{folder}'
         f = f'{folder}/{slug or "index"}.html'
         if len(desc) > 160: desc = desc[:157].rsplit(' ', 1)[0].rstrip(',;:') + '...'
         body = '\n'.join(inner) + METHOD.format(src=src)
@@ -88,6 +89,7 @@ def build(ctx, dry=False):
     link = lambda href, text: f'<a href="{href}">{esc(text)}</a>'
     ul = lambda items: '<ul class="seo-links">' + ''.join(f'<li>{i}</li>' for i in items) + '</ul>'
     home = ('Home', BASE + '/')
+    eng = ('Engineering', BASE + '/engineering/')
     NOTE = f'There are no {NEXT} cutoffs yet. These are {DATA} cutoffs, the latest published, for students applying in {NEXT}.'
     rank = lambda v: num(int(v)) if str(v).isdigit() else (clean(v) or '–')
     raw = lambda v: clean(v).replace(',', '')
@@ -116,7 +118,7 @@ def build(ctx, dry=False):
     dslug, dused = {}, {b[0] for b in BR_DEFS}
     for c in dtop[:DSE_PAGES]:
         if sum(len(st) for _, st in dse[c].values()) >= 6: dslug[c] = unique(g.slugify(dinfo[c]['name']), dused, dinfo[c]['code'])
-    dlink = lambda c: link(f'/dse-cutoff/{dslug[c]}', dinfo[c]['name']) if c in dslug else dinfo[c]['name']  # plain text: table() escapes it
+    dlink = lambda c: link(f'/engineering/dse-cutoff/{dslug[c]}', dinfo[c]['name']) if c in dslug else dinfo[c]['name']  # plain text: table() escapes it
     dli = lambda c: dlink(c) if c in dslug else esc(dinfo[c]['name'])  # for lists, which do not escape
 
     # College vs college: the names students search for, and pairs of colleges with similar cutoffs
@@ -160,7 +162,7 @@ def build(ctx, dry=False):
     region_of = lambda code: REGION.get(code.lstrip('0')[1] if len(code.lstrip('0')) == 5 else code.lstrip('0')[0], 'Other')
     order = {c: i for i, c in enumerate(g.top)}
     n_ranked = sum(1 for c in g.top if open_rows(c) and any(g.open_val(e) for _, e in open_rows(c)))
-    hub_trail = [home, ('Colleges', BASE + '/colleges/')]
+    hub_trail = [home, eng, ('Colleges', BASE + '/engineering/colleges/')]
     import csv, json
     tier = {}
     for r in csv.DictReader(open('mhtcet_colleges_with_codes.csv', encoding='utf8')):
@@ -177,7 +179,7 @@ def build(ctx, dry=False):
     for code in g.top:
         nm, facts = g.name_of(code), g.inst[code]
         es = open_rows(code)
-        trail = hub_trail + [(nm, f'{BASE}/colleges/{g.slug_of[code]}')]
+        trail = hub_trail + [(nm, f'{BASE}/engineering/colleges/{g.slug_of[code]}')]
         inner = [f'<h1>{esc(nm)}: MHT-CET Cutoff {DATA} for {NEXT} Admission</h1>']
         if es and g.open_val(es[0][1]):
             b0, v0 = es[0][1], g.open_val(es[0][1])
@@ -224,7 +226,7 @@ def build(ctx, dry=False):
         if code in dse:
             dr = sorted(((b, s['GOPEN']) for b, s in dse[code].values() if 'GOPEN' in s), key=lambda x: -max(v[0] for v in x[1].values()))
             if dr: inner += ['<h2 id="dse">Direct Second Year (DSE) cutoff</h2>', table(f'{nm}: DSE CAP {DATA}, open category (percentile, merit rank in brackets)', ['Branch', 'Round 1', 'Round 2'], [[b] + [(f'{pct(v[r][0])} ({num(v[r][1])})' if r in v else '–') for r in (1, 2)] for b, v in dr])]
-            if code in dslug: inner.append(f'<p>Every category and round: {link("/dse-cutoff/" + dslug[code], f"DSE cutoff {DATA} for {nm}")}.</p>')
+            if code in dslug: inner.append(f'<p>Every category and round: {link("/engineering/dse-cutoff/" + dslug[code], f"DSE cutoff {DATA} for {nm}")}.</p>')
         if code in g.seats:
             inner += [f'<h2 id="courses">Courses offered and seats, {DATA}</h2><p>{esc(nm)} admits B.E./B.Tech students in {len(g.seats[code])} branches through CAP, with a sanctioned intake of {num(seat_total(code, 1))}: {num(seat_total(code, 2))} CAP seats, {num(seat_total(code, 3))} All India seats and {num(seat_total(code, 4))} TFWS seats.</p>', table(f'{nm}: seat matrix, MHT-CET {DATA}', ['Branch', 'Sanctioned intake', 'CAP seats', 'All India seats', 'TFWS seats'], sorted(g.seats[code].values()))]
         i = order[code]
@@ -232,9 +234,9 @@ def build(ctx, dry=False):
             f'<p>First-year B.E./B.Tech seats at {esc(nm)} are filled through the MHT-CET Centralised Admission Process (CAP) run by the State CET Cell'
             + (', with All India seats on JEE Main percentile' if code in g.ai else '') + (', and second-year seats for diploma holders through DSE CAP' if code in dse else '') + '.</p>'
             '<p><strong>Eligibility (as in the 2026 rules; confirm in the 2027 brochure):</strong> Class 12 (HSC) with Physics and Mathematics, plus Chemistry, Biotechnology, Biology or a technical vocational subject; at least 45% in these subjects (40% for reserved-category and PwD candidates from Maharashtra); and a non-zero score in MHT-CET (PCM) or JEE Main.</p>'
-            f'<ol><li>Register for CAP and complete document verification. See the {link("/document_checklist", "document checklist")}.</li><li>Check the provisional and final merit lists.</li>'
+            f'<ol><li>Register for CAP and complete document verification. See the {link("/engineering/document_checklist", "document checklist")}.</li><li>Check the provisional and final merit lists.</li>'
             f'<li>Fill the option form with this college’s choice codes (listed in the category-wise table above), best choice first.</li><li>Accept the allotted seat and report to the college with original documents.</li></ol>'
-            f'<p>Dates and steps: {link("/counselling-2027/mht-cet", f"MHT-CET counselling {NEXT} guide")}.</p>')
+            f'<p>Dates and steps: {link("/engineering/counselling-2027/mht-cet", f"MHT-CET counselling {NEXT} guide")}.</p>')
         aided = bool(re.match(r'Government|University', facts['status'])) or ('Aided' in facts['status'] and 'Un-Aided' not in facts['status'])
         inner.append(f'<h2 id="fees">{esc(SHORT.get(code, nm))} fees</h2>'
             f'<p>{esc(nm)} is a {esc(facts["status"])} institute. ' + ('Fees at government, university and grant-in-aid institutes are usually much lower than at unaided private colleges. ' if aided else 'Tuition fees at unaided colleges are approved each year by the Fee Regulating Authority (FRA), Maharashtra. ')
@@ -252,9 +254,9 @@ def build(ctx, dry=False):
         inner.append('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>')
         inner.append('<div id="review"></div>' + reviews.mhtcet(g, code, nm, region_of(code), i + 1, max(n_ranked, i + 1), code in dse, link))
         near = [c for c in g.top[max(0, i - 4):i + 5] if c != code]
-        if code in compares_of: inner.append('<h2>Compare with similar colleges</h2>' + ul(link(f'/compare/{cslug(a, b)}', f'{SHORT[a]} vs {SHORT[b]}') for a, b in compares_of[code]))
+        if code in compares_of: inner.append('<h2>Compare with similar colleges</h2>' + ul(link(f'/engineering/compare/{cslug(a, b)}', f'{SHORT[a]} vs {SHORT[b]}') for a, b in compares_of[code]))
         inner += ['<h2>Colleges with similar cutoffs</h2>' + ul(g.college_link(c) for c in near),
-                  '<h2>Next steps</h2>' + ul([link('/mht_cet_college_predictor', f'MHT-CET {NEXT} college predictor'), link('/mht-cet-cutoff/', f'MHT-CET cutoffs by branch and region'), link('/counselling-2027/mht-cet', f'MHT-CET counselling {NEXT} guide'), link('/compare_colleges', 'Compare two colleges')]
+                  '<h2>Next steps</h2>' + ul([link('/engineering/mht_cet_college_predictor', f'MHT-CET {NEXT} college predictor'), link('/engineering/mht-cet-cutoff/', f'MHT-CET cutoffs by branch and region'), link('/engineering/counselling-2027/mht-cet', f'MHT-CET counselling {NEXT} guide'), link('/engineering/compare_colleges', 'Compare two colleges')]
                   + ([f'<a href="{esc(g.site[code])}" rel="noopener" target="_blank">Official website</a>'] if code in g.site else []))]
         n_rows = len(es)
         ttl = next((t for t in (f'{SHORT[code]} Cutoff {DATA}: Branch-wise MHT-CET, Seats & Placements', f'{SHORT[code]} Cutoff {DATA}: MHT-CET, Seats & Placements', f'{SHORT[code]} MHT-CET Cutoff {DATA} (for {NEXT})') if len(t) <= 65 and t not in titles), None) if code in SHORT else None
@@ -269,7 +271,7 @@ def build(ctx, dry=False):
 
     # ═════════ MHT-CET: by branch, region and percentile ═════════
     BR = BR_DEFS
-    ct = [home, ('MHT-CET cutoff', BASE + '/mht-cet-cutoff/')]
+    ct = [home, eng, ('MHT-CET cutoff', BASE + '/engineering/mht-cet-cutoff/')]
     SRC2 = f'Source: State CET Cell MHT-CET CAP {DATA} cutoff lists, Stage I.'
     blist = []
     for slug, label, rx in BR:
@@ -285,7 +287,7 @@ def build(ctx, dry=False):
         inner = [f'<h1>{esc(label)} Cutoff: MHT-CET {NEXT}</h1>', f'<p>The highest open-category cutoff in CAP {DATA} was {pct(t[0])} percentile at {esc(t[2])}. Half of the {len(rows)} listed choices closed at or above {pct(z[0])} at their highest round. {NOTE}</p>',
                  table(f'{label}: MHT-CET CAP {DATA} open-category closing percentile, all colleges', ['College', 'Branch', 'Seat type', 'Round 1', 'Round 2', 'Round 3', 'Round 4'], [r[1] for r in rows]),
                  '<p>For OBC, SC, ST, SEBC, EWS, NT and ladies cutoffs, open the college.</p>']
-        p = emit('mht-cet-cutoff', slug, f'{label} Cutoff MHT-CET {DATA} (for {NEXT})', f'{label} cutoff for MHT-CET {NEXT}: CAP {DATA} closing percentiles at {len(rows)} college choices in Maharashtra, Rounds 1 to 4.', 'mht-cet', ct + [(label, f'{BASE}/mht-cet-cutoff/{slug}')], inner, SRC2)
+        p = emit('mht-cet-cutoff', slug, f'{label} Cutoff MHT-CET {DATA} (for {NEXT})', f'{label} cutoff for MHT-CET {NEXT}: CAP {DATA} closing percentiles at {len(rows)} college choices in Maharashtra, Rounds 1 to 4.', 'mht-cet', ct + [(label, f'{BASE}/engineering/mht-cet-cutoff/{slug}')], inner, SRC2)
         blist.append((p, f'{label} cutoff', len(rows)))
     rlist = []
     groups = [('Computer / IT', g.is_cs), ('E&TC', lambda b: bool(re.match(r'electronics and (tele|comm)', b, re.I))), ('Mechanical', lambda b: b.lower().startswith('mechanical')), ('Civil', lambda b: b.lower().startswith('civil'))]
@@ -299,7 +301,7 @@ def build(ctx, dry=False):
                 cells.append(pct(best) if best else '–')
             rows.append([g.college_link(c), c] + cells)
         slug = g.slugify(reg) + '-region'
-        p = emit('mht-cet-cutoff', slug, f'{reg} Engineering College Cutoffs, MHT-CET {NEXT}', f'MHT-CET {NEXT}: engineering colleges in {reg} region with CAP {DATA} Round 1 open-category cutoffs for Computer, E&TC, Mechanical and Civil.', 'mht-cet', ct + [(f'{reg} region', f'{BASE}/mht-cet-cutoff/{slug}')],
+        p = emit('mht-cet-cutoff', slug, f'{reg} Engineering College Cutoffs, MHT-CET {NEXT}', f'MHT-CET {NEXT}: engineering colleges in {reg} region with CAP {DATA} Round 1 open-category cutoffs for Computer, E&TC, Mechanical and Civil.', 'mht-cet', ct + [(f'{reg} region', f'{BASE}/engineering/mht-cet-cutoff/{slug}')],
                  [f'<h1>Engineering Colleges in {esc(reg)} Region: MHT-CET {NEXT} Cutoff</h1>', f'<p>{len(cs)} colleges, ordered by open-category cutoff. The highest Round 1 open-category percentile is shown for each branch group. {NOTE}</p>', table(f'{reg} region: CAP Round 1 {DATA} open-category percentile', ['College', 'CAP code'] + [n for n, _ in groups], rows)], SRC2)
         rlist.append((p, f'{reg} region', len(cs)))
     ranks = {float(r['Percentile']): r for r in load('MHT CET percentile vs rank.json')}
@@ -324,13 +326,13 @@ def build(ctx, dry=False):
         for lab, cats in (('OBC', ('GOBCS', 'GOBCH', 'GOBCO')), ('SEBC', ('GSEBCS', 'GSEBCH', 'GSEBCO')), ('SC', ('GSCS', 'GSCH', 'GSCO')), ('ST', ('GSTS', 'GSTH', 'GSTO')), ('EWS', ('EWS',)), ('Ladies, open', ('LOPENS', 'LOPENH', 'LOPENO'))):
             rows = options(cats, 12)
             if rows: inner.append(f'<h2>{lab}</h2>' + table(f'{lab}: closest choices at or below {p} percentile', H, rows))
-        inner.append('<p>Where a college has several seat types, one is shown: state level first, then home university, then other than home university. ' + link('/mht_cet_college_predictor', 'Use the predictor') + ' for your exact category and university.</p>')
-        path = emit('mht-cet-colleges', f'{p}-percentile', f'Colleges for {p} Percentile in MHT-CET {NEXT}', f'Which colleges can you get with {p} percentile in MHT-CET {NEXT}? Choices that closed at or below {p} in CAP {DATA}, for open, OBC, SC, ST, EWS and ladies.', 'mht-cet', [home, ('Colleges by percentile', BASE + '/mht-cet-colleges/'), (f'{p} percentile', f'{BASE}/mht-cet-colleges/{p}-percentile')], inner, SRC2)
+        inner.append('<p>Where a college has several seat types, one is shown: state level first, then home university, then other than home university. ' + link('/engineering/mht_cet_college_predictor', 'Use the predictor') + ' for your exact category and university.</p>')
+        path = emit('mht-cet-colleges', f'{p}-percentile', f'Colleges for {p} Percentile in MHT-CET {NEXT}', f'Which colleges can you get with {p} percentile in MHT-CET {NEXT}? Choices that closed at or below {p} in CAP {DATA}, for open, OBC, SC, ST, EWS and ladies.', 'mht-cet', [home, eng, ('Colleges by percentile', BASE + '/engineering/mht-cet-colleges/'), (f'{p} percentile', f'{BASE}/engineering/mht-cet-colleges/{p}-percentile')], inner, SRC2)
         plist.append((path, f'{p} percentile'))
-    emit('mht-cet-colleges', '', f'Colleges by Percentile: MHT-CET {NEXT}', f'Pick your MHT-CET percentile to see matching Maharashtra engineering colleges for {NEXT} admission, from CAP {DATA} cutoffs.', 'mht-cet', [home, ('Colleges by percentile', BASE + '/mht-cet-colleges/')],
+    emit('mht-cet-colleges', '', f'Colleges by Percentile: MHT-CET {NEXT}', f'Pick your MHT-CET percentile to see matching Maharashtra engineering colleges for {NEXT} admission, from CAP {DATA} cutoffs.', 'mht-cet', [home, eng, ('Colleges by percentile', BASE + '/engineering/mht-cet-colleges/')],
          [f'<h1>Colleges by Percentile: MHT-CET {NEXT}</h1>', f'<p>Choose the percentile nearest to yours. {NOTE}</p>', ul(link(p, f'Colleges for {l}') for p, l in plist)], SRC2)
     emit('mht-cet-cutoff', '', f'MHT-CET Cutoff {NEXT}: Branch & Region Wise', f'MHT-CET cutoffs for {NEXT} admission by branch, region and college, from CAP {DATA} Rounds 1 to 4.', 'mht-cet', ct,
-         [f'<h1>MHT-CET Cutoff {NEXT}: By Branch and Region</h1>', f'<p>{NOTE}</p>', '<h2>By branch</h2>' + ul(link(p, f'{l} ({n} choices)') for p, l, n in blist), '<h2>By region</h2>' + ul(link(p, f'{l} ({n} colleges)') for p, l, n in rlist), '<h2>More</h2>' + ul([link('/colleges/', 'All colleges'), link('/mht-cet-colleges/', 'Colleges by percentile'), link('/percentile_vs_college_predictor', 'JEE Main All India seats')])], SRC2)
+         [f'<h1>MHT-CET Cutoff {NEXT}: By Branch and Region</h1>', f'<p>{NOTE}</p>', '<h2>By branch</h2>' + ul(link(p, f'{l} ({n} choices)') for p, l, n in blist), '<h2>By region</h2>' + ul(link(p, f'{l} ({n} colleges)') for p, l, n in rlist), '<h2>More</h2>' + ul([link('/engineering/colleges/', 'All colleges'), link('/engineering/mht-cet-colleges/', 'Colleges by percentile'), link('/engineering/percentile_vs_college_predictor', 'JEE Main All India seats')])], SRC2)
 
     # ═════════ MHT-CET: college vs college ═════════
     CSRC = f'Source: State CET Cell MHT-CET CAP {DATA} cutoff lists (Stage I) and {DATA} seat matrix.'
@@ -339,7 +341,7 @@ def build(ctx, dry=False):
         if pre == 'EWS': return e['cats'].get('EWS', {}).get(1)
         return next((e['cats'][pre + x][1] for x in 'SHO' if 1 in e['cats'].get(pre + x, {})), None)
     pos_of = {c: i + 1 for i, c in enumerate(g.top)}
-    ct_ = [home, ('Compare colleges', BASE + '/compare/')]
+    ct_ = [home, eng, ('Compare colleges', BASE + '/engineering/compare/')]
     for a, b in pairs:
         A, B = SHORT[a], SHORT[b]
         na, nb = g.name_of(a), g.name_of(b)
@@ -389,14 +391,14 @@ def build(ctx, dry=False):
         if qa: inner.append('<h2>Questions students ask</h2>' + ''.join(f'<details class="seo-d"><summary>{esc(q)}</summary><p>{esc(t)}</p></details>' for q, t in qa))
         others = [x for x in compares_of[a] + compares_of[b] if x != (a, b)]
         inner += [f'<h2>Full cutoffs</h2>' + ul([g.college_link(a, f'{na}: every branch, category and round'), g.college_link(b, f'{nb}: every branch, category and round')]),
-                  '<h2>More comparisons</h2>' + ul([link(f'/compare/{cslug(x, y)}', f'{SHORT[x]} vs {SHORT[y]}') for x, y in others] + [link('/compare_colleges', 'Compare any two colleges'), link('/mht_cet_college_predictor', f'MHT-CET college predictor {NEXT}')])]
+                  '<h2>More comparisons</h2>' + ul([link(f'/engineering/compare/{cslug(x, y)}', f'{SHORT[x]} vs {SHORT[y]}') for x, y in others] + [link('/engineering/compare_colleges', 'Compare any two colleges'), link('/engineering/mht_cet_college_predictor', f'MHT-CET college predictor {NEXT}')])]
         emit('compare', cslug(a, b), f'{A} vs {B}: Cutoff {DATA}, Seats & Placements', f'{A} vs {B} for MHT-CET {NEXT}: CAP {DATA} cutoffs branch by branch, category-wise cutoffs, seats, intake and average package side by side.',
-             'mht-cet', ct_ + [(f'{A} vs {B}', f'{BASE}/compare/{cslug(a, b)}')], inner, CSRC, prio=pos_of[a] + pos_of[b])
+             'mht-cet', ct_ + [(f'{A} vs {B}', f'{BASE}/engineering/compare/{cslug(a, b)}')], inner, CSRC, prio=pos_of[a] + pos_of[b])
     by_c = {}
     for a, b in pairs: by_c.setdefault(a, []).append((a, b))
     emit('compare', '', f'Compare Engineering Colleges: MHT-CET {DATA} Cutoffs', f'College vs college comparisons for MHT-CET {NEXT}: CAP {DATA} cutoffs, seats and placements side by side for top Maharashtra engineering colleges.', 'mht-cet', ct_,
-         [f'<h1>Compare Engineering Colleges in Maharashtra</h1>', f'<p>Side-by-side CAP {DATA} cutoffs, category-wise cutoffs, seats and average packages for colleges students often choose between. {NOTE} To compare any two colleges, use the {link("/compare_colleges", "college comparison tool")}.</p>']
-         + [f'<h2>{esc(g.name_of(c))}</h2>' + ul(link(f'/compare/{cslug(x, y)}', f'{SHORT[x]} vs {SHORT[y]}') for x, y in ps) for c, ps in sorted(by_c.items(), key=lambda kv: pos_of[kv[0]])], CSRC)
+         [f'<h1>Compare Engineering Colleges in Maharashtra</h1>', f'<p>Side-by-side CAP {DATA} cutoffs, category-wise cutoffs, seats and average packages for colleges students often choose between. {NOTE} To compare any two colleges, use the {link("/engineering/compare_colleges", "college comparison tool")}.</p>']
+         + [f'<h2>{esc(g.name_of(c))}</h2>' + ul(link(f'/engineering/compare/{cslug(x, y)}', f'{SHORT[x]} vs {SHORT[y]}') for x, y in ps) for c, ps in sorted(by_c.items(), key=lambda kv: pos_of[kv[0]])], CSRC)
 
     # ═════════ DSE: one page per institute, by branch and by diploma percentage ═════════
     DSRC = f'Source: State CET Cell Direct Second Year (DSE) CAP {DATA} cutoff lists, Rounds 1 and 2, Stage I.'
@@ -410,7 +412,7 @@ def build(ctx, dry=False):
         who = {'G': 'General', 'L': 'Ladies'}.get(m.group(1), 'PwD' if m.group(1).startswith('PWD') else 'Defence')
         return f'{DCAT[m.group(2)]} · {who}'
     dcell = lambda v, r: f'{pct(v[r][0])} ({num(v[r][1])})' if r in v else '–'
-    dt = [home, ('DSE cutoff', BASE + '/dse-cutoff/')]
+    dt = [home, eng, ('DSE cutoff', BASE + '/engineering/dse-cutoff/')]
     dpos = {c: i + 1 for i, c in enumerate(dtop)}
     for c in dtop:
         if c not in dslug: continue
@@ -438,8 +440,8 @@ def build(ctx, dry=False):
         i = dpos[c] - 1
         near = [x for x in dtop[max(0, i - 4):i + 5] if x != c]
         inner += ['<h2>Colleges with similar DSE cutoffs</h2>' + ul(dli(x) for x in near),
-                  '<h2>Next steps</h2>' + ul([link('/dse_college_predictor', f'DSE college predictor {NEXT}'), link('/dse_cutoff_checker', 'DSE cutoff explorer'), link('/dse-cutoff/', 'All DSE colleges'), link('/dse_compare_colleges', 'Compare two DSE colleges'), link('/counselling-2027/dse', f'DSE counselling {NEXT} guide'), link('/document_checklist', 'Documents required for admission')])]
-        emit('dse-cutoff', dslug[c], fit(nm, [f'DSE Cutoff {DATA} (for {NEXT})', f'DSE Cutoff {DATA}']), desc, 'dse', dt + [(nm, f'{BASE}/dse-cutoff/{dslug[c]}')], inner, DSRC, prio=i)
+                  '<h2>Next steps</h2>' + ul([link('/engineering/dse_college_predictor', f'DSE college predictor {NEXT}'), link('/engineering/dse_cutoff_checker', 'DSE cutoff explorer'), link('/engineering/dse-cutoff/', 'All DSE colleges'), link('/engineering/dse_compare_colleges', 'Compare two DSE colleges'), link('/engineering/counselling-2027/dse', f'DSE counselling {NEXT} guide'), link('/engineering/document_checklist', 'Documents required for admission')])]
+        emit('dse-cutoff', dslug[c], fit(nm, [f'DSE Cutoff {DATA} (for {NEXT})', f'DSE Cutoff {DATA}']), desc, 'dse', dt + [(nm, f'{BASE}/engineering/dse-cutoff/{dslug[c]}')], inner, DSRC, prio=i)
     dbl = []
     for slug, label, rx in BR_DEFS:
         rows = []
@@ -450,7 +452,7 @@ def build(ctx, dry=False):
         rows.sort(key=lambda r: -r[0])
         if len(rows) < 8: continue
         t, z = rows[0], rows[len(rows) // 2]
-        p = emit('dse-cutoff', slug, f'DSE {label} Cutoff {DATA} (for {NEXT})', f'DSE {label} cutoff {DATA} for {NEXT}: Direct Second Year CAP closing scores at {len(rows)} college choices in Maharashtra, Rounds 1 and 2.', 'dse', dt + [(label, f'{BASE}/dse-cutoff/{slug}')],
+        p = emit('dse-cutoff', slug, f'DSE {label} Cutoff {DATA} (for {NEXT})', f'DSE {label} cutoff {DATA} for {NEXT}: Direct Second Year CAP closing scores at {len(rows)} college choices in Maharashtra, Rounds 1 and 2.', 'dse', dt + [(label, f'{BASE}/engineering/dse-cutoff/{slug}')],
                  [f'<h1>DSE {esc(label)} Cutoff {DATA}</h1>', f'<p>The highest open-category DSE cutoff for {esc(label)} in CAP {DATA} was {pct(t[0])} at {esc(t[2])}. Half of the {len(rows)} listed choices closed at or above {pct(z[0])}. {DNOTE}</p>',
                   table(f'DSE {label}: CAP {DATA} open-category closing score (merit rank), all colleges', ['College', 'Branch', 'Seat type', 'Round 1', 'Round 2'], [r[1] for r in rows]),
                   '<p>For OBC, SC, ST, SEBC, EWS, NT and ladies cutoffs, open the college.</p>'], DSRC)
@@ -472,16 +474,16 @@ def build(ctx, dry=False):
         for lab, pref in (('OBC', 'OBC'), ('SEBC', 'SEBC'), ('SC', 'SC'), ('ST', 'ST'), ('EWS', 'EWS')):
             rows = doptions(pref, 12)
             if rows: inner.append(f'<h2>{lab}</h2>' + table(f'{lab}: closest DSE choices at or below {p_}', H, rows))
-        inner.append('<p>General seats are shown first and ladies seats where a college has only those. ' + link('/dse_college_predictor', 'Use the DSE predictor') + ' for your exact category and branch.</p>')
+        inner.append('<p>General seats are shown first and ladies seats where a college has only those. ' + link('/engineering/dse_college_predictor', 'Use the DSE predictor') + ' for your exact category and branch.</p>')
         dpl.append((emit('dse-cutoff', f'colleges-for-{p_}-percent', f'DSE Colleges for {p_}% in Diploma ({NEXT} Admission)', f'Which DSE colleges can you get with {p_}% in diploma for {NEXT}? Direct Second Year choices that closed at or below {p_} in CAP {DATA}, for open, OBC, SC, ST and EWS.', 'dse',
-                         dt + [(f'{p_}% in diploma', f'{BASE}/dse-cutoff/colleges-for-{p_}-percent')], inner, DSRC), f'{p_}% in diploma'))
+                         dt + [(f'{p_}% in diploma', f'{BASE}/engineering/dse-cutoff/colleges-for-{p_}-percent')], inner, DSRC), f'{p_}% in diploma'))
     d_reg = {}
     for c in dtop: d_reg.setdefault(region_of(c), []).append(c)
     emit('dse-cutoff', '', f'DSE Cutoff {DATA}: All Direct Second Year Colleges', f'DSE cutoffs for {NEXT} admission: Direct Second Year Engineering CAP {DATA} cutoffs for {len(dtop)} Maharashtra institutes, by college, branch and diploma percentage.', 'dse', dt,
          [f'<h1>DSE Cutoff {DATA}: All Direct Second Year Colleges</h1>', f'<p>Direct Second Year Engineering (DSE) CAP {DATA} cutoffs for {len(dtop)} institutes in Maharashtra, for diploma students applying in {NEXT}. {DNOTE}</p>',
           '<h2>By branch</h2>' + ul(link(p, f'{l} ({n} choices)') for p, l, n in dbl), '<h2>By diploma percentage</h2>' + ul(link(p, f'Colleges for {l}') for p, l in dpl)]
          + [f'<h2>{esc(reg)} region ({len(cs)})</h2>' + ul(dli(c) for c in cs) for reg, cs in sorted(d_reg.items())]
-         + ['<h2>Tools</h2>' + ul([link('/dse_college_predictor', f'DSE college predictor {NEXT}'), link('/dse_cutoff_checker', 'DSE cutoff explorer'), link('/dse_compare_colleges', 'Compare two DSE colleges'), link('/counselling-2027/dse', f'DSE counselling {NEXT} guide')])], DSRC)
+         + ['<h2>Tools</h2>' + ul([link('/engineering/dse_college_predictor', f'DSE college predictor {NEXT}'), link('/engineering/dse_cutoff_checker', 'DSE cutoff explorer'), link('/engineering/dse_compare_colleges', 'Compare two DSE colleges'), link('/engineering/counselling-2027/dse', f'DSE counselling {NEXT} guide')])], DSRC)
 
     # ═════════ JoSAA / CSAB: one page per institute ═════════
     J = {}
@@ -501,12 +503,12 @@ def build(ctx, dry=False):
     QN = {'HS': 'Home State', 'OS': 'Other State', 'AI': 'All India', 'JK': 'J&K', 'LA': 'Ladakh', 'GO': 'Goa'}
     strip = lambda p: re.sub(r'\s*\((\d) Years, (?:Bachelor of (?:Technology|Engineering))\)$', '', p)
     key = lambda v: int(re.sub(r'\D', '', v) or 10**9)
-    jt = [home, ('JoSAA cutoff', BASE + '/josaa-cutoff/')]
+    jt = [home, eng, ('JoSAA cutoff', BASE + '/engineering/josaa-cutoff/')]
     used, jslug = set(), {}
     long_slug = lambda n: re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', n.lower().replace('&', ' and '))).strip('-')[:100].strip('-')
     for inst in sorted(set(J) | set(CS)):
         jslug[inst] = unique(long_slug(inst), used, 'x')
-    jl = lambda i: link(f'/josaa-cutoff/{jslug[i]}', i)
+    jl = lambda i: link(f'/engineering/josaa-cutoff/{jslug[i]}', i)
     kinds = {}
     CATS = ['OPEN', 'EWS', 'OBC-NCL', 'SC', 'ST']
     num_ = lambda v: int(v) if str(v).isdigit() else None
@@ -560,8 +562,8 @@ def build(ctx, dry=False):
             p_, n_ = jpos.get(inst, (None, 0))
             csab_n = sum(1 for r in CS.get(inst, []) if r[2] == 'OPEN' and r[3] == 'Gender-neutral' and 'DASA' not in r[1])
             inner.append(reviews.josaa(esc, g.num, inst, kind, e['state'], opn, e['rows'], last, p_, n_, csab_n, jplace.get(inst), AKA.get(inst), paper2, strip))
-        inner.append('<h2>Next steps</h2>' + ul([link('/josaa_iit', f'IIT predictor {NEXT}') if kind == 'IIT' else link('/josaa', f'JoSAA {NEXT} college predictor'), link('/josaa-cutoff/', 'All JoSAA institutes'), link('/josaa_rank', 'JEE Main percentile to rank'), link('/counselling-2027/josaa', f'JoSAA counselling {NEXT} guide')]))
-        emit('josaa-cutoff', jslug[inst], fit(inst, [f'JoSAA Cutoff {DATA} (for {NEXT})', f'JoSAA Cutoff {DATA}', f'Cutoff {DATA}'] if e else [f'CSAB Cutoff {DATA}']), desc, 'josaa', jt + [(inst, f'{BASE}/josaa-cutoff/{jslug[inst]}')], inner, src, index=n_rows >= 2, prio={'IIT': 0, 'NIT': 1, 'IIIT': 2}.get(kind, 3))
+        inner.append('<h2>Next steps</h2>' + ul([link('/engineering/josaa_iit', f'IIT predictor {NEXT}') if kind == 'IIT' else link('/engineering/josaa', f'JoSAA {NEXT} college predictor'), link('/engineering/josaa-cutoff/', 'All JoSAA institutes'), link('/engineering/josaa_rank', 'JEE Main percentile to rank'), link('/engineering/counselling-2027/josaa', f'JoSAA counselling {NEXT} guide')]))
+        emit('josaa-cutoff', jslug[inst], fit(inst, [f'JoSAA Cutoff {DATA} (for {NEXT})', f'JoSAA Cutoff {DATA}', f'Cutoff {DATA}'] if e else [f'CSAB Cutoff {DATA}']), desc, 'josaa', jt + [(inst, f'{BASE}/engineering/josaa-cutoff/{jslug[inst]}')], inner, src, index=n_rows >= 2, prio={'IIT': 0, 'NIT': 1, 'IIIT': 2}.get(kind, 3))
     jb = []
     for slug, label, rx in (('computer-science', 'Computer Science (CSE)', r'computer (science|engineering)'), ('information-technology', 'Information Technology', r'information technology'), ('electronics-communication', 'Electronics & Communication (ECE)', r'electronics (and|&) (communication|telecommunication)'), ('electrical', 'Electrical Engineering', r'electrical'), ('mechanical', 'Mechanical Engineering', r'mechanical'), ('civil', 'Civil Engineering', r'civil'), ('chemical', 'Chemical Engineering', r'chemical'), ('artificial-intelligence-data-science', 'AI & Data Science', r'(artificial intelligence|data science)'), ('mathematics-computing', 'Mathematics & Computing', r'mathematics')):
         for kset, kl, ks in ((('NIT',), 'NIT', 'nit'), (('IIIT',), 'IIIT', 'iiit'), (('IIT',), 'IIT', 'iit')):
@@ -573,7 +575,7 @@ def build(ctx, dry=False):
                         if s == 'OPEN' and gd == 'Gender-neutral' and rd.get(last) and re.match(rx, p, re.I): rows.append((key(rd[last]), [jl(inst), strip(p), QN.get(q, q), rank(rd.get(1, '')), rank(rd[last])], inst))
             rows.sort(key=lambda r: r[0])
             if len(rows) < 8: continue
-            path = emit('josaa-cutoff', f'{ks}-{slug}', f'{kl} {label} JoSAA Cutoff {DATA} & {NEXT}', f'{kl} {label} cutoff for JoSAA {NEXT}: {DATA} open-category closing ranks for {len(rows)} seats, Round 1 and final round.', 'josaa', jt + [(f'{kl} {label}', f'{BASE}/josaa-cutoff/{ks}-{slug}')],
+            path = emit('josaa-cutoff', f'{ks}-{slug}', f'{kl} {label} JoSAA Cutoff {DATA} & {NEXT}', f'{kl} {label} cutoff for JoSAA {NEXT}: {DATA} open-category closing ranks for {len(rows)} seats, Round 1 and final round.', 'josaa', jt + [(f'{kl} {label}', f'{BASE}/engineering/josaa-cutoff/{ks}-{slug}')],
                         [f'<h1>{kl} {esc(label)} Cutoff: JoSAA {NEXT}</h1>', f'<p>The lowest closing rank in Round {last} of JoSAA {DATA} was {rows[0][1][4]}, at {esc(rows[0][2])}. {NOTE}</p>', table(f'{kl} {label}: JoSAA {DATA}, OPEN, gender-neutral', ['Institute', 'Branch', 'Quota', 'Round 1', f'Round {last}'], [r[1] for r in rows])], f'Source: JoSAA {DATA} closing ranks.')
             jb.append(link(path, f'{kl} {label}'))
     inner = [f'<h1>JoSAA Cutoff {NEXT}: IIT, NIT, IIIT and GFTI Closing Ranks</h1>', f'<p>Closing ranks for IITs, NITs, IIITs and GFTIs by branch, category, quota and round. {NOTE}</p>', '<h2>By branch</h2>' + ul(jb)]
@@ -607,7 +609,7 @@ def build(ctx, dry=False):
         if f not in CK:
             m = [c for c in CK if c not in fees and same(c, f)]
             if len(m) == 1: fees[m[0]] = fees.pop(f)
-    kt = [home, ('COMEDK cutoff', BASE + '/comedk-cutoff/')]
+    kt = [home, eng, ('COMEDK cutoff', BASE + '/engineering/comedk-cutoff/')]
     used, ks = set(), {n: None for n in sorted(set(CK) | set(fees))}
     for n in ks: ks[n] = unique(g.slugify(n), used, 'x')
     KNOTE = f'There are no {NEXT} cutoffs yet. These are the latest round-wise ranks in our COMEDK data.'
@@ -630,47 +632,47 @@ def build(ctx, dry=False):
         if kk: inner.append('<h2>Kalyana Karnataka (KKR) cutoff ranks</h2>' + table(f'{nm}: COMEDK KKR closing ranks', ['Branch', 'Round 1', 'Round 2', 'Round 3', 'Round 4'], [[b] + fmt(v) for b, v in kk]))
         if nm in fees: inner.append('<h2>Seats and fees</h2>' + table(f'{nm}: COMEDK seats and yearly fees (₹)', ['Branch', 'Total seats', 'GM seats', 'KKR seats', 'Tuition fee', 'Total fee'], fees[nm]))
         inner.append(reviews.comedk(esc, g.num, nm, gm, kk, fees.get(nm, []), kpos.get(nm, 0), len(kpos)))
-        inner.append('<h2>Next steps</h2>' + ul([link('/comedk_predictor', f'COMEDK {NEXT} college predictor'), link('/comedk-cutoff/', 'All COMEDK colleges'), link('/counselling-2027/comedk', f'COMEDK counselling {NEXT} guide')]))
+        inner.append('<h2>Next steps</h2>' + ul([link('/engineering/comedk_predictor', f'COMEDK {NEXT} college predictor'), link('/engineering/comedk-cutoff/', 'All COMEDK colleges'), link('/engineering/counselling-2027/comedk', f'COMEDK counselling {NEXT} guide')]))
         emit('comedk-cutoff', ks[nm], fit(re.sub(r'-(?=\S)', ', ', nm, count=1), [f'COMEDK Cutoff {NEXT}', f'COMEDK {NEXT}']),
-             f'{nm}: COMEDK cutoff ranks for {NEXT} admission by branch and round' + (', with seats and fees.' if nm in fees else '.'), 'comedk', kt + [(nm, f'{BASE}/comedk-cutoff/{ks[nm]}')], inner, KS, index=len(gm) + len(fees.get(nm, [])) >= 2, prio=min((int(y) for _, v in gm for y in v.values() if y.isdigit()), default=10**9))
+             f'{nm}: COMEDK cutoff ranks for {NEXT} admission by branch and round' + (', with seats and fees.' if nm in fees else '.'), 'comedk', kt + [(nm, f'{BASE}/engineering/comedk-cutoff/{ks[nm]}')], inner, KS, index=len(gm) + len(fees.get(nm, [])) >= 2, prio=min((int(y) for _, v in gm for y in v.values() if y.isdigit()), default=10**9))
     emit('comedk-cutoff', '', f'COMEDK Cutoff {NEXT}: All Colleges', f'COMEDK UGET cutoff ranks, seats and fees for Karnataka engineering colleges, for {NEXT} admission.', 'comedk', kt,
-         [f'<h1>COMEDK Cutoff for {NEXT} Admission: All Colleges</h1>', f'<p>{KNOTE}</p>', ul(link(f'/comedk-cutoff/{s}', n) for n, s in ks.items())], KS)
+         [f'<h1>COMEDK Cutoff for {NEXT} Admission: All Colleges</h1>', f'<p>{KNOTE}</p>', ul(link(f'/engineering/comedk-cutoff/{s}', n) for n, s in ks.items())], KS)
 
     # ═════════ Counselling 2027 guides ═════════
-    gt = [home, (f'Counselling {NEXT}', f'{BASE}/counselling-2027/')]
+    gt = [home, eng, (f'Counselling {NEXT}', f'{BASE}/engineering/counselling-2027/')]
     off = lambda u, t: f'<a href="{u}" rel="noopener" target="_blank">{t}</a>'
     G = [
      ('mht-cet', f'MHT-CET Counselling {NEXT}', f'MHT-CET Counselling {NEXT}: Dates, CAP Rounds & Cutoff', 'mht-cet', f'MHT-CET counselling {NEXT} guide: exam dates, CAP process, seat types, {DATA} cutoffs by college and branch, and free tools.',
       [f'<p>MHT-CET counselling is the Centralised Admission Process (CAP) run by the State CET Cell for engineering seats in Maharashtra.</p><h2>MHT-CET {NEXT} exam dates</h2><p>As reported in November 2026 after the CET Cell announcement, PCM runs 16–26 April {NEXT} (first attempt) and 10–15 May {NEXT} (second attempt). CAP dates follow the results and are not out yet. Confirm on {off("https://cetcell.mahacet.org/", "cetcell.mahacet.org")}.</p>',
        '<h2>How CAP works</h2><ol><li>Register and upload documents, then complete verification.</li><li>Check the provisional and final merit lists.</li><li>Submit an option form for each round, best choice first.</li><li>Check your allotment, then accept it or stay in for a later round as the brochure allows.</li><li>Report to the college with original documents.</li></ol>',
        f'<h2>Seat types</h2><p>S means state level, H home university and O other than home university. G is general and L is ladies, so GOPENS is a general open state-level seat. Our CAP {DATA} data has four rounds.</p>'],
-      [('/colleges/', 'Cutoffs for all colleges'), ('/mht-cet-cutoff/', 'Cutoffs by branch and region'), ('/mht-cet-colleges/', 'Colleges by percentile'), ('/mht_cet_college_predictor', f'MHT-CET college predictor {NEXT}'), ('/cet_marks', 'Marks vs percentile'), ('/cet_rank', 'Percentile vs rank'), ('/document_checklist', 'Document checklist')]),
+      [('/engineering/colleges/', 'Cutoffs for all colleges'), ('/engineering/mht-cet-cutoff/', 'Cutoffs by branch and region'), ('/engineering/mht-cet-colleges/', 'Colleges by percentile'), ('/engineering/mht_cet_college_predictor', f'MHT-CET college predictor {NEXT}'), ('/engineering/cet_marks', 'Marks vs percentile'), ('/engineering/cet_rank', 'Percentile vs rank'), ('/engineering/document_checklist', 'Document checklist')]),
      ('josaa', f'JoSAA Counselling {NEXT}', f'JoSAA Counselling {NEXT}: Process & Closing Ranks', 'josaa', f'JoSAA counselling {NEXT} guide: how choice filling, rounds and quotas work, with {DATA} closing ranks for IITs, NITs, IIITs and GFTIs.',
       [f'<p>JoSAA allots seats at IITs on JEE Advanced ranks, and at NITs, IIITs and GFTIs on JEE Main ranks.</p><h2>JoSAA {NEXT} dates</h2><p>The {NEXT} schedule is not out yet. Check {off("https://josaa.nic.in/", "josaa.nic.in")} and, for JEE Main dates, {off("https://jeemain.nta.nic.in/", "jeemain.nta.nic.in")}.</p>',
        '<h2>How JoSAA works</h2><ol><li>Register and fill choices in order of preference.</li><li>Check your seat after each round.</li><li>Choose Freeze (keep the seat), Float (move up to any higher choice) or Slide (move up within the same institute).</li><li>Pay the acceptance fee and finish document verification.</li></ol>',
        f'<h2>Quotas</h2><p>NITs have Home State (HS) and Other State (OS) seats. IITs and IIITs use the All India (AI) quota. Our {DATA} data covers five rounds for NITs, IIITs and GFTIs and six for IITs.</p>'],
-      [('/josaa-cutoff/', f'JoSAA cutoff for {NEXT}, all institutes'), ('/josaa', f'JoSAA college predictor {NEXT}'), ('/josaa_iit', f'IIT predictor {NEXT}'), ('/josaa_marks', 'JEE Main marks vs percentile'), ('/josaa_rank', 'JEE Main percentile vs rank'), ('/josaa-preference-builder', 'Choice filling builder')]),
+      [('/engineering/josaa-cutoff/', f'JoSAA cutoff for {NEXT}, all institutes'), ('/engineering/josaa', f'JoSAA college predictor {NEXT}'), ('/engineering/josaa_iit', f'IIT predictor {NEXT}'), ('/engineering/josaa_marks', 'JEE Main marks vs percentile'), ('/engineering/josaa_rank', 'JEE Main percentile vs rank'), ('/engineering/josaa-preference-builder', 'Choice filling builder')]),
      ('csab', f'CSAB Counselling {NEXT}', f'CSAB Counselling {NEXT}: Special Rounds & Cutoff', 'josaa', f'CSAB counselling {NEXT} guide: how the special rounds fill vacant NIT, IIIT and GFTI seats after JoSAA, with {DATA} closing ranks.',
       [f'<p>CSAB runs special rounds after JoSAA to fill vacant seats at NITs, IIITs and GFTIs. You register separately. The {NEXT} schedule is not out yet; check {off("https://csab.nic.in/", "csab.nic.in")}.</p>', f'<h2>NIT Computer Science in CSAB {DATA}</h2>' + table(f'NIT Computer Science closing ranks, CSAB {DATA} (OPEN, Other State, gender-neutral)', ['Institute', 'Round 1', 'Round 2'], g.csab_rows)],
-      [('/csab', f'CSAB college predictor {NEXT}'), ('/josaa-cutoff/', 'JoSAA and CSAB ranks by institute'), ('/csab-landing', 'CSAB tools')]),
+      [('/engineering/csab', f'CSAB college predictor {NEXT}'), ('/engineering/josaa-cutoff/', 'JoSAA and CSAB ranks by institute'), ('/engineering/csab-landing', 'CSAB tools')]),
      ('comedk', f'COMEDK Counselling {NEXT}', f'COMEDK Counselling {NEXT}: Rounds, Cutoff & Fees', 'comedk', f'COMEDK counselling {NEXT} guide: General Merit and KKR seats, round-wise cutoff ranks, seats and fees at Karnataka engineering colleges.',
       [f'<p>COMEDK UGET counselling fills seats at private engineering colleges in Karnataka. The {NEXT} schedule was not announced when we last checked in November 2026; check {off("https://www.comedk.org/", "comedk.org")}.</p><h2>Seat categories</h2><p>GM (General Merit) seats are open to all candidates. KKR seats are for Kalyana Karnataka region candidates.</p>'],
-      [('/comedk-cutoff/', f'COMEDK cutoff, all colleges'), ('/comedk_predictor', f'COMEDK college predictor {NEXT}'), ('/comedk_cutoff', 'Cutoff and fee explorer'), ('/comedk-preference-builder', 'Option form builder')]),
+      [('/engineering/comedk-cutoff/', f'COMEDK cutoff, all colleges'), ('/engineering/comedk_predictor', f'COMEDK college predictor {NEXT}'), ('/engineering/comedk_cutoff', 'Cutoff and fee explorer'), ('/engineering/comedk-preference-builder', 'Option form builder')]),
      ('dse', f'DSE Counselling {NEXT}', f'Direct Second Year (DSE) Counselling {NEXT}', 'dse', f'Direct Second Year Engineering counselling {NEXT} guide for diploma students in Maharashtra, with DSE CAP {DATA} cutoffs.',
       [f'<p>Direct Second Year Engineering (DSE) lets diploma holders join the second year of a degree in Maharashtra through CAP. The {NEXT} schedule is not out yet; check {off("https://cetcell.mahacet.org/", "cetcell.mahacet.org")}.</p>', f'<h2>Highest DSE Computer and IT cutoffs, {DATA}</h2>' + table(f'DSE CAP Round 1 {DATA}: Computer and IT (GOPEN)', g.DH, g.dse_rows(r'computer|information tech', 60))],
-      [('/dse_college_predictor', f'DSE college predictor {NEXT}'), ('/dse_cutoff_checker', 'DSE cutoff explorer'), ('/colleges/', 'College pages with DSE cutoffs'), ('/dse-landing', 'DSE tools')]),
+      [('/engineering/dse_college_predictor', f'DSE college predictor {NEXT}'), ('/engineering/dse_cutoff_checker', 'DSE cutoff explorer'), ('/engineering/colleges/', 'College pages with DSE cutoffs'), ('/engineering/dse-landing', 'DSE tools')]),
      ('manipal', f'Manipal MET Counselling {NEXT}', f'Manipal MET Counselling {NEXT}: Cutoff Ranks', 'manipal', f'Manipal MET counselling {NEXT}: latest round-wise cutoff ranks (MET 2025) for Manipal, Bengaluru, Jaipur, Sikkim and Dubai campuses.',
-      [f'<p>Manipal allots B.Tech seats on MET ranks over several rounds. Our latest ranks are from MET 2025. Check {off("https://www.manipal.edu/", "manipal.edu")} for {NEXT} dates.</p>'], [('/manipal_cutoff', 'MET cutoff ranks by campus and branch')]),
+      [f'<p>Manipal allots B.Tech seats on MET ranks over several rounds. Our latest ranks are from MET 2025. Check {off("https://www.manipal.edu/", "manipal.edu")} for {NEXT} dates.</p>'], [('/engineering/manipal_cutoff', 'MET cutoff ranks by campus and branch')]),
     ]
     for slug, label, title, og, desc, inner, links in G:
-        emit('counselling-2027', slug, title, desc, og, gt + [(label, f'{BASE}/counselling-2027/{slug}')], [f'<h1>{esc(title)}</h1>'] + inner + ['<h2>Cutoffs and tools</h2>' + ul(link(u, t) for u, t in links)], 'Cutoff sources are listed on each data page.')
+        emit('counselling-2027', slug, title, desc, og, gt + [(label, f'{BASE}/engineering/counselling-2027/{slug}')], [f'<h1>{esc(title)}</h1>'] + inner + ['<h2>Cutoffs and tools</h2>' + ul(link(u, t) for u, t in links)], 'Cutoff sources are listed on each data page.')
     emit('counselling-2027', '', f'Engineering Counselling {NEXT}: Guides & Cutoffs', f'Engineering counselling {NEXT}: guides, predictors and cutoffs for MHT-CET, JoSAA, CSAB, COMEDK, DSE and Manipal MET.', 'home', gt,
-         [f'<h1>Engineering Counselling {NEXT}</h1>', f'<p>Guides, predictors and cutoff data for students applying to engineering colleges in {NEXT}. Cutoffs are from {DATA} unless a page says otherwise.</p>', '<h2>Guides</h2>' + ul(link(f'/counselling-2027/{s}', l) for s, l, *_ in G),
-          '<h2>Cutoff data</h2>' + ul([link('/colleges/', 'MHT-CET cutoffs by college'), link('/mht-cet-cutoff/', 'MHT-CET by branch and region'), link('/mht-cet-colleges/', 'MHT-CET colleges by percentile'), link('/josaa-cutoff/', 'JoSAA and CSAB cutoffs by institute'), link('/comedk-cutoff/', 'COMEDK cutoffs by college'), link('/manipal_cutoff', 'Manipal MET ranks')]),
-          '<h2>Predictors</h2>' + ul([link('/mht_cet_college_predictor', f'MHT-CET {NEXT}'), link('/josaa', f'JoSAA {NEXT}'), link('/josaa_iit', f'IIT {NEXT}'), link('/csab', f'CSAB {NEXT}'), link('/comedk_predictor', f'COMEDK {NEXT}'), link('/dse_college_predictor', f'DSE {NEXT}'), link('/ai-counsellor', 'AI counsellor')])], 'Cutoff sources are listed on each data page.')
+         [f'<h1>Engineering Counselling {NEXT}</h1>', f'<p>Guides, predictors and cutoff data for students applying to engineering colleges in {NEXT}. Cutoffs are from {DATA} unless a page says otherwise.</p>', '<h2>Guides</h2>' + ul(link(f'/engineering/counselling-2027/{s}', l) for s, l, *_ in G),
+          '<h2>Cutoff data</h2>' + ul([link('/engineering/colleges/', 'MHT-CET cutoffs by college'), link('/engineering/mht-cet-cutoff/', 'MHT-CET by branch and region'), link('/engineering/mht-cet-colleges/', 'MHT-CET colleges by percentile'), link('/engineering/josaa-cutoff/', 'JoSAA and CSAB cutoffs by institute'), link('/engineering/comedk-cutoff/', 'COMEDK cutoffs by college'), link('/engineering/manipal_cutoff', 'Manipal MET ranks')]),
+          '<h2>Predictors</h2>' + ul([link('/engineering/mht_cet_college_predictor', f'MHT-CET {NEXT}'), link('/engineering/josaa', f'JoSAA {NEXT}'), link('/engineering/josaa_iit', f'IIT {NEXT}'), link('/engineering/csab', f'CSAB {NEXT}'), link('/engineering/comedk_predictor', f'COMEDK {NEXT}'), link('/engineering/dse_college_predictor', f'DSE {NEXT}'), link('/engineering/ai-counsellor', 'AI counsellor')])], 'Cutoff sources are listed on each data page.')
 
     if dry: return out
-    for folder in {f.split('/')[0] for _, f, _, _ in out}:  # remove pages this run no longer makes or has not released
+    for folder in {os.path.dirname(f) for _, f, _, _ in out}:  # remove pages this run no longer makes or has not released
         names = kept.get(folder, set())
         for f in glob.glob(folder + '/*.html'):
             if os.path.basename(f) not in names: os.remove(f)

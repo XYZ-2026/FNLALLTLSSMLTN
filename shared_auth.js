@@ -77,6 +77,11 @@ function injectGlobalUI() {
     .sidebar-link:hover { background: var(--brand-soft); color: var(--brand); }
     .sidebar-link svg { color: var(--muted); transition: 0.2s; width: 18px; height: 18px; flex-shrink: 0; }
     .sidebar-link:hover svg { color: var(--brand); }
+    .cs-stream-switch { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; border-radius: 12px; background: #f3f4f6; flex-shrink: 0; }
+    .cs-stream-switch a { padding: 8px 6px; border-radius: 9px; text-align: center; text-decoration: none; font-size: 12.5px; font-weight: 700; color: #4b5563; }
+    .cs-stream-switch a:hover { color: var(--brand); }
+    .cs-stream-switch a:focus-visible { outline: 2px solid var(--brand); outline-offset: 1px; }
+    .cs-stream-switch a[aria-current] { background: #fff; color: var(--brand); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
     .sidebar-label { font-size: 10px; font-weight: 800; text-transform: uppercase; color: var(--muted); letter-spacing: 1.5px; padding-left: 14px; margin-top: 12px; margin-bottom: 4px; }
     
     /* Dropdown Styles */
@@ -836,6 +841,139 @@ function injectGlobalUI() {
     </header>
   `;
 
+  // What the menus show: one stream's pages, or both on the common home page and for visitors
+  // who have not picked a stream yet.
+  var stream = csStream();
+  var homeHref = stream ? CS_STREAMS[stream].home : '/';
+
+  var engineeringNav = `
+${stream ? '' : `        <div class="sidebar-label">Engineering</div>
+        <a href="/engineering/" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg> Engineering Home</a>
+`}        <a href="/engineering/ai-counsellor" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12Z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg> AI Counsellor</a>
+
+        <div class="sidebar-label">Explore</div>
+        <a href="/engineering/exams" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> Entrance Exams</a>
+        <a href="/engineering/colleges/" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg> Explore Colleges</a>
+        <a href="/engineering/exams/prep" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> Entrance Prep</a>
+
+        <div class="sidebar-label">Counselling</div>
+        <div class="sidebar-dropdown">
+          <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('cet')">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+            MHT-CET Hub
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="dropdown-content" id="drop-cet">
+            <a href="/engineering/cet-landing" class="sidebar-sub-link">Hub Overview</a>
+            <a href="/engineering/cet_marks" class="sidebar-sub-link">Marks vs Percentile</a>
+            <a href="/engineering/cet_rank" class="sidebar-sub-link">Percentile vs Rank</a>
+            <a href="/engineering/mht_cet_college_predictor" class="sidebar-sub-link">MHT CET College Predictor</a>
+            <a href="/engineering/college_explorer" class="sidebar-sub-link">College Explorer & Cutoffs</a>
+            <a href="/engineering/cet_colleges" class="sidebar-sub-link">Top Colleges</a>
+            <a href="/engineering/compare_colleges" class="sidebar-sub-link">Compare Colleges</a>
+            <a href="/engineering/branch" class="sidebar-sub-link">Branch Prediction Test</a>
+            <a href="/engineering/career_library" class="sidebar-sub-link">Career Library</a>
+            <a href="/engineering/cet_chatbot" class="sidebar-sub-link">MHT CET Chatbot</a>
+            <a href="/engineering/preference-builder" class="sidebar-sub-link">CET Preference Builder</a>
+            <a href="/engineering/percentile_vs_college_predictor" class="sidebar-sub-link">JEE ALL INDIA Predictor</a>
+            <a href="/engineering/document_checklist" class="sidebar-sub-link">Document Checklist</a>
+          </div>
+        </div>
+
+        <div class="sidebar-dropdown">
+          <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('dse')">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+            DSE Hub (Diploma)
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="dropdown-content" id="drop-dse">
+            <a href="/engineering/dse-landing" class="sidebar-sub-link">Hub Overview</a>
+            <a href="/engineering/dse_cutoff_checker" class="sidebar-sub-link">Cutoff Checker</a>
+            <a href="/engineering/dse_college_predictor" class="sidebar-sub-link">College Predictor</a>
+            <a href="/engineering/dse_compare_colleges" class="sidebar-sub-link">Compare Colleges</a>
+            <a href="/engineering/branch" class="sidebar-sub-link">Branch Prediction Test</a>
+            <a href="/engineering/career_library" class="sidebar-sub-link">Career Library</a>
+            <a href="/engineering/dse-preference-builder" class="sidebar-sub-link">DSE Preference Builder</a>
+          </div>
+        </div>
+
+        <div class="sidebar-dropdown">
+          <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('josaa')">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            JOSAA Hub
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="dropdown-content" id="drop-josaa">
+            <a href="/engineering/josaa-landing" class="sidebar-sub-link">Hub Overview</a>
+            <a href="/engineering/josaa_marks" class="sidebar-sub-link">JEE Marks vs Rank</a>
+            <a href="/engineering/josaa_rank" class="sidebar-sub-link">JEE Percentile vs Rank</a>
+            <a href="/engineering/josaa" class="sidebar-sub-link">JOSAA Predictor</a>
+            <a href="/engineering/josaa_cutoff" class="sidebar-sub-link">JOSAA Cutoff Checker</a>
+            <a href="/engineering/branch" class="sidebar-sub-link">Branch Prediction Test</a>
+            <a href="/engineering/career_library" class="sidebar-sub-link">Career Library</a>
+            <a href="/engineering/josaa-preference-builder" class="sidebar-sub-link">JOSAA Pref Builder</a>
+          </div>
+        </div>
+
+        <div class="sidebar-dropdown">
+          <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('csab')">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            CSAB Hub
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="dropdown-content" id="drop-csab">
+            <a href="/engineering/csab-landing" class="sidebar-sub-link">Hub Overview</a>
+            <a href="/engineering/csab" class="sidebar-sub-link">CSAB Predictor</a>
+            <a href="/engineering/branch" class="sidebar-sub-link">Branch Prediction Test</a>
+            <a href="/engineering/career_library" class="sidebar-sub-link">Career Library</a>
+          </div>
+        </div>
+
+        <div class="sidebar-dropdown">
+          <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('comedk')">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            COMEDK Hub
+            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="dropdown-content" id="drop-comedk">
+            <a href="/engineering/comedk-landing" class="sidebar-sub-link">Hub Overview</a>
+            <a href="/engineering/comedk_predictor" class="sidebar-sub-link">COMEDK Predictor</a>
+            <a href="/engineering/comedk_cutoff" class="sidebar-sub-link">Cutoff Checker & Explorer</a>
+            <a href="/engineering/branch" class="sidebar-sub-link">Branch Prediction Test</a>
+            <a href="/engineering/career_library" class="sidebar-sub-link">Career Library</a>
+            <a href="/engineering/comedk-preference-builder" class="sidebar-sub-link">COMEDK Preference Builder</a>
+          </div>
+        </div>
+
+        <a href="/engineering/manipal_cutoff" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg> Manipal MET</a>
+        
+
+        <div class="sidebar-label">Engineering Tools</div>
+        <a href="/engineering/branch" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg> Branch Prediction Test</a>
+        <a href="/engineering/career_library" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> Career Library</a>
+        <a href="/engineering/document_checklist" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg> Document Checklist</a>
+        <a href="/engineering/calendar" class="sidebar-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Event Calendar</a>
+        <a href="/engineering/#latest-notices" class="sidebar-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg> Latest Updates</a>
+  `;
+
+  var commerceNav = `
+        <div class="sidebar-label">Commerce</div>
+${stream ? '' : `        <a href="/commerce" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></svg> Commerce Home</a>
+`}        <a href="/commerce/exams" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg> Entrance Exams</a>
+        <a href="/commerce/exams/prep" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> Exam Patterns &amp; Prep</a>
+        <a href="/commerce/colleges" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M8 10h.01M16 10h.01"/></svg> Explore Colleges</a>
+        <a href="/commerce/streams" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> Courses by Stream</a>
+        <a href="/commerce/professional-courses" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></svg> CA, CS, CMA, CFA &amp; more</a>
+        <a href="/commerce/calendar" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> Admissions Calendar</a>
+        <a href="/commerce/forms" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg> Application Forms</a>
+  `;
+
+  var switchHtml = `
+        <div class="cs-stream-switch" role="group" aria-label="Choose your stream">
+          <a href="/engineering/" data-stream="engineering"${stream === 'engineering' ? ' aria-current="true"' : ''}>Engineering</a>
+          <a href="/commerce" data-stream="commerce"${stream === 'commerce' ? ' aria-current="true"' : ''}>Commerce</a>
+        </div>`;
+
   var sidebarHtml = `
     <div class="sidebar-overlay" id="sidebarOverlay" onclick="closeSidebar()"></div>
     <aside class="sidebar" id="sidebar">
@@ -849,125 +987,12 @@ function injectGlobalUI() {
         <div id="sidebarProfile"></div>
         <div id="sidebarLogout"></div>
       </div>
+      ${switchHtml}
       <nav style="display:flex;flex-direction:column;gap:4px;overflow-y:auto;padding-right:4px">
         <div class="sidebar-label">Navigation</div>
-        <a href="/" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> Home</a>
-        <a href="/ai-counsellor" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12Z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg> AI Counsellor</a>
-
-        <div class="sidebar-label">Explore</div>
-        <a href="/exams" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> Entrance Exams</a>
-        <a href="/colleges/" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg> Explore Colleges</a>
-        <a href="/exams/prep" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> Entrance Prep</a>
-
-        <div class="sidebar-label">Counselling</div>
-        <div class="sidebar-dropdown">
-          <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('cet')">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
-            MHT-CET Hub
-            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="dropdown-content" id="drop-cet">
-            <a href="/cet-landing" class="sidebar-sub-link">Hub Overview</a>
-            <a href="/cet_marks" class="sidebar-sub-link">Marks vs Percentile</a>
-            <a href="/cet_rank" class="sidebar-sub-link">Percentile vs Rank</a>
-            <a href="/mht_cet_college_predictor" class="sidebar-sub-link">MHT CET College Predictor</a>
-            <a href="/college_explorer" class="sidebar-sub-link">College Explorer & Cutoffs</a>
-            <a href="/cet_colleges" class="sidebar-sub-link">Top Colleges</a>
-            <a href="/compare_colleges" class="sidebar-sub-link">Compare Colleges</a>
-            <a href="/branch" class="sidebar-sub-link">Branch Prediction Test</a>
-            <a href="/career_library" class="sidebar-sub-link">Career Library</a>
-            <a href="/cet_chatbot" class="sidebar-sub-link">MHT CET Chatbot</a>
-            <a href="/preference-builder" class="sidebar-sub-link">CET Preference Builder</a>
-            <a href="/percentile_vs_college_predictor" class="sidebar-sub-link">JEE ALL INDIA Predictor</a>
-            <a href="/document_checklist" class="sidebar-sub-link">Document Checklist</a>
-          </div>
-        </div>
-
-        <div class="sidebar-dropdown">
-          <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('dse')">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
-            DSE Hub (Diploma)
-            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="dropdown-content" id="drop-dse">
-            <a href="/dse-landing" class="sidebar-sub-link">Hub Overview</a>
-            <a href="/dse_cutoff_checker" class="sidebar-sub-link">Cutoff Checker</a>
-            <a href="/dse_college_predictor" class="sidebar-sub-link">College Predictor</a>
-            <a href="/dse_compare_colleges" class="sidebar-sub-link">Compare Colleges</a>
-            <a href="/branch" class="sidebar-sub-link">Branch Prediction Test</a>
-            <a href="/career_library" class="sidebar-sub-link">Career Library</a>
-            <a href="/dse-preference-builder" class="sidebar-sub-link">DSE Preference Builder</a>
-          </div>
-        </div>
-
-        <div class="sidebar-dropdown">
-          <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('josaa')">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
-            JOSAA Hub
-            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="dropdown-content" id="drop-josaa">
-            <a href="/josaa-landing" class="sidebar-sub-link">Hub Overview</a>
-            <a href="/josaa_marks" class="sidebar-sub-link">JEE Marks vs Rank</a>
-            <a href="/josaa_rank" class="sidebar-sub-link">JEE Percentile vs Rank</a>
-            <a href="/josaa" class="sidebar-sub-link">JOSAA Predictor</a>
-            <a href="/josaa_cutoff" class="sidebar-sub-link">JOSAA Cutoff Checker</a>
-            <a href="/branch" class="sidebar-sub-link">Branch Prediction Test</a>
-            <a href="/career_library" class="sidebar-sub-link">Career Library</a>
-            <a href="/josaa-preference-builder" class="sidebar-sub-link">JOSAA Pref Builder</a>
-          </div>
-        </div>
-
-        <div class="sidebar-dropdown">
-          <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('csab')">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-            CSAB Hub
-            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="dropdown-content" id="drop-csab">
-            <a href="/csab-landing" class="sidebar-sub-link">Hub Overview</a>
-            <a href="/csab" class="sidebar-sub-link">CSAB Predictor</a>
-            <a href="/branch" class="sidebar-sub-link">Branch Prediction Test</a>
-            <a href="/career_library" class="sidebar-sub-link">Career Library</a>
-          </div>
-        </div>
-
-        <div class="sidebar-dropdown">
-          <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('comedk')">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            COMEDK Hub
-            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="dropdown-content" id="drop-comedk">
-            <a href="/comedk-landing" class="sidebar-sub-link">Hub Overview</a>
-            <a href="/comedk_predictor" class="sidebar-sub-link">COMEDK Predictor</a>
-            <a href="/comedk_cutoff" class="sidebar-sub-link">Cutoff Checker & Explorer</a>
-            <a href="/branch" class="sidebar-sub-link">Branch Prediction Test</a>
-            <a href="/career_library" class="sidebar-sub-link">Career Library</a>
-            <a href="/comedk-preference-builder" class="sidebar-sub-link">COMEDK Preference Builder</a>
-          </div>
-        </div>
-
-        <a href="/manipal_cutoff" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg> Manipal MET</a>
-        
-        <div class="sidebar-label">Commerce</div>
-        <div class="sidebar-dropdown">
-          <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('commerce')">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M2 13h20"/></svg>
-            Commerce Admissions
-            <svg class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-          </button>
-          <div class="dropdown-content" id="drop-commerce">
-            <a href="/commerce" class="sidebar-sub-link">Hub Overview</a>
-            <a href="/commerce/exams" class="sidebar-sub-link">Entrance Exams</a>
-            <a href="/commerce/professional-courses" class="sidebar-sub-link">CA, CS, CMA, CFA &amp; more</a>
-            <a href="/commerce/colleges" class="sidebar-sub-link">Colleges</a>
-            <a href="/commerce/streams" class="sidebar-sub-link">Courses by Stream</a>
-            <a href="/commerce/calendar" class="sidebar-sub-link">Admissions Calendar</a>
-            <a href="/commerce/forms" class="sidebar-sub-link">Application Forms</a>
-          </div>
-        </div>
-
+        <a href="${homeHref}" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg> Home</a>
+${stream === 'commerce' ? '' : engineeringNav}
+${stream === 'engineering' ? '' : commerceNav}
         <div class="sidebar-label">Utility Tools</div>
         <div class="sidebar-dropdown">
           <button class="sidebar-link dropdown-toggle" style="background:none;border:none;width:100%;cursor:pointer" onclick="toggleDropdown('utiltools')">
@@ -995,13 +1020,6 @@ function injectGlobalUI() {
             <a href="/tools#pdf-reorder" class="sidebar-sub-link" onclick="localStorage.setItem('openTool','reorderpdf')">Reorder & Rotate Pages</a>
           </div>
         </div>
-
-        <div class="sidebar-label">Tools</div>
-        <a href="/branch" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg> Branch Prediction Test</a>
-        <a href="/career_library" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> Career Library</a>
-        <a href="/document_checklist" class="sidebar-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg> Document Checklist</a>
-        <a href="/calendar" class="sidebar-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Event Calendar</a>
-        <a href="/#latest-notices" class="sidebar-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg> Latest Updates</a>
 
         <div class="sidebar-label">Legal</div>
         <a href="/terms" class="sidebar-link" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Terms & Conditions</a>
@@ -1100,7 +1118,7 @@ function injectGlobalUI() {
   // 3. Inject Mobile Bottom Nav (persistent across all pages)
   var mobileBottomNavHtml = `
     <nav class="cs-mobile-bottom-nav" id="cs-mobile-bottom-nav">
-      <a href="/" data-tab="home">
+      <a href="${homeHref}" data-tab="home">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
         Home
       </a>
@@ -1108,10 +1126,13 @@ function injectGlobalUI() {
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
         Tools
       </a>
-      <a href="/career_library" data-tab="careers">
+      ${stream === 'commerce' ? `<a href="/commerce/exams" data-tab="exams">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+        Exams
+      </a>` : `<a href="/engineering/career_library" data-tab="careers">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
         Careers
-      </a>
+      </a>`}
       <a href="/auth" data-tab="profile" id="cs-mobile-tab-profile">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
         Profile
@@ -1125,6 +1146,8 @@ function injectGlobalUI() {
     var curPage = csPageSlug();
     var tabMap = {
       'index': 'home',
+      'engineering': 'home',
+      'commerce': 'home',
       'tools': 'tools',
       'career_library': 'careers',
       'auth': 'profile'
@@ -1132,6 +1155,7 @@ function injectGlobalUI() {
     // Landing pages → Home tab
     if (curPage.indexOf('-landing') > -1) tabMap[curPage] = 'home';
     var activeTab = tabMap[curPage] || '';
+    if (/^\/commerce\/exams(\/|$)/.test(window.location.pathname)) activeTab = 'exams';
     if (activeTab) {
       var tabLink = document.querySelector('.cs-mobile-bottom-nav a[data-tab="' + activeTab + '"]');
       if (tabLink) tabLink.classList.add('cs-tab-active');
@@ -1172,20 +1196,21 @@ function injectGlobalUI() {
 
   // Dynamic Sidebar Link Activation based on current page pathname
   try {
-    var path = csPageSlug();
-    // a single exam page (/exams/jee-main) lights up "Entrance Exams"
-    if (/^\/exams\/(?!prep\/?$)[^/]+\/?$/.test(window.location.pathname)) path = 'exams';
-    // Commerce links (/commerce/...) light up only on commerce pages, by full path or section
-    // (/commerce/exams/npat lights "Entrance Exams"); every other link only off commerce pages.
-    var onCommerce = /^\/commerce(\/|$)/.test(window.location.pathname);
-    var linkMatches = function (href) {
-      var isCommerce = /^\/commerce(\/|$)/.test(href);
-      if (isCommerce !== onCommerce) return false;
-      if (!isCommerce) return csSlugOf(href) === path;
-      var here = window.location.pathname.replace(/\/+$/, '').toLowerCase();
-      var h = href.split(/[?#]/)[0].replace(/\/+$/, '');
-      return here === h || (h !== '/commerce' && here.indexOf(h + '/') === 0);
+    // The menu entry whose address is the closest match lights up: /engineering/exams/jee-main
+    // lights "Entrance Exams", /engineering/exams/prep its own entry. A home page matches only itself.
+    var clean = function (p) { return p.split(/[?#]/)[0].replace(/\.html$/i, '').replace(/\/+$/, '').toLowerCase() || '/'; };
+    var here = clean(window.location.pathname);
+    var covers = function (href) {
+      if (href.indexOf('#') > -1 || href.charAt(0) !== '/') return false;
+      var h = clean(href);
+      return here === h || (!/^\/(engineering|commerce)?$/.test(h) && here.indexOf(h + '/') === 0);
     };
+    var best = 0;
+    document.querySelectorAll('.sidebar-link[href], .sidebar-sub-link[href]').forEach(function (l) {
+      var h = l.getAttribute('href');
+      if (covers(h)) best = Math.max(best, clean(h).length);
+    });
+    var linkMatches = function (href) { return covers(href) && clean(href).length === best; };
 
     // 1. Activate and highlight dropdown sub-links
     var subLinks = document.querySelectorAll('.sidebar-sub-link');
@@ -1341,7 +1366,7 @@ function populateSidebar() {
       aLink.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg> Admin Panel';
       prof.after(aLink);
 
-      if (adm) adm.innerHTML = '<button onclick="location.href=\'admin.html\'" style="padding:8px 16px; border-radius:12px; font-size:13px; font-weight:700; color:#fff; background:var(--brand); border:none; cursor:pointer">Admin</button>';
+      if (adm) adm.innerHTML = '<button onclick="location.href=\'/admin\'" style="padding:8px 16px; border-radius:12px; font-size:13px; font-weight:700; color:#fff; background:var(--brand); border:none; cursor:pointer">Admin</button>';
     }
 
     log.innerHTML = '<button class="sidebar-logout" onclick="doLogout()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg> Logout</button>';
@@ -1375,6 +1400,52 @@ async function renderSidebarNotifs() {
    SESSION & API
    ══════════════════════════════════════════ */
 
+/* ── Stream: 'engineering' or 'commerce' ──
+   A page under /engineering or /commerce belongs to that stream. Elsewhere it is the one saved in
+   the account (chosen at sign-up), or for a guest the one they last browsed in this tab. The common
+   home page belongs to neither. */
+var CS_STREAMS = {
+  engineering: { home: '/engineering/', path: /^\/engineering(\/|$)/ },
+  commerce: { home: '/commerce', path: /^\/commerce(\/|$)/ }
+};
+function csStreamOfPath(path) {
+  for (var k in CS_STREAMS) if (CS_STREAMS[k].path.test(path || '')) return k;
+  return null;
+}
+function csUserStream(user) {
+  if (!user) return null;
+  if (CS_STREAMS.hasOwnProperty(user.stream)) return user.stream;
+  return user.onboardedAt ? 'engineering' : null; // signed up before commerce existed
+}
+function csLastStream() {
+  try { var v = sessionStorage.getItem('cs_stream'); return CS_STREAMS.hasOwnProperty(v) ? v : null; } catch (e) { return null; }
+}
+function csStream() {
+  var here = csStreamOfPath(window.location.pathname);
+  if (here) { try { sessionStorage.setItem('cs_stream', here); } catch (e) {} return here; }
+  var mine = csUserStream(getSession());
+  if (mine) return mine;
+  return /^\/(index(\.html)?)?$/.test(window.location.pathname) ? null : csLastStream();
+}
+function csHomeFor(user) {
+  var st = csUserStream(user);
+  return st ? CS_STREAMS[st].home : AUTH_CONFIG.HOME_PAGE;
+}
+// Switching stream in the menu also updates the account, so the next visit opens the right home page
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('.cs-stream-switch a[data-stream]');
+  var user = a && getSession();
+  var next = a && a.getAttribute('data-stream');
+  if (!user || !user.id || csUserStream(user) === next) return;
+  user.stream = next;
+  setSession(user);
+  if (e.ctrlKey || e.metaKey || e.shiftKey || typeof authApi !== 'function') return;
+  e.preventDefault();
+  var go = function () { if (go.done) return; go.done = true; window.location.href = a.getAttribute('href'); };
+  setTimeout(go, 1500); // never hold the visitor up for a slow save
+  Promise.resolve(authApi('updateUser', { id: user.id, stream: next })).then(go, go);
+});
+
 function getSession() { try { return JSON.parse(localStorage.getItem(AUTH_CONFIG.SESSION_KEY)); } catch (e) { return null; } }
 function setSession(user) { localStorage.setItem(AUTH_CONFIG.SESSION_KEY, JSON.stringify(user)); }
 function clearSession() { localStorage.removeItem(AUTH_CONFIG.SESSION_KEY); }
@@ -1384,6 +1455,7 @@ function doLogout() {
   if (typeof firebase !== 'undefined' && typeof firebase.auth === 'function') {
     firebase.auth().signOut().catch(console.error);
   }
+  try { sessionStorage.removeItem('cs_stream'); } catch (e) {}
   window.location.href = AUTH_CONFIG.HOME_PAGE;
 }
 function escAuth(s) { return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -1539,6 +1611,12 @@ function initAuth(opts) {
         }
         if (userData.email && userData.email !== session.email) {
           session.email = userData.email;
+          updated = true;
+        }
+
+        // Sync the chosen stream (switched on another device)
+        if (CS_STREAMS.hasOwnProperty(userData.stream) && userData.stream !== session.stream) {
+          session.stream = userData.stream;
           updated = true;
         }
 
@@ -1718,7 +1796,7 @@ async function renderNotifBell() {
             ${isRead ? '' : '<span style="width:7px;height:7px;background:var(--brand);border-radius:50%"></span>'}${escAuth(n.title)}
           </div>
           <div style="font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4">${escAuth(n.message)}</div>
-          ${n.link ? `<a href="${escAuth(n.link)}" style="display:inline-block;margin-top:10px;font-size:12px;font-weight:800;color:var(--brand);text-decoration:none">Explore Now →</a>` : ''}
+          ${n.link ? `<a href="${escAuth(/^(https?:|\/|#|mailto:|tel:)/i.test(n.link) ? n.link : '/' + n.link)}" style="display:inline-block;margin-top:10px;font-size:12px;font-weight:800;color:var(--brand);text-decoration:none">Explore Now →</a>` : ''}
         </div>`;
       }).join('');
     }
@@ -2127,9 +2205,10 @@ window.logUserPortalActivity = async function (action, details) {
   window.__csAssistantLoader = true;
   function inject() {
     if (document.getElementById('cs-assistant-widget')) return;
+    if (csStream() === 'commerce') return; // it only answers from engineering data
     var s = document.createElement('script');
     s.id = 'cs-assistant-widget';
-    s.src = '/cs-assistant-widget.js?v=5';
+    s.src = '/cs-assistant-widget.js?v=6';
     s.async = true;
     document.body.appendChild(s);
   }

@@ -4,13 +4,13 @@
 <head>
 <!--seo:head-->
 <meta charset="UTF-8">
-<title>Engineering Counselling 2027: Predictors &amp; Cutoffs, plus Commerce</title>
-<meta name="description" content="Engineering counselling 2027: college predictors and cutoffs for MHT-CET, JoSAA, CSAB, COMEDK, DSE and Manipal MET, plus commerce admissions, CA and CFA.">
+<title>Engineering &amp; Commerce Admissions 2027 | College Simplified</title>
+<meta name="description" content="Engineering and commerce admissions 2027: college predictors and cutoffs for MHT-CET, JoSAA, COMEDK and DSE, plus BBA, BMS, CUET, IPMAT, CA and CFA.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="canonical" href="https://counselling.collegesimplified.in/">
 <link rel="icon" type="image/png" href="/favicon.png">
-<meta property="og:title" content="Engineering Counselling 2027: Predictors &amp; Cutoffs, plus Commerce">
-<meta property="og:description" content="Engineering counselling 2027: college predictors and cutoffs for MHT-CET, JoSAA, CSAB, COMEDK, DSE and Manipal MET, plus commerce admissions, CA and CFA.">
+<meta property="og:title" content="Engineering &amp; Commerce Admissions 2027 | College Simplified">
+<meta property="og:description" content="Engineering and commerce admissions 2027: college predictors and cutoffs for MHT-CET, JoSAA, COMEDK and DSE, plus BBA, BMS, CUET, IPMAT, CA and CFA.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://counselling.collegesimplified.in/">
 <meta property="og:site_name" content="College Simplified">
@@ -19,7 +19,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://counselling.collegesimplified.in/#organization", "name": "College Simplified", "alternateName": "Concept Simplified", "url": "https://counselling.collegesimplified.in/", "logo": {"@type": "ImageObject", "url": "https://counselling.collegesimplified.in/logo.png", "width": 512, "height": 512}, "sameAs": ["https://www.collegesimplified.in/", "https://www.conceptsimplified.in/", "https://play.google.com/store/apps/details?id=co.mark.vvzmn", "https://apps.apple.com/in/app/myinstitute/id1472483563", "https://www.instagram.com/college_simplified/", "https://youtube.com/@conceptsimplified"]}, {"@type": "WebSite", "@id": "https://counselling.collegesimplified.in/#website", "name": "College Simplified", "url": "https://counselling.collegesimplified.in/", "inLanguage": "en-IN", "publisher": {"@id": "https://counselling.collegesimplified.in/#organization"}}, {"@type": "WebPage", "@id": "https://counselling.collegesimplified.in/", "url": "https://counselling.collegesimplified.in/", "name": "Engineering Counselling 2027: Predictors & Cutoffs, plus Commerce", "description": "Engineering counselling 2027: college predictors and cutoffs for MHT-CET, JoSAA, CSAB, COMEDK, DSE and Manipal MET, plus commerce admissions, CA and CFA.", "inLanguage": "en-IN", "dateModified": "2026-12-18", "isPartOf": {"@id": "https://counselling.collegesimplified.in/#website"}, "publisher": {"@id": "https://counselling.collegesimplified.in/#organization"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://counselling.collegesimplified.in/#organization", "name": "College Simplified", "alternateName": "Concept Simplified", "url": "https://counselling.collegesimplified.in/", "logo": {"@type": "ImageObject", "url": "https://counselling.collegesimplified.in/logo.png", "width": 512, "height": 512}, "sameAs": ["https://www.collegesimplified.in/", "https://www.conceptsimplified.in/", "https://play.google.com/store/apps/details?id=co.mark.vvzmn", "https://apps.apple.com/in/app/myinstitute/id1472483563", "https://www.instagram.com/college_simplified/", "https://youtube.com/@conceptsimplified"]}, {"@type": "WebSite", "@id": "https://counselling.collegesimplified.in/#website", "name": "College Simplified", "url": "https://counselling.collegesimplified.in/", "inLanguage": "en-IN", "publisher": {"@id": "https://counselling.collegesimplified.in/#organization"}}, {"@type": "WebPage", "@id": "https://counselling.collegesimplified.in/", "url": "https://counselling.collegesimplified.in/", "name": "Engineering & Commerce Admissions 2027 | College Simplified", "description": "Engineering and commerce admissions 2027: college predictors and cutoffs for MHT-CET, JoSAA, COMEDK and DSE, plus BBA, BMS, CUET, IPMAT, CA and CFA.", "inLanguage": "en-IN", "dateModified": "2026-12-20", "isPartOf": {"@id": "https://counselling.collegesimplified.in/#website"}, "publisher": {"@id": "https://counselling.collegesimplified.in/#organization"}}]}</script>
 <link rel="stylesheet" href="/seo/seo.css">
 <!--/seo:head-->
     <meta name="google-site-verification" content="yeirvMDC7sVnbJpUDbLnR-iulQYchIZflW-TpoPCBSo" />
@@ -1445,6 +1445,19 @@
             }
         }
     </style>
+    <script>
+        // Signed-in students go straight to the home page of the stream they chose (see csUserStream in
+        // shared_auth.js). Old links to /#latest-notices open the notices on the engineering home page.
+        (function () {
+            try {
+                var q = location.search, u = JSON.parse(localStorage.getItem('cs_unified_session') || 'null');
+                if (/[?&]reset=/.test(q)) return;
+                var to = location.hash === '#latest-notices' ? '/engineering/'
+                    : u && (u.stream === 'commerce' ? '/commerce' : (u.stream === 'engineering' || u.onboardedAt) ? '/engineering/' : '');
+                if (to) location.replace(to + q + location.hash);
+            } catch (e) { /* stay on the common home page */ }
+        })();
+    </script>
 </head>
 
 <body>
@@ -1467,23 +1480,166 @@
         <div class="mobile-app-welcome-banner">
             <div class="mawb-card">
                 <p class="mwb-title">Welcome!</p>
-                <p>Explore college predictors, preference builders & counselling tools.</p>
+                <p>Pick engineering or commerce to see your exams, colleges and tools.</p>
             </div>
         </div>
 
+        <section class="hero hero-home">
+            <div class="badge">Admissions 2027</div>
+            <h1>Engineering &amp; Commerce Admissions 2027: <span>Predictors, Cutoffs &amp; Exams</span></h1>
+            <p>Find the colleges your score can get you into, with every entrance exam and date in one place. Pick your stream to begin.</p>
+        </section>
+
+        <!-- Pick a stream: engineering gets about 65% of the row, commerce the rest -->
         <style>
-            .hero-also { display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; padding: 8px 16px; border-radius: 100px; background: var(--white); border: 1px solid #e5e7eb; color: var(--ink); font-size: 0.9rem; font-weight: 600; text-decoration: none; transition: border-color .15s, color .15s; }
-            .hero-also b { color: var(--brand); font-weight: 800; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 1px; }
-            .hero-also:hover { border-color: var(--brand); color: var(--brand); }
-            .hero-also:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
-            @media (max-width: 768px) { .hero-also { margin-top: 16px; font-size: 0.84rem; padding: 7px 14px; } }
+            .streams { max-width: 1200px; margin: 0 auto 64px; padding: 0 20px; display: grid; grid-template-columns: 65fr 35fr; gap: 20px; }
+            .stream { display: flex; flex-direction: column; padding: 32px; border-radius: 24px; border: 1px solid var(--stroke); background: var(--white); box-shadow: var(--shadow); }
+            .stream-eng { border-color: var(--brand); background: linear-gradient(160deg, var(--brand-soft), #fff 55%); }
+            .stream h2 { font-family: 'Lexend', sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(1.4rem, 2.6vw, 1.9rem); line-height: 1.2; margin: 0 0 8px; }
+            .stream p { color: #4b5563; font-size: 0.97rem; line-height: 1.55; margin: 0 0 20px; }
+            .stream-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; }
+            .stream-links a { padding: 8px 14px; border-radius: 999px; background: #fff; border: 1px solid #e5e7eb; color: #374151; font-size: 0.86rem; font-weight: 600; text-decoration: none; transition: border-color .15s, color .15s; }
+            .stream-links a:hover { border-color: var(--brand); color: var(--brand); }
+            .stream-go { margin-top: auto; align-self: flex-start; padding: 13px 24px; border-radius: 12px; font-weight: 700; font-size: 0.95rem; text-decoration: none; border: 1.5px solid var(--brand); color: var(--brand); transition: background .15s; }
+            .stream-eng .stream-go { background: var(--brand); color: #fff; }
+            .stream-go:hover { background: var(--brand-soft); }
+            .stream-eng .stream-go:hover { background: #b91c1c; }
+            .stream a:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+            .home-h { max-width: 1200px; margin: 0 auto 24px; padding: 0 20px; display: flex; justify-content: space-between; align-items: flex-end; gap: 8px 24px; flex-wrap: wrap; }
+            .home-h h2 { font-family: 'Lexend', sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(1.4rem, 2.8vw, 2rem); line-height: 1.2; margin: 0; }
+            .home-h h2 span { color: var(--brand); }
+            .home-h a { font-weight: 700; font-size: 0.92rem; color: var(--brand); text-decoration: none; }
+            .home-h a:hover { text-decoration: underline; }
+            .hero.hero-home { padding: 72px 20px 40px; }
+            .hero.hero-home p { max-width: 680px; }
+            @media (max-width: 900px) { .streams { grid-template-columns: 1fr; gap: 14px; } }
+            @media (max-width: 768px) { .streams { margin: 4px auto 32px; padding: 0 16px; } .stream { padding: 22px 18px; border-radius: 18px; } .stream-go { align-self: stretch; text-align: center; } .home-h { padding: 0 16px; margin-bottom: 14px; } }
+            @media (prefers-reduced-motion: reduce) { .stream-links a, .stream-go { transition: none; } }
         </style>
-        <section class="hero">
-            <div class="badge">Best Engineering College Predictor</div>
-            <h1>Engineering Counselling 2027: <span>College Predictors</span> & Cutoffs</h1>
-            <p>Explore the best college predictors for MHT-CET, JoSAA, CSAB, and COMEDK. Estimate your admission
-                chances, expected cutoff ranks, and percentile metrics with high-precision analytical tools.</p>
-            <a class="hero-also" href="/commerce"><b>New</b> Commerce admissions 2027: BMS, BBA, CA &amp; CFA <span aria-hidden="true">→</span></a>
+        <section class="streams" aria-label="Choose your stream">
+            <div class="stream stream-eng">
+                <h2>Engineering</h2>
+                <p>College predictors, last year’s cutoffs and preference builders for B.E. and B.Tech admission through MHT-CET, JoSAA, CSAB, COMEDK, DSE and Manipal MET.</p>
+                <div class="stream-links">
+                    <a href="/engineering/mht_cet_college_predictor">MHT-CET predictor</a>
+                    <a href="/engineering/josaa">JoSAA predictor</a>
+                    <a href="/engineering/comedk_predictor">COMEDK predictor</a>
+                    <a href="/engineering/colleges/">College cutoffs</a>
+                    <a href="/engineering/exams">Entrance exams</a>
+                    <a href="/engineering/calendar">Exam calendar</a>
+                </div>
+                <a class="stream-go" href="/engineering/">Go to Engineering →</a>
+            </div>
+            <div class="stream">
+                <h2>Commerce</h2>
+                <p>Entrance exams, colleges and dates for BBA, BMS, B.Com, IPM and law, plus CA, CS, CMA and CFA.</p>
+                <div class="stream-links">
+                    <a href="/commerce/exams">Entrance exams</a>
+                    <a href="/commerce/colleges">Colleges</a>
+                    <a href="/commerce/professional-courses">CA, CMA, CFA</a>
+                </div>
+                <a class="stream-go" href="/commerce">Go to Commerce →</a>
+            </div>
+        </section>
+
+        <div class="home-h"><h2>Engineering <span>college predictors</span></h2><a href="/engineering/">All engineering tools →</a></div>
+        <section class="grid">
+            <a href="/engineering/cet-landing" class="choice-card">
+                <div class="card-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                        <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5" />
+                    </svg>
+                </div>
+                <div>
+                    <h2>MHT-CET College Predictor</h2>
+                    <p>High-precision MHT-CET college predictor, marks vs percentile converters, state merit rank
+                        estimators, and official DTE cutoff analysis for Maharashtra engineering colleges.</p>
+                </div>
+                <div class="card-footer">Explore MHT-CET Predictor <span>→</span></div>
+            </a>
+
+            <div class="choice-card choice-card-split">
+                <a href="/engineering/josaa-landing" class="card-half">
+                    <div class="card-icon" style="flex-shrink: 0;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h2>JoSAA College Predictor</h2>
+                        <p style="margin-top: 8px;">Advanced JoSAA college predictor, choice filling preference list
+                            builder, and round-wise opening/closing ranks for IITs, NITs, IIITs, and GFTIs.</p>
+                    </div>
+                    <div class="card-footer">Run JoSAA Predictor <span>→</span></div>
+                </a>
+                <a href="/engineering/csab-landing" class="card-half">
+                    <div class="card-icon" style="flex-shrink: 0;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h2>CSAB College Predictor</h2>
+                        <p style="margin-top: 8px;">Find vacant seats and predict NIT/IIIT/GFTI admissions in CSAB
+                            special rounds using our CSAB spot round college predictor.</p>
+                    </div>
+                    <div class="card-footer">Run CSAB Predictor <span>→</span></div>
+                </a>
+            </div>
+
+            <a href="/engineering/dse-landing" class="choice-card">
+                <div class="card-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                        <path d="M7 9.5V14c0 1.5 2.5 3 5 3s5-1.5 5-3V9.5" />
+                        <path d="M2 17l10 5 10-5" />
+                    </svg>
+                </div>
+                <div>
+                    <h2>DSE College Predictor</h2>
+                    <p>High-precision Direct Second Year Engineering (DSE) college predictor, cutoff checker, and
+                        comparison tools using official DTE cutoff data for Diploma students in Maharashtra.</p>
+                </div>
+                <div class="card-footer">Explore DSE Predictor <span>→</span></div>
+            </a>
+
+            <a href="/engineering/comedk-landing" class="choice-card">
+                <div class="card-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                    </svg>
+                </div>
+                <div>
+                    <h2>COMEDK College Predictor</h2>
+                    <p>Accurate COMEDK college predictor and cutoff rank checker for COMEDK UGET counselling across top
+                        engineering colleges in Karnataka.</p>
+                </div>
+                <div class="card-footer">Explore COMEDK Predictor <span>→</span></div>
+            </a>
+
+            <a href="/engineering/manipal_cutoff" class="choice-card">
+                <div class="card-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                        <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5" />
+                    </svg>
+                </div>
+                <div>
+                    <h2>Manipal MET College Predictor</h2>
+                    <p>Analyze Manipal MET cutoff ranks across MIT Manipal, MIT Bengaluru, MUJ Jaipur, and SMIT Sikkim
+                        for all admission rounds.</p>
+                </div>
+                <div class="card-footer">View MET Predictor <span>→</span></div>
+            </a>
         </section>
 
         <!-- Journey: exams → prep → colleges → branches -->
@@ -1522,11 +1678,93 @@
         <section class="journey" aria-labelledby="journey-title">
             <h2 id="journey-title">Everything from Class 12 <span>to your first day of engineering college.</span></h2>
             <ol class="jn-steps">
-                <li><a href="/exams"><span class="jn-num">01</span><h3>Entrance exams</h3><p>2027 dates, pattern and accepting colleges for JEE, MHT-CET, COMEDK, BITSAT and more.</p><span class="jn-go">See exam dates →</span></a></li>
-                <li><a href="/exams/prep"><span class="jn-num">02</span><h3>Entrance prep</h3><p>Section weightage and paper pattern, so you know where your study hours count.</p><span class="jn-go">Start preparing →</span></a></li>
-                <li><a href="/colleges/"><span class="jn-num">03</span><h3>Colleges</h3><p>Last year’s cutoffs, fees and placements, college by college.</p><span class="jn-go">Explore colleges →</span></a></li>
-                <li><a href="/career_library"><span class="jn-num">04</span><h3>Branches</h3><p>What each engineering branch covers and the careers it leads to.</p><span class="jn-go">Explore branches →</span></a></li>
+                <li><a href="/engineering/exams"><span class="jn-num">01</span><h3>Entrance exams</h3><p>2027 dates, pattern and accepting colleges for JEE, MHT-CET, COMEDK, BITSAT and more.</p><span class="jn-go">See exam dates →</span></a></li>
+                <li><a href="/engineering/exams/prep"><span class="jn-num">02</span><h3>Entrance prep</h3><p>Section weightage and paper pattern, so you know where your study hours count.</p><span class="jn-go">Start preparing →</span></a></li>
+                <li><a href="/engineering/colleges/"><span class="jn-num">03</span><h3>Colleges</h3><p>Last year’s cutoffs, fees and placements, college by college.</p><span class="jn-go">Explore colleges →</span></a></li>
+                <li><a href="/engineering/career_library"><span class="jn-num">04</span><h3>Branches</h3><p>What each engineering branch covers and the careers it leads to.</p><span class="jn-go">Explore branches →</span></a></li>
             </ol>
+        </section>
+
+        <!-- Commerce admissions: the second part of the page -->
+        <style>
+            .commerce-home { max-width: 1200px; margin: 0 auto 56px; padding: 0 20px; }
+            .commerce-home-hdr { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px 24px; flex-wrap: wrap; margin-bottom: 20px; }
+            .commerce-home h2 { font-family: 'Lexend', sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(1.4rem, 2.8vw, 2rem); line-height: 1.2; color: var(--ink); margin: 0 0 6px; }
+            .commerce-home h2 span { color: var(--brand); }
+            .commerce-home-hdr p { margin: 0; color: var(--muted); font-size: 0.95rem; max-width: 640px; line-height: 1.5; }
+            .commerce-home-all { font-weight: 700; font-size: 0.92rem; color: var(--brand); text-decoration: none; white-space: nowrap; }
+            .commerce-home-all:hover { text-decoration: underline; }
+            .commerce-home ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+            .commerce-home li a { display: flex; flex-direction: column; height: 100%; padding: 20px; border-radius: 14px; background: var(--white); border: 1px solid #e5e7eb; color: var(--ink); text-decoration: none; transition: border-color .15s, box-shadow .15s; }
+            .commerce-home li a:hover { border-color: var(--brand); box-shadow: 0 6px 18px rgba(17, 24, 39, 0.06); }
+            .commerce-home li a:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+            .commerce-home h3 { font-family: 'Lexend', sans-serif; font-size: 1.05rem; font-weight: 700; margin: 0 0 4px; }
+            .commerce-home li p { margin: 0; font-size: 0.88rem; line-height: 1.45; color: var(--muted); }
+            .commerce-home .cm-go { margin-top: auto; padding-top: 14px; font-size: 0.86rem; font-weight: 700; color: var(--brand); }
+            @media (max-width: 1024px) { .commerce-home ul { grid-template-columns: repeat(2, 1fr); } }
+            @media (max-width: 768px) { .commerce-home { margin: 0 auto 32px; padding: 0 16px; } .commerce-home ul { grid-template-columns: 1fr; gap: 10px; } .commerce-home li a { padding: 16px; } }
+            @media (prefers-reduced-motion: reduce) { .commerce-home li a { transition: none; } }
+            .commerce-quick { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 14px; }
+            .commerce-quick > div { padding: 18px 20px; border-radius: 14px; background: var(--white); border: 1px solid #e5e7eb; }
+            .commerce-quick h3 { font-family: 'Lexend', sans-serif; font-size: 0.98rem; font-weight: 700; margin: 0 0 4px; color: var(--ink); }
+            .commerce-quick p { margin: 0 0 12px; font-size: 0.86rem; line-height: 1.45; color: var(--muted); }
+            .commerce-quick .cq-links { display: flex; flex-wrap: wrap; gap: 8px; }
+            .commerce-quick .cq-links a { display: inline-flex; align-items: center; padding: 6px 12px; border-radius: 999px; background: #f3f4f6; color: #374151; font-size: 0.84rem; font-weight: 600; text-decoration: none; transition: background .15s, color .15s; }
+            .commerce-quick .cq-links a:hover { background: var(--brand-soft, #fef2f2); color: var(--brand); }
+            .commerce-quick .cq-links a:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+            .commerce-quick .cq-label { width: 100%; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-top: 4px; }
+            @media (max-width: 768px) { .commerce-quick { grid-template-columns: 1fr; gap: 10px; } .commerce-quick > div { padding: 16px; } }
+            @media (prefers-reduced-motion: reduce) { .commerce-quick .cq-links a { transition: none; } }
+        </style>
+        <section class="commerce-home" aria-labelledby="commerce-home-title">
+            <div class="commerce-home-hdr">
+                <div>
+                    <h2 id="commerce-home-title">Commerce Admissions <span>2027</span></h2>
+                    <p>Entrance exams from CUET and IPMAT to NPAT, colleges and dates for BMS, BBA, B.Com, IPM and law, plus CA, CS, CMA and CFA explained.</p>
+                </div>
+                <a class="commerce-home-all" href="/commerce">Open the commerce hub →</a>
+            </div>
+            <ul>
+                <li><a href="/commerce/exams"><h3>Commerce entrance exams</h3><p>CUET UG, IPMAT, NPAT, SET, MAH BBA/BMS CET and more: 2027 dates, pattern and accepting colleges.</p><span class="cm-go">See exam dates →</span></a></li>
+                <li><a href="/commerce/professional-courses"><h3>CA, CS, CMA, CFA &amp; more</h3><p>Eligibility, levels, papers, exam months, fees and duration for every professional course, side by side.</p><span class="cm-go">Compare courses →</span></a></li>
+                <li><a href="/commerce/colleges"><h3>Commerce colleges</h3><p>IIMs, Delhi University, Symbiosis, Christ and Mumbai colleges: courses, how you get in and admission dates.</p><span class="cm-go">Explore colleges →</span></a></li>
+                <li><a href="/commerce/calendar"><h3>Admissions calendar</h3><p>Every application, exam, result and merit-list date for 2027-28, in order.</p><span class="cm-go">See what’s due →</span></a></li>
+            </ul>
+            <div class="commerce-quick">
+                <div>
+                    <h3>Top commerce entrance exams 2027</h3>
+                    <p>National tests for Delhi University and the IIMs, and the main university and Mumbai tests.</p>
+                    <div class="cq-links">
+                        <a href="/commerce/exams/cuet-ug">CUET UG</a>
+                        <a href="/commerce/exams/ipmat-indore">IPMAT Indore</a>
+                        <a href="/commerce/exams/ipmat-rohtak">IPMAT Rohtak</a>
+                        <a href="/commerce/exams/jipmat">JIPMAT</a>
+                        <a href="/commerce/exams/npat">NPAT</a>
+                        <a href="/commerce/exams/symbiosis-set">Symbiosis SET</a>
+                        <a href="/commerce/exams/christ-et">Christ ET</a>
+                        <a href="/commerce/exams/ipu-cet">IPU CET</a>
+                        <a href="/commerce/exams/mah-bba-bms-cet">MAH BBA/BMS CET</a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Courses after 12th commerce</h3>
+                    <p>Degrees with their colleges and entrance routes, and the professional courses you can start alongside.</p>
+                    <div class="cq-links">
+                        <span class="cq-label">Degrees</span>
+                        <a href="/commerce/streams/commerce">BBA</a>
+                        <a href="/commerce/streams/commerce">BMS</a>
+                        <a href="/commerce/streams/commerce">B.Com</a>
+                        <a href="/commerce/colleges/iim-indore">IPM at IIMs</a>
+                        <a href="/commerce/streams/law">BBA LL.B.</a>
+                        <span class="cq-label">Professional courses</span>
+                        <a href="/commerce/professional-courses/ca">CA</a>
+                        <a href="/commerce/professional-courses/cs">CS</a>
+                        <a href="/commerce/professional-courses/cma">CMA</a>
+                        <a href="/commerce/professional-courses/cfa">CFA</a>
+                        <a href="/commerce/professional-courses/acca">ACCA</a>
+                    </div>
+                </div>
+            </div>
         </section>
 
         <!-- WhatsApp group CTA -->
@@ -1584,406 +1822,6 @@
                     Join WhatsApp Group
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                 </a>
-            </div>
-        </section>
-
-        <div class="mobile-section-label">
-            <p class="msl-title">Predictors</p>
-            <a href="#latest-notices">View all</a>
-        </div>
-
-        <section class="grid">
-            <style>
-              .choice-card-2026 {
-                border: 2px solid #dc2626 !important;
-                box-shadow: 0 4px 20px rgba(220, 38, 38, 0.12) !important;
-                position: relative;
-                overflow: hidden;
-              }
-              .choice-card-2026::before {
-                content: '';
-                position: absolute;
-                top: 0;
-                left: 0;
-                right: 0;
-                height: 4px;
-                background: linear-gradient(90deg, #dc2626, #ef4444, #f87171);
-              }
-              .choice-card-2026:hover {
-                transform: translateY(-12px) !important;
-                box-shadow: 0 20px 40px rgba(220, 38, 38, 0.2) !important;
-                border-color: #b91c1c !important;
-              }
-              .choice-card-2026 .card-icon {
-                background: #fef2f2 !important;
-                color: #dc2626 !important;
-              }
-              .new-2026-badge-main {
-                display: inline-flex;
-                align-items: center;
-                gap: 5px;
-                background: linear-gradient(135deg, #dc2626, #b91c1c);
-                color: #fff;
-                padding: 4px 12px;
-                border-radius: 100px;
-                font-size: 11px;
-                font-weight: 800;
-                letter-spacing: 1px;
-                margin-left: 8px;
-                vertical-align: middle;
-                animation: badge-pulse-main 2s ease-in-out infinite;
-              }
-              @keyframes badge-pulse-main {
-                0%, 100% { box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.4); }
-                50% { box-shadow: 0 0 0 8px rgba(220, 38, 38, 0); }
-              }
-            </style>
-
-
-
-            <a href="/cet-landing" class="choice-card">
-                <div class="card-icon">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-                        <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5" />
-                    </svg>
-                </div>
-                <div>
-                    <h2>MHT-CET College Predictor</h2>
-                    <p>High-precision MHT-CET college predictor, marks vs percentile converters, state merit rank
-                        estimators, and official DTE cutoff analysis for Maharashtra engineering colleges.</p>
-                </div>
-                <div class="card-footer">Explore MHT-CET Predictor <span>→</span></div>
-            </a>
-
-            <a href="/dse-landing" class="choice-card">
-                <div class="card-icon">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M12 2L2 7l10 5 10-5-10-5z" />
-                        <path d="M7 9.5V14c0 1.5 2.5 3 5 3s5-1.5 5-3V9.5" />
-                        <path d="M2 17l10 5 10-5" />
-                    </svg>
-                </div>
-                <div>
-                    <h2>DSE College Predictor</h2>
-                    <p>High-precision Direct Second Year Engineering (DSE) college predictor, cutoff checker, and
-                        comparison tools using official DTE cutoff data for Diploma students in Maharashtra.</p>
-                </div>
-                <div class="card-footer">Explore DSE Predictor <span>→</span></div>
-            </a>
-
-            <div class="choice-card choice-card-split">
-                <a href="/josaa-landing" class="card-half">
-                    <div class="card-icon" style="flex-shrink: 0;">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="10" />
-                            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
-                        </svg>
-                    </div>
-                    <div>
-                        <h2>JoSAA College Predictor</h2>
-                        <p style="margin-top: 8px;">Advanced JoSAA college predictor, choice filling preference list
-                            builder, and round-wise opening/closing ranks for IITs, NITs, IIITs, and GFTIs.</p>
-                    </div>
-                    <div class="card-footer">Run JoSAA Predictor <span>→</span></div>
-                </a>
-                <a href="/csab-landing" class="card-half">
-                    <div class="card-icon" style="flex-shrink: 0;">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
-                        </svg>
-                    </div>
-                    <div>
-                        <h2>CSAB College Predictor</h2>
-                        <p style="margin-top: 8px;">Find vacant seats and predict NIT/IIIT/GFTI admissions in CSAB
-                            special rounds using our CSAB spot round college predictor.</p>
-                    </div>
-                    <div class="card-footer">Run CSAB Predictor <span>→</span></div>
-                </a>
-            </div>
-
-            <a href="/comedk-landing" class="choice-card">
-                <div class="card-icon">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <path
-                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                    </svg>
-                </div>
-                <div>
-                    <h2>COMEDK College Predictor</h2>
-                    <p>Accurate COMEDK college predictor and cutoff rank checker for COMEDK UGET counselling across top
-                        engineering colleges in Karnataka.</p>
-                </div>
-                <div class="card-footer">Explore COMEDK Predictor <span>→</span></div>
-            </a>
-
-            <a href="/manipal_cutoff" class="choice-card">
-                <div class="card-icon">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-                        <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5" />
-                    </svg>
-                </div>
-                <div>
-                    <h2>Manipal MET College Predictor</h2>
-                    <p>Analyze Manipal MET cutoff ranks across MIT Manipal, MIT Bengaluru, MUJ Jaipur, and SMIT Sikkim
-                        for all admission rounds.</p>
-                </div>
-                <div class="card-footer">View MET Predictor <span>→</span></div>
-            </a>
-
-            <a href="/non-cap-admissions" class="choice-card">
-                <div class="card-icon">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2.5">
-                        <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" />
-                    </svg>
-                </div>
-                <div>
-                    <h2>NON-CAP & Vacancy Admissions</h2>
-                    <p>Information and updates regarding institutional level admissions and spot round vacancy seats.
-                    </p>
-                </div>
-                <div class="card-footer">Check Vacancies <span>→</span></div>
-            </a>
-
-            <a href="/document_checklist" class="choice-card">
-                <div class="card-icon">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2.5">
-                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                        <polyline points="14 2 14 8 20 8" />
-                        <line x1="16" y1="13" x2="8" y2="13" />
-                        <line x1="16" y1="17" x2="8" y2="17" />
-                        <polyline points="10 9 9 9 8 9" />
-                    </svg>
-                </div>
-                <div>
-                    <h2>Counselling Document Checklist</h2>
-                    <p>Manage and track all required documents for your category to ensure a smooth CAP round admission
-                        process.</p>
-                </div>
-                <div class="card-footer">Start Checklist <span>→</span></div>
-            </a>
-
-            <a href="/tools" class="choice-card">
-                <div class="card-icon" style="background:#eff6ff;color:#2563eb">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
-                    </svg>
-                </div>
-                <div>
-                    <h2>Free Image & PDF Tools</h2>
-                    <p>Compress, resize, crop, and convert images. Merge, split, rotate, and create PDFs — all 100% free and private in your browser.</p>
-                </div>
-                <div class="card-footer" style="color:#2563eb">Explore Tools <span>→</span></div>
-            </a>
-        </section>
-
-        <!-- Promotional Banners Grid Wrapper -->
-        <div class="promotional-banners-wrapper">
-
-            <!-- Community Discussion Section -->
-            <section class="community-section">
-                <div class="community-container">
-                    <div class="community-image-wrapper">
-                        <img src="/COMMUNITY/community.webp" alt="Students discussing admissions in the College Simplified community" class="community-img" width="1200" height="800" loading="lazy" decoding="async">
-                    </div>
-                    <div class="community-content">
-                        <div class="community-text-group">
-                            <span class="community-badge">Community Groups</span>
-                            <h2>Worried about spot rounds? Discuss in the community</h2>
-                            <p>Join our active community group to discuss vacancy seats, cutoff trends, and spot round allotment updates with fellow engineering aspirants.</p>
-                        </div>
-                        <div class="community-buttons">
-                            <a href="https://www.conceptsimplified.in/community" target="_blank" class="community-btn community-btn-primary">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                                    <circle cx="9" cy="7" r="4"></circle>
-                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                                </svg>
-                                Join Community Discussion
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </div>
-
-        <section class="notices-section" id="latest-notices">
-            <div class="section-hdr">
-                <h2>Latest Updates</h2>
-            </div>
-            <div class="notices-grid" id="noticesContainer">
-                <div style="text-align:center; padding:40px; color:var(--muted)">Syncing with server...</div>
-            </div>
-        </section>
-
-        <!-- Tools Guide Section -->
-        <style>
-            .tools-guide-section {
-                max-width: 1200px;
-                margin: 0 auto 100px;
-                padding: 0 20px;
-            }
-
-            .tools-guide-section h2 {
-                font-family: 'Lexend', sans-serif;
-                font-weight: 800;
-                font-size: 28px;
-                letter-spacing: -0.02em;
-                margin-bottom: 32px;
-                display: flex;
-                align-items: center;
-                gap: 12px;
-                color: var(--ink);
-            }
-
-            .tools-guide-grid {
-                display: grid;
-                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-                gap: 28px;
-            }
-
-            .tool-guide-card {
-                background: var(--card);
-                border: 1px solid var(--stroke);
-                border-radius: 24px;
-                padding: 32px;
-                box-shadow: var(--shadow);
-                transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-                display: flex;
-                flex-direction: column;
-                gap: 16px;
-                text-align: left;
-            }
-
-            .tool-guide-card:hover {
-                border-color: var(--brand);
-                transform: translateY(-4px);
-                box-shadow: var(--shadow-lg);
-            }
-
-            .tool-guide-card-icon {
-                width: 48px;
-                height: 48px;
-                border-radius: 16px;
-                background: var(--brand-soft);
-                color: var(--brand);
-                display: grid;
-                place-items: center;
-                flex-shrink: 0;
-            }
-
-            .tool-guide-card h3 {
-                font-family: 'Lexend', sans-serif;
-                font-weight: 700;
-                font-size: 18px;
-                color: var(--ink);
-                margin: 0;
-            }
-
-            .tool-guide-card ul {
-                list-style: none;
-                display: flex;
-                flex-direction: column;
-                gap: 12px;
-                padding: 0;
-                margin: 0;
-            }
-
-            .tool-guide-card li {
-                font-size: 13.5px;
-                color: var(--ink2);
-                line-height: 1.5;
-                position: relative;
-                padding-left: 24px;
-            }
-
-            .tool-guide-card li::before {
-                content: "✓";
-                position: absolute;
-                left: 0;
-                top: 0;
-                color: var(--brand);
-                font-weight: 800;
-                font-size: 13.5px;
-            }
-        </style>
-        <section class="tools-guide-section">
-            <h2>
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2.5"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="12" cy="12" r="10" />
-                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
-                    <line x1="12" y1="17" x2="12.01" y2="17" />
-                </svg>
-                How to Use Our Counselling Tools
-            </h2>
-            <div class="tools-guide-grid">
-                <div class="tool-guide-card">
-                    <div class="tool-guide-card-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="3" y="3" width="18" height="18" rx="2" />
-                            <path d="M3 9h18" />
-                            <path d="M9 21V9" />
-                        </svg>
-                    </div>
-                    <h3>Preference Builders</h3>
-                    <ul>
-                        <li>Input your rank and details to generate a customized list of best-fit colleges matching your
-                            category, region, and branches.</li>
-                        <li>Organize choices using mouse drag-and-drop or touch-drag on mobile devices.</li>
-                        <li>Export your finalized choice list directly as a formatted Excel sheet or print-ready PDF.
-                        </li>
-                    </ul>
-                </div>
-                <div class="tool-guide-card">
-                    <div class="tool-guide-card-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
-                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
-                        </svg>
-                    </div>
-                    <h3>Template Gallery</h3>
-                    <ul>
-                        <li>Browse built-in preference list templates curated by our expert counselors.</li>
-                        <li>Find templates categorized by ranks, percentiles, regions, and specific branch preferences.
-                        </li>
-                        <li>Click to import any template directly into your preference list as a solid baseline.</li>
-                    </ul>
-                </div>
-                <div class="tool-guide-card">
-                    <div class="tool-guide-card-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                            <polyline points="14 2 14 8 20 8" />
-                            <line x1="16" y1="13" x2="8" y2="13" />
-                            <line x1="16" y1="17" x2="8" y2="17" />
-                            <polyline points="10 9 9 9 8 9" />
-                        </svg>
-                    </div>
-                    <h3>Document Checklists</h3>
-                    <ul>
-                        <li>View category-wise lists of mandatory and optional certificates required during
-                            verification.</li>
-                        <li>Mark documents as completed, pending, or not applicable to keep track of your paperwork
-                            progress.</li>
-                        <li>Ensure all eligibility papers are ready beforehand to avoid rejections at physical or
-                            digital reporting centers.</li>
-                    </ul>
-                </div>
             </div>
         </section>
 
@@ -2153,143 +1991,6 @@
             </div>
         </section>
 
-        <!-- Commerce admissions: a smaller second section, after the engineering tools -->
-        <style>
-            .commerce-home { max-width: 1200px; margin: 0 auto 56px; padding: 0 20px; }
-            .commerce-home-hdr { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px 24px; flex-wrap: wrap; margin-bottom: 20px; }
-            .commerce-home h2 { font-family: 'Lexend', sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(1.4rem, 2.8vw, 2rem); line-height: 1.2; color: var(--ink); margin: 0 0 6px; }
-            .commerce-home h2 span { color: var(--brand); }
-            .commerce-home-hdr p { margin: 0; color: var(--muted); font-size: 0.95rem; max-width: 640px; line-height: 1.5; }
-            .commerce-home-all { font-weight: 700; font-size: 0.92rem; color: var(--brand); text-decoration: none; white-space: nowrap; }
-            .commerce-home-all:hover { text-decoration: underline; }
-            .commerce-home ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
-            .commerce-home li a { display: flex; flex-direction: column; height: 100%; padding: 20px; border-radius: 14px; background: var(--white); border: 1px solid #e5e7eb; color: var(--ink); text-decoration: none; transition: border-color .15s, box-shadow .15s; }
-            .commerce-home li a:hover { border-color: var(--brand); box-shadow: 0 6px 18px rgba(17, 24, 39, 0.06); }
-            .commerce-home li a:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
-            .commerce-home h3 { font-family: 'Lexend', sans-serif; font-size: 1.05rem; font-weight: 700; margin: 0 0 4px; }
-            .commerce-home li p { margin: 0; font-size: 0.88rem; line-height: 1.45; color: var(--muted); }
-            .commerce-home .cm-go { margin-top: auto; padding-top: 14px; font-size: 0.86rem; font-weight: 700; color: var(--brand); }
-            @media (max-width: 1024px) { .commerce-home ul { grid-template-columns: repeat(2, 1fr); } }
-            @media (max-width: 768px) { .commerce-home { margin: 0 auto 32px; padding: 0 16px; } .commerce-home ul { grid-template-columns: 1fr; gap: 10px; } .commerce-home li a { padding: 16px; } }
-            @media (prefers-reduced-motion: reduce) { .commerce-home li a { transition: none; } }
-            .commerce-quick { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 14px; }
-            .commerce-quick > div { padding: 18px 20px; border-radius: 14px; background: var(--white); border: 1px solid #e5e7eb; }
-            .commerce-quick h3 { font-family: 'Lexend', sans-serif; font-size: 0.98rem; font-weight: 700; margin: 0 0 4px; color: var(--ink); }
-            .commerce-quick p { margin: 0 0 12px; font-size: 0.86rem; line-height: 1.45; color: var(--muted); }
-            .commerce-quick .cq-links { display: flex; flex-wrap: wrap; gap: 8px; }
-            .commerce-quick .cq-links a { display: inline-flex; align-items: center; padding: 6px 12px; border-radius: 999px; background: #f3f4f6; color: #374151; font-size: 0.84rem; font-weight: 600; text-decoration: none; transition: background .15s, color .15s; }
-            .commerce-quick .cq-links a:hover { background: var(--brand-soft, #fef2f2); color: var(--brand); }
-            .commerce-quick .cq-links a:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
-            .commerce-quick .cq-label { width: 100%; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-top: 4px; }
-            @media (max-width: 768px) { .commerce-quick { grid-template-columns: 1fr; gap: 10px; } .commerce-quick > div { padding: 16px; } }
-            @media (prefers-reduced-motion: reduce) { .commerce-quick .cq-links a { transition: none; } }
-        </style>
-        <section class="commerce-home" aria-labelledby="commerce-home-title">
-            <div class="commerce-home-hdr">
-                <div>
-                    <h2 id="commerce-home-title">Commerce Admissions <span>2027</span></h2>
-                    <p>Not taking engineering? Entrance exams from CUET and IPMAT to NPAT, colleges and dates for BMS, BBA, B.Com, IPM and law, plus CA, CS, CMA and CFA explained.</p>
-                </div>
-                <a class="commerce-home-all" href="/commerce">Open the commerce hub →</a>
-            </div>
-            <ul>
-                <li><a href="/commerce/exams"><h3>Commerce entrance exams</h3><p>CUET UG, IPMAT, NPAT, SET, MAH BBA/BMS CET and more: 2027 dates, pattern and accepting colleges.</p><span class="cm-go">See exam dates →</span></a></li>
-                <li><a href="/commerce/professional-courses"><h3>CA, CS, CMA, CFA &amp; more</h3><p>Eligibility, levels, papers, exam months, fees and duration for every professional course, side by side.</p><span class="cm-go">Compare courses →</span></a></li>
-                <li><a href="/commerce/colleges"><h3>Commerce colleges</h3><p>IIMs, Delhi University, Symbiosis, Christ and Mumbai colleges: courses, how you get in and admission dates.</p><span class="cm-go">Explore colleges →</span></a></li>
-                <li><a href="/commerce/calendar"><h3>Admissions calendar</h3><p>Every application, exam, result and merit-list date for 2027-28, in order.</p><span class="cm-go">See what’s due →</span></a></li>
-            </ul>
-            <div class="commerce-quick">
-                <div>
-                    <h3>Top commerce entrance exams 2027</h3>
-                    <p>National tests for Delhi University and the IIMs, and the main university and Mumbai tests.</p>
-                    <div class="cq-links">
-                        <a href="/commerce/exams/cuet-ug">CUET UG</a>
-                        <a href="/commerce/exams/ipmat-indore">IPMAT Indore</a>
-                        <a href="/commerce/exams/ipmat-rohtak">IPMAT Rohtak</a>
-                        <a href="/commerce/exams/jipmat">JIPMAT</a>
-                        <a href="/commerce/exams/npat">NPAT</a>
-                        <a href="/commerce/exams/symbiosis-set">Symbiosis SET</a>
-                        <a href="/commerce/exams/christ-et">Christ ET</a>
-                        <a href="/commerce/exams/ipu-cet">IPU CET</a>
-                        <a href="/commerce/exams/mah-bba-bms-cet">MAH BBA/BMS CET</a>
-                    </div>
-                </div>
-                <div>
-                    <h3>Courses after 12th commerce</h3>
-                    <p>Degrees with their colleges and entrance routes, and the professional courses you can start alongside.</p>
-                    <div class="cq-links">
-                        <span class="cq-label">Degrees</span>
-                        <a href="/commerce/streams/commerce">BBA</a>
-                        <a href="/commerce/streams/commerce">BMS</a>
-                        <a href="/commerce/streams/commerce">B.Com</a>
-                        <a href="/commerce/colleges/iim-indore">IPM at IIMs</a>
-                        <a href="/commerce/streams/law">BBA LL.B.</a>
-                        <span class="cq-label">Professional courses</span>
-                        <a href="/commerce/professional-courses/ca">CA</a>
-                        <a href="/commerce/professional-courses/cs">CS</a>
-                        <a href="/commerce/professional-courses/cma">CMA</a>
-                        <a href="/commerce/professional-courses/cfa">CFA</a>
-                        <a href="/commerce/professional-courses/acca">ACCA</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Platform Overview Section -->
-        <section class="overview-section">
-            <h2>
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2.5"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
-                    <path d="M12 16v-4" />
-                    <path d="M12 8h.01" />
-                </svg>
-                College Simplified Platform Overview
-            </h2>
-            <div class="overview-card">
-                <p class="intro">College Simplified is an all-in-one counselling and admission portal. We combine
-                    official historical data, real-time algorithms, and personalized mentorship to guide students
-                    through the complex engineering admission process.</p>
-                <ul class="overview-list">
-                    <li>
-                        <strong>All-In-One Predictor Hub</strong>
-                        Access unified, high-precision college predictors for MHT-CET, JoSAA, CSAB, COMEDK, and Manipal
-                        MET under a single platform.
-                    </li>
-                    <li>
-                        <strong>Smart Choice Preference Builders</strong>
-                        Build and customize your options with interactive drag-and-drop tools, real-time category
-                        validation, and instant exports to Excel or PDF.
-                    </li>
-                    <li>
-                        <strong>Detailed Category-Wise Cutoffs</strong>
-                        Search and analyze official round-wise opening and closing ranks filtered by reservation
-                        categories, gender quotas, and branches.
-                    </li>
-                    <li>
-                        <strong>Live Counselling Events Calendar</strong>
-                        Never miss a deadline with automatic updates and notifications on registration dates, option
-                        form schedules, and CAP round results.
-                    </li>
-                    <li>
-                        <strong>Dynamic Document Checklist</strong>
-                        Ensure a smooth physical/digital document verification process with custom checklists tailored
-                        to your specific reservation category.
-                    </li>
-                    <li>
-                        <strong>Commerce Admissions &amp; Professional Courses</strong>
-                        Entrance exams from CUET and IPMAT to NPAT, colleges and admission dates for BMS, BBA, B.Com and IPM, plus detailed
-                        guides to CA, CS, CMA, CFA, ACCA and other professional courses.
-                    </li>
-                    <li>
-                        <strong>Premium Mentorship Programs</strong>
-                        Connect with expert counselors for one-on-one personalized strategy sessions, profile
-                        evaluation, and guaranteed seat optimization.
-                    </li>
-                </ul>
-            </div>
-        </section>
-
         <!-- FAQs Section -->
         <section class="faq-section">
             <h2>Frequently Asked Questions — College Simplified 2027</h2>
@@ -2304,10 +2005,7 @@
                         </svg>
                     </div>
                     <div class="faq-item-body">
-                        <div class="faq-item-answer">College Simplified is an advanced, data-driven counselling portal
-                            designed to help engineering aspirants navigate CAP rounds and institutional admissions. We
-                            provide high-precision college predictors, smart preference list builders, category-wise
-                            cutoff checkers, and personalized expert mentorship.</div>
+                        <div class="faq-item-answer">College Simplified is a free admissions site for students finishing Class 12. The engineering side has college predictors, cutoffs and preference builders; the commerce side covers entrance exams, colleges, courses and dates for BBA, BMS, B.Com, law, CA and more.</div>
                     </div>
                 </div>
 
@@ -2357,38 +2055,6 @@
                         <div class="faq-item-answer">Yes, standard users can build and save lists up to 10 choices.
                             Premium members can generate unlimited lists, utilize expert-curated templates, reorder via
                             drag-and-drop, and export their finalized list as a professional PDF or Excel sheet.</div>
-                    </div>
-                </div>
-
-                <div class="faq-item" onclick="this.classList.toggle('expanded')">
-                    <div class="faq-item-hdr">
-                        <div class="faq-item-question">How do I register for a premium counselling program?</div>
-                        <svg class="faq-item-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
-                            stroke="#0ea5e9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="12" y1="5" x2="12" y2="19" class="line-v"></line>
-                            <line x1="5" y1="12" x2="19" y2="12"></line>
-                        </svg>
-                    </div>
-                    <div class="faq-item-body">
-                        <div class="faq-item-answer">Simply select your desired counselling course/mentorship program
-                            from the premium banners on our landing page, enter your email and phone number, complete
-                            the payment, and log in using your credentials.</div>
-                    </div>
-                </div>
-
-                <div class="faq-item" onclick="this.classList.toggle('expanded')">
-                    <div class="faq-item-hdr">
-                        <div class="faq-item-question">Is my preference list synced across devices?</div>
-                        <svg class="faq-item-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
-                            stroke="#0ea5e9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="12" y1="5" x2="12" y2="19" class="line-v"></line>
-                            <line x1="5" y1="12" x2="19" y2="12"></line>
-                        </svg>
-                    </div>
-                    <div class="faq-item-body">
-                        <div class="faq-item-answer">Yes, all your preference lists, profile details, and checklist
-                            items are synced in real-time with Google Firestore, allowing you to access them seamlessly
-                            on mobile and desktop.</div>
                     </div>
                 </div>
 
@@ -2533,50 +2199,14 @@
         </section>
     </main>
 
-
-    
 <!--seo:guide-->
-<section class="seo-section"><h2>Engineering counselling 2027</h2><ul class="seo-links"><li><a href="/counselling-2027/">Counselling 2027 guides</a></li><li><a href="/colleges/">MHT-CET cutoffs by college</a></li><li><a href="/compare/">College vs college comparisons</a></li><li><a href="/mht-cet-cutoff/">MHT-CET cutoffs by branch and region</a></li><li><a href="/mht-cet-colleges/">Colleges by MHT-CET percentile</a></li><li><a href="/dse-cutoff/">DSE cutoffs by college</a></li><li><a href="/josaa-cutoff/">JoSAA cutoffs: IIT, NIT, IIIT, GFTI</a></li><li><a href="/comedk-cutoff/">COMEDK cutoffs and fees</a></li><li><a href="/calendar">Exam calendar 2027</a></li><li><a href="/document_checklist">Documents required for admission</a></li><li><a href="/cet_marks">MHT-CET marks vs percentile</a></li><li><a href="/josaa_rank">JEE Main percentile vs rank</a></li><li><a href="/commerce">Commerce admissions 2027: BMS, BBA, B.Com</a></li><li><a href="/commerce/exams">Commerce entrance exams 2027: CUET, IPMAT, NPAT</a></li><li><a href="/commerce/professional-courses">CA, CS, CMA and CFA courses compared</a></li><li><a href="/about">About and contact</a></li><li><a href="/methodology">Methodology</a></li></ul></section>
+<section class="seo-section"><h2>Popular engineering pages</h2><ul class="seo-links"><li><a href="/engineering/counselling-2027/">Counselling 2027 guides</a></li><li><a href="/engineering/colleges/">MHT-CET cutoffs by college</a></li><li><a href="/engineering/mht-cet-cutoff/">MHT-CET cutoffs by branch and region</a></li><li><a href="/engineering/mht-cet-colleges/">Colleges by MHT-CET percentile</a></li><li><a href="/engineering/josaa-cutoff/">JoSAA cutoffs: IIT, NIT, IIIT, GFTI</a></li><li><a href="/engineering/comedk-cutoff/">COMEDK cutoffs by college</a></li><li><a href="/engineering/dse-cutoff/">DSE cutoffs by college</a></li><li><a href="/engineering/compare/">College vs college comparisons</a></li></ul></section>
 <!--/seo:guide--><script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
-    <script src="firebase_config.js"></script>
-    <script src="shared_auth.js"></script>
+    <script src="/firebase_config.js"></script>
+    <script src="/shared_auth.js"></script>
     <script>
         initAuth({ requireLogin: false });
-
-
-
-        async function loadNotices() {
-            const container = document.getElementById('noticesContainer');
-            if (!container) return;
-            const res = await authApi('getNotices');
-            if (res.ok) {
-                const data = res.data || [];
-                if (!data.length) {
-                    container.innerHTML = '<div style="text-align:center;padding:60px;color:var(--muted);font-weight:600">No active notices at the moment.</div>';
-                    return;
-                }
-                container.innerHTML = data.map(n => {
-                    const dt = n.createdAt ? (n.createdAt.toDate ? n.createdAt.toDate() : new Date(n.createdAt)).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '';
-                    return `
-                        <div class="notice-item" onclick="this.classList.toggle('expanded')">
-                            <div class="notice-item-hdr">
-                                <div class="notice-item-title">${escAuth(n.title)}</div>
-                                <div class="notice-item-date">${dt}</div>
-                            </div>
-                            <div class="notice-item-body">
-                                <div class="notice-item-desc">${escAuth(n.description)}</div>
-                                ${n.link ? `<a href="${escAuth(n.link)}" target="_blank" class="btn-notice" onclick="event.stopPropagation()">Download / View Document <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>` : ''}
-                            </div>
-                        </div>
-                    `;
-                }).join('');
-            } else {
-                container.innerHTML = '<div style="text-align:center;padding:40px;color:var(--brand)">Failed to connect to notices server.</div>';
-            }
-        }
-
-        loadNotices();
 
         // ── Mobile App Features (Index-specific) ──
         (function initMobileApp() {
@@ -2592,7 +2222,7 @@
             updateMobileGreeting();
             setTimeout(updateMobileGreeting, 1500);
 
-            // 2. Mobile search — filter predictor cards (index.html only)
+            // 2. Mobile search — filter predictor cards
             var searchInput = document.getElementById('mobile-search-input');
             if (searchInput) {
                 searchInput.addEventListener('input', function() {

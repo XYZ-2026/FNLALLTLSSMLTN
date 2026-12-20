@@ -1,13 +1,13 @@
 // Server-rendered entrance exam pages, filled from the exams Google Sheet (see sheet.mjs):
-//   /exams            every exam, listed by level and type, with what is open now and what is next
-//   /exams/<slug>     one exam: pattern, sections, 2027 dates, last year's dates, links
-//   /exams/prep       prep resources for every exam
+//   /engineering/exams   every exam, listed by level and type, with what is open now and what is next
+//   /engineering/exams/<slug>   one exam: pattern, sections, 2027 dates, last year's dates, links
+//   /engineering/exams/prep   prep resources for every exam
 //   /api/exams        JSON list used by the sign-up journey (onboarding.html) and the home page
 // Pages are cached on Netlify's CDN for 5 minutes, so a sheet edit shows up within about 5 minutes.
 
 import { loadExams } from './sheet.mjs';
 
-export const config = { path: ['/exams', '/exams/', '/exams/:slug', '/api/exams'] };
+export const config = { path: ['/engineering/exams', '/engineering/exams/', '/engineering/exams/:slug', '/api/exams'] };
 
 const BASE = 'https://counselling.collegesimplified.in';
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -75,7 +75,7 @@ function applyText(e) {
 }
 function card(e) {
   const meta = e.type === 'National' || !e.type ? (e.type || '') : `${e.type} · ${e.region}`;
-  return `<a class="card" href="/exams/${e.slug}">${meta ? `<span class="card-meta">${esc(meta)}</span>` : ''}<span class="card-name">${esc(e.name)}</span><span class="card-full">${esc(e.fullName)}</span><span class="card-sub">${esc(e.acceptedShort || e.body)}</span><span class="card-rows"><span class="card-row"><span>Exam</span>${examDate(e)}</span><span class="card-row"><span>Applications</span>${applyText(e)}</span></span></a>`;
+  return `<a class="card" href="/engineering/exams/${e.slug}">${meta ? `<span class="card-meta">${esc(meta)}</span>` : ''}<span class="card-name">${esc(e.name)}</span><span class="card-full">${esc(e.fullName)}</span><span class="card-sub">${esc(e.acceptedShort || e.body)}</span><span class="card-rows"><span class="card-row"><span>Exam</span>${examDate(e)}</span><span class="card-row"><span>Applications</span>${applyText(e)}</span></span></a>`;
 }
 const cards = (list) => `<div class="cards">${list.map(card).join('')}</div>`;
 
@@ -93,7 +93,7 @@ function timeline(rows, today, withExam, exams) {
     const ex = withExam ? name(r.exam) : null;
     out += `<li class="tl-item${r.confirmed ? '' : ' tl-exp'}">
 <div class="tl-when">${esc(when(r))}</div>
-<div class="tl-what">${ex ? `<a class="tl-exam" href="/exams/${ex.slug}">${esc(ex.name)}</a> ` : ''}<b>${esc(r.title)}</b> <span class="kind ${kindClass(r.kind)}">${esc(r.kind)}</span>
+<div class="tl-what">${ex ? `<a class="tl-exam" href="/engineering/exams/${ex.slug}">${esc(ex.name)}</a> ` : ''}<b>${esc(r.title)}</b> <span class="kind ${kindClass(r.kind)}">${esc(r.kind)}</span>
 ${r.note && !/^Expected window/i.test(r.note) ? `<p>${esc(r.note)}</p>` : ''}${r.link ? `<p><a href="${esc(r.link)}" target="_blank" rel="noopener">Official notice ↗</a></p>` : ''}</div></li>`;
   }
   if (!placedToday && rows.length) out += `<li class="tl-today" aria-label="Today"><span>Today · ${esc(dmy(today))}</span></li>`;
@@ -258,17 +258,17 @@ function hubPage(d) {
 <p class="lead">${exams.length} engineering entrance exams for the ${cycle} admission cycle. Open any exam for its pattern, syllabus, eligibility and full date list.</p>
 <div class="tabs" role="group" aria-label="Show exams"><button type="button" data-tab="all" aria-pressed="true">All<span>${exams.length}</span></button>${lv.map(([k, h, l]) => `<button type="button" data-tab="${k.toLowerCase()}" aria-pressed="false">${k === 'PG' ? 'After degree' : 'After 12th'}<span>${l.length}</span></button>`).join('')}</div>
 ${lv.map(([k, h, l]) => `<section class="level" data-level="${k.toLowerCase()}" aria-labelledby="h-${k}"><h2 id="h-${k}">${h}</h2>${cards(l)}</section>`).join('')}
-<p class="note" style="margin-top:32px">Grey dates are expected from past years. Always confirm on the official website. <a href="/calendar">Full calendar</a> · <a href="/exams/prep">Entrance prep</a></p>`;
+<p class="note" style="margin-top:32px">Grey dates are expected from past years. Always confirm on the official website. <a href="/engineering/calendar">Full calendar</a> · <a href="/engineering/exams/prep">Entrance prep</a></p>`;
   return shell({
-    title, description, canonical: BASE + '/exams', body, script: TABS_JS,
-    crumbs: [['Home', BASE + '/'], ['Entrance Exams', BASE + '/exams']],
-    jsonLd: [{ '@type': 'ItemList', name: `Engineering entrance exams ${cycle}`, itemListElement: exams.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: `${BASE}/exams/${e.slug}`, name: e.name })) }],
+    title, description, canonical: BASE + '/engineering/exams', body, script: TABS_JS,
+    crumbs: [['Home', BASE + '/'], ['Engineering', BASE + '/engineering/'], ['Entrance Exams', BASE + '/engineering/exams']],
+    jsonLd: [{ '@type': 'ItemList', name: `Engineering entrance exams ${cycle}`, itemListElement: exams.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: `${BASE}/engineering/exams/${e.slug}`, name: e.name })) }],
   });
 }
 
 function examPage(e, d) {
   const { cycle, today, exams } = d;
-  const canonical = `${BASE}/exams/${e.slug}`;
+  const canonical = `${BASE}/engineering/exams/${e.slug}`;
   const title = `${e.name} ${cycle}: Exam Dates, Pattern & Syllabus`;
   const description = (e.summary ? e.summary.split(/(?<=\.)\s/)[0] + ' ' : '') + `${e.name} ${cycle} dates, exam pattern, sections and accepting colleges.`;
   const facts = [['Level', levelText(e)], ['Type', e.type && (e.type + (e.region && e.type !== 'National' ? ` · ${e.region}` : ''))], ['Mode', e.mode], ['Duration', e.duration], ['Questions', e.questions], ['Total marks', e.totalMarks], ['Negative marking', e.negative], ['Attempts', e.attempts]].filter(([, v]) => v);
@@ -305,9 +305,9 @@ ${e.lastDates.length ? `<section aria-labelledby="h-last"><h2 id="h-last">Last y
 ${about.length ? `<section aria-labelledby="h-about"><h2 id="h-about">About the exam</h2><div class="panel about">${about.map(([k, v]) => `<div><h3>${k}</h3>${v}</div>`).join('')}</div></section>` : ''}
 </div>
 </div>
-${related.length ? `<section class="sec" aria-labelledby="h-rel"><div class="sec-h"><h2 id="h-rel">Similar exams</h2><a href="/exams" style="font-weight:600;font-size:.9rem">All entrance exams →</a></div>${cards(related)}</section>` : ''}
+${related.length ? `<section class="sec" aria-labelledby="h-rel"><div class="sec-h"><h2 id="h-rel">Similar exams</h2><a href="/engineering/exams" style="font-weight:600;font-size:.9rem">All entrance exams →</a></div>${cards(related)}</section>` : ''}
 <p class="note" style="margin-top:28px">Updated by the College Simplified team from official notices. Confirm dates on the official website before you apply.</p>`;
-  return shell({ title, description, canonical, body, crumbs: [['Home', BASE + '/'], ['Entrance Exams', BASE + '/exams'], [e.name, canonical]] });
+  return shell({ title, description, canonical, body, crumbs: [['Home', BASE + '/'], ['Engineering', BASE + '/engineering/'], ['Entrance Exams', BASE + '/engineering/exams'], [e.name, canonical]] });
 }
 
 function prepPage(d) {
@@ -318,20 +318,20 @@ function prepPage(d) {
   const description = `Prepare for engineering entrance exams in ${cycle}: section weightage, exam pattern and practice resources for ${withPattern.slice(0, 4).map((e) => e.name).join(', ')} and more.`;
   const body = `<h1>Entrance <span>Prep</span></h1>
 <p class="lead">Where the marks are in each paper, and where to practise. Plan your study time by section weightage.</p>
-<div class="textlinks"><a href="/exams">All entrance exams →</a><a href="https://youtube.com/@conceptsimplified" target="_blank" rel="noopener">Concept Simplified on YouTube ↗</a></div>
-<section class="sec"><div class="grid3">${withPattern.map((e) => `<div class="panel prep-card"><h2 style="font-size:1.1rem"><a href="/exams/${e.slug}" style="color:var(--ink);text-decoration:none">${esc(e.name)}</a></h2>
+<div class="textlinks"><a href="/engineering/exams">All entrance exams →</a><a href="https://youtube.com/@conceptsimplified" target="_blank" rel="noopener">Concept Simplified on YouTube ↗</a></div>
+<section class="sec"><div class="grid3">${withPattern.map((e) => `<div class="panel prep-card"><h2 style="font-size:1.1rem"><a href="/engineering/exams/${e.slug}" style="color:var(--ink);text-decoration:none">${esc(e.name)}</a></h2>
 ${e.sections.every((s) => s.marks) ? sectionBar(e) : ''}${e.sections.length ? `<p style="font-size:.85rem">${e.sections.map((s) => esc(s.name) + (s.marks ? ` <b>${s.marks}</b>` : '')).join(' · ')}</p>` : ''}
 ${[e.duration, e.negative && `Negative marking: ${e.negative}`].filter(Boolean).map((x) => `<p style="font-size:.85rem;color:var(--muted)">${esc(x)}</p>`).join('')}
 ${e.prep.length ? `<ul>${e.prep.map((p) => `<li><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.label)} ↗</a></li>`).join('')}</ul>` : ''}
-<p style="margin-top:auto"><a href="/exams/${e.slug}">Pattern and dates →</a></p></div>`).join('')}</div></section>
-${rest.length ? `<section class="sec" aria-labelledby="h-rest"><div class="sec-h"><h2 id="h-rest">More exams</h2><small>Pattern and syllabus on each exam’s page</small></div><div class="textlinks">${rest.map((e) => `<a href="/exams/${e.slug}">${esc(e.name)}</a>`).join('')}</div></section>` : ''}`;
-  return shell({ title, description, canonical: BASE + '/exams/prep', body, crumbs: [['Home', BASE + '/'], ['Entrance Exams', BASE + '/exams'], ['Entrance Prep', BASE + '/exams/prep']] });
+<p style="margin-top:auto"><a href="/engineering/exams/${e.slug}">Pattern and dates →</a></p></div>`).join('')}</div></section>
+${rest.length ? `<section class="sec" aria-labelledby="h-rest"><div class="sec-h"><h2 id="h-rest">More exams</h2><small>Pattern and syllabus on each exam’s page</small></div><div class="textlinks">${rest.map((e) => `<a href="/engineering/exams/${e.slug}">${esc(e.name)}</a>`).join('')}</div></section>` : ''}`;
+  return shell({ title, description, canonical: BASE + '/engineering/exams/prep', body, crumbs: [['Home', BASE + '/'], ['Engineering', BASE + '/engineering/'], ['Entrance Exams', BASE + '/engineering/exams'], ['Entrance Prep', BASE + '/engineering/exams/prep']] });
 }
 
 function notFound(d) {
   return shell({
-    title: 'Exam not found', description: 'This exam page does not exist.', canonical: BASE + '/exams', robots: 'noindex, follow',
-    crumbs: [['Home', BASE + '/'], ['Entrance Exams', BASE + '/exams'], ['Not found', BASE + '/exams']],
+    title: 'Exam not found', description: 'This exam page does not exist.', canonical: BASE + '/engineering/exams', robots: 'noindex, follow',
+    crumbs: [['Home', BASE + '/'], ['Engineering', BASE + '/engineering/'], ['Entrance Exams', BASE + '/engineering/exams'], ['Not found', BASE + '/engineering/exams']],
     body: `<h1>Exam <span>not found</span></h1><p class="lead">We don’t have a page for that exam. Pick one below.</p>${cards(d.exams)}`,
   });
 }
@@ -366,12 +366,12 @@ export default async function handler(req) {
   }
 
   let html, status = 200;
-  if (p === '/exams') html = hubPage(d);
-  else if (p === '/exams/prep') html = prepPage(d);
+  if (p === '/engineering/exams') html = hubPage(d);
+  else if (p === '/engineering/exams/prep') html = prepPage(d);
   else {
-    const slug = p.slice('/exams/'.length).toLowerCase();
+    const slug = p.slice('/engineering/exams/'.length).toLowerCase();
     const e = d.exams.find((x) => x.slug === slug);
-    if (e && slug !== p.slice('/exams/'.length)) return new Response(null, { status: 301, headers: { Location: '/exams/' + slug } });
+    if (e && slug !== p.slice('/engineering/exams/'.length)) return new Response(null, { status: 301, headers: { Location: '/engineering/exams/' + slug } });
     if (e) html = examPage(e, d);
     else { html = notFound(d); status = 404; headers['Netlify-CDN-Cache-Control'] = 'public, s-maxage=60'; }
   }

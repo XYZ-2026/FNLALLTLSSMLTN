@@ -390,7 +390,7 @@ const FOOT = `<nav class="cfoot" aria-label="Commerce admissions">
 <div><h2>Commerce 2027</h2><ul><li><a href="${u()}">Commerce admissions hub</a></li><li><a href="${u('/calendar')}">Admissions calendar ${CYCLE}</a></li><li><a href="${u('/calendar/2026-27')}">Last year's dates</a></li><li><a href="${u('/forms')}">Application forms</a></li></ul></div>
 <div><h2>Entrance exams</h2><ul><li><a href="${u('/exams/npat')}">NPAT 2027</a></li><li><a href="${u('/exams/mah-bba-bms-cet')}">MAH BBA/BMS CET</a></li><li><a href="${u('/exams/xet')}">XET (St. Xavier's)</a></li><li><a href="${u('/exams')}">All commerce entrance exams</a></li></ul></div>
 <div><h2>Professional courses</h2><ul><li><a href="${u('/professional-courses/ca')}">CA (Chartered Accountancy)</a></li><li><a href="${u('/professional-courses/cfa')}">CFA</a></li><li><a href="${u('/professional-courses/acca')}">ACCA</a></li><li><a href="${u('/professional-courses')}">Compare CA, CS, CMA, CFA</a></li></ul></div>
-<div><h2>Engineering</h2><ul><li><a href="/">Engineering counselling 2027</a></li><li><a href="/exams">Engineering entrance exams</a></li><li><a href="/colleges/">MHT-CET cutoffs by college</a></li><li><a href="/josaa_cutoff">JoSAA cutoffs</a></li></ul></div>
+<div><h2>College Simplified</h2><ul><li><a href="/">Home</a></li><li><a href="/about">About &amp; contact</a></li><li><a href="/tools">Free image &amp; PDF tools</a></li><li><a href="/engineering/">Switch to engineering</a></li></ul></div>
 </nav>`;
 
 export function shell({ title, description: fullDescription, path, crumbs, body, jsonLd = [], script = '', robots = 'index, follow, max-snippet:-1, max-image-preview:large', active = null }) {

@@ -106,7 +106,7 @@ function normaliseExam(r) {
     brochureUrl: safeUrl(r.brochure_url),
     prep: pairs(r.prep_links).map(([label, url]) => ({ label, url: safeUrl(url) })).filter((p) => p.label && p.url),
     // site tools only: a page name such as josaa_cutoff
-    tools: pairs(r.tools).filter(([slug2, label]) => /^[a-z0-9_-]+$/i.test(slug2) && label).map(([slug2, label]) => ({ href: '/' + slug2, label })),
+    tools: pairs(r.tools).filter(([slug2, label]) => /^[a-z0-9_-]+$/i.test(slug2) && label).map(([slug2, label]) => ({ href: '/engineering/' + slug2, label })),
     notes: list(r.notes),
     order: Number(r.order) || 999,
   };

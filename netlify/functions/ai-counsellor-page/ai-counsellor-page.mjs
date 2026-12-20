@@ -1,4 +1,4 @@
-// Server-rendered page: https://counselling.collegesimplified.in/ai-counsellor
+// Server-rendered page: https://counselling.collegesimplified.in/engineering/ai-counsellor
 // The full document (metadata, copy, cutoff tables, links, chat frame) is built here,
 // so crawlers and no-JS visitors get everything in the first response. The chat itself
 // (cs-assistant-widget.js) attaches to #cs-ai-page in the browser.
@@ -6,9 +6,9 @@
 import * as D from '../cs-assistant/lib/data.mjs';
 import { shortCollege } from '../cs-assistant/lib/charts.mjs';
 
-export const config = { path: ['/ai-counsellor.html', '/ai-counsellor'] };
+export const config = { path: ['/engineering/ai-counsellor.html', '/engineering/ai-counsellor'] };
 
-const URL_CANONICAL = 'https://counselling.collegesimplified.in/ai-counsellor';
+const URL_CANONICAL = 'https://counselling.collegesimplified.in/engineering/ai-counsellor';
 const TITLE = 'AI Counsellor for Engineering Admission 2027';
 const DESCRIPTION = 'Ask an AI counsellor about MHT-CET, JoSAA, CSAB, COMEDK, DSE and Manipal admissions. For 2027 applicants, with 2026 cutoffs and charts.';
 
@@ -65,7 +65,8 @@ const JSON_LD = JSON.stringify({
     { '@type': 'WebPage', '@id': URL_CANONICAL, url: URL_CANONICAL, name: TITLE, description: DESCRIPTION, inLanguage: 'en-IN', isPartOf: { '@id': 'https://counselling.collegesimplified.in/#website' }, publisher: { '@id': 'https://counselling.collegesimplified.in/#organization' } },
     { '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://counselling.collegesimplified.in/' },
-      { '@type': 'ListItem', position: 2, name: 'AI Counsellor', item: URL_CANONICAL },
+      { '@type': 'ListItem', position: 2, name: 'Engineering', item: 'https://counselling.collegesimplified.in/engineering/' },
+      { '@type': 'ListItem', position: 3, name: 'AI Counsellor', item: URL_CANONICAL },
     ] },
   ],
 }).replace(/</g, '\\u003c');
@@ -127,7 +128,7 @@ export function renderPage() {
 <body>
 <script>/* reserve the drawer space before first paint; the CSS limits it to desktop */try{var p=localStorage.getItem("cs_sidebar_pref");if(p==="true"||p===null)document.body.classList.add("sidebar-visible")}catch(e){}</script>
 <main>
-<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › AI Counsellor</nav>
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/engineering/">Engineering</a> › AI Counsellor</nav>
 <h1>AI Admission <span>Counsellor</span></h1>
 <p class="lead">Ask about engineering cutoffs, college chances, seats, fees and packages. Answers use 2026 counselling data and include charts.</p>
 <div id="cs-ai-page"><div class="shell">
@@ -137,7 +138,7 @@ export function renderPage() {
 </div></div>
 ${data}
 <section aria-labelledby="how"><h2 id="how">How it works</h2><p>The counsellor reads your exam, score, category, gender, home university or state, branch and college from your question. It then looks up matching rows in the 2026 data and explains them, marking each option Safe, Likely or Reach.</p></section>
-<section aria-labelledby="tools"><h2 id="tools">Predictors and cutoff tools</h2><ul class="tools">${TOOLS.map(([h, t]) => `<li><a href="/${h}">${esc(t)}</a></li>`).join('')}</ul></section>
+<section aria-labelledby="tools"><h2 id="tools">Predictors and cutoff tools</h2><ul class="tools">${TOOLS.map(([h, t]) => `<li><a href="/engineering/${h}">${esc(t)}</a></li>`).join('')}</ul></section>
 <section aria-labelledby="faq"><h2 id="faq">Common questions</h2>${FAQ.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}</section>
 </main>
 <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
@@ -157,7 +158,7 @@ export default async function handler(req) {
   if (req.method !== 'GET' && req.method !== 'HEAD') return new Response('Method not allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
   const url = new URL(req.url);
   // One indexable address only.
-  if (url.pathname === '/ai-counsellor.html') return new Response(null, { status: 301, headers: { Location: '/ai-counsellor' + url.search } });
+  if (url.pathname === '/engineering/ai-counsellor.html') return new Response(null, { status: 301, headers: { Location: '/engineering/ai-counsellor' + url.search } });
   const page = cached || renderPage();
   if (page.complete) cached = page;
   return new Response(req.method === 'HEAD' ? null : page.html, {

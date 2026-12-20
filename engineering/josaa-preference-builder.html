@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--seo:head-->
+<meta charset="UTF-8">
+<title>JoSAA 2027 Choice Filling Preference Builder | College Simplified</title>
+<meta name="description" content="Build your JoSAA 2027 choice list for NITs, IIITs and GFTIs from your JEE Main rank, category and home state, then export it.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://counselling.collegesimplified.in/engineering/josaa-preference-builder">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:title" content="JoSAA 2027 Choice Filling Preference Builder | College Simplified">
+<meta property="og:description" content="Build your JoSAA 2027 choice list for NITs, IIITs and GFTIs from your JEE Main rank, category and home state, then export it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://counselling.collegesimplified.in/engineering/josaa-preference-builder">
+<meta property="og:site_name" content="College Simplified">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://counselling.collegesimplified.in/og/josaa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://counselling.collegesimplified.in/engineering/josaa-preference-builder", "url": "https://counselling.collegesimplified.in/engineering/josaa-preference-builder", "name": "JoSAA 2027 Choice Filling Preference Builder | College Simplified", "description": "Build your JoSAA 2027 choice list for NITs, IIITs and GFTIs from your JEE Main rank, category and home state, then export it.", "inLanguage": "en-IN", "dateModified": "2026-12-20", "isPartOf": {"@id": "https://counselling.collegesimplified.in/#website"}, "publisher": {"@id": "https://counselling.collegesimplified.in/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://counselling.collegesimplified.in/"}, {"@type": "ListItem", "position": 2, "name": "Engineering", "item": "https://counselling.collegesimplified.in/engineering/"}, {"@type": "ListItem", "position": 3, "name": "JoSAA", "item": "https://counselling.collegesimplified.in/engineering/josaa-landing"}, {"@type": "ListItem", "position": 4, "name": "Preference Builder", "item": "https://counselling.collegesimplified.in/engineering/josaa-preference-builder"}]}]}</script>
+<link rel="stylesheet" href="/seo/seo.css">
+<!--/seo:head-->
+    
+
+    
+
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lexend:wght@400;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lexend:wght@400;600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="/preference-builder.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+  <!-- Mobile Screen Block Warning -->
+  <div class="mobile-block-overlay">
+    <div class="mobile-block-card">
+      <div class="mobile-block-icon">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+          <line x1="8" y1="21" x2="16" y2="21"/>
+          <line x1="12" y1="17" x2="12" y2="21"/>
+        </svg>
+      </div>
+      <h2>Desktop Screen Recommended</h2>
+      <p>The Preference List Builder is a workspace tool designed for desktop and laptop screens. Please switch to a bigger screen to use this tool.</p>
+      <a href="/" class="pb-btn pb-btn-primary" style="justify-content: center; width: 100%; text-decoration: none;">Return to Home</a>
+    </div>
+  </div>
+
+  <div class="pb-wrap" id="toolArea">
+
+    <!-- HERO -->
+    <div class="pb-hero">
+      <div class="pb-premium-badge" style="background: rgba(255, 255, 255, 0.18); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.25)">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        Counselling Tool
+      </div>
+      <h1>JOSAA Preference List Builder</h1>
+      <p>Build your optimal NIT, IIIT & GFTI counselling preference list with AI-powered college matching, smart suggestions, and dynamic reordering.</p>
+    </div>
+
+    <!-- STEPPER -->
+    <div class="stepper" id="pbStepper" style="display:none">
+      <div class="step-item active" onclick="goStep(1)">
+        <div class="step-circle">1</div><div class="step-text">Profile</div>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-item" onclick="goStep(2)">
+        <div class="step-circle">2</div><div class="step-text">Branches</div>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-item" onclick="goStep(3)">
+        <div class="step-circle">3</div><div class="step-text">Colleges</div>
+      </div>
+      <div class="step-line"></div>
+      <div class="step-item" onclick="goStep(4)">
+        <div class="step-circle">4</div><div class="step-text">Final List</div>
+      </div>
+    </div>
+
+    <!-- PANEL 0: DASHBOARD -->
+    <div class="panel active" id="panel0">
+      <div class="panel-card dashboard-hero-card">
+        <div style="width: 64px; height: 64px; background: rgba(220, 38, 38, 0.1); border-radius: 16px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+        </div>
+        <h2 style="font-size: 28px; margin-bottom: 8px">JOSAA Preference Builder</h2>
+        <p style="color: var(--muted); margin-bottom: 40px">Manage your NIT, IIIT & GFTI preference lists and drafts.</p>
+
+        <div id="dashboardDrafts" style="margin-bottom: 32px; display: none">
+          <div style="background: #fff9f0; border: 1px solid #ffedd5; padding: 16px; border-radius: 16px; margin-bottom: 24px; display: flex; gap: 12px; align-items: start; text-align: left">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2.5" style="flex-shrink: 0; margin-top: 2px"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            <div style="font-size: 13px; color: #92400e; line-height: 1.5">
+              <strong style="display: block; margin-bottom: 2px">Important Note:</strong>
+              If you update your rank in any form, the latest value will be considered for all lists. Always ensure your profile details are accurate before finalizing your preferences.
+            </div>
+          </div>
+
+          <div class="sugg-head" style="margin-bottom: 16px; border-bottom: none; justify-content: center">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right: 8px; color: var(--gold)"><path d="M12 8v4l3 3"/><circle cx="12" cy="12" r="10"/></svg>
+            Your Saved Preference Lists
+          </div>
+          <div id="dashboardDraftsList" class="dashboard-grid"></div>
+        </div>
+
+        <div style="display: flex; gap: 16px; justify-content: center">
+          <button class="pb-btn pb-btn-primary" onclick="startNewForm()" style="padding: 16px 32px; font-size: 16px">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right: 10px"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            Create New Preference List
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 1: PROFILE -->
+    <div class="panel" id="panel1">
+      <div class="panel-card">
+        <div class="panel-title">Your JEE Profile</div>
+        <div class="panel-desc">Enter your JEE Mains details to find the best matching NITs, IIITs & GFTIs.</div>
+
+        <!-- Cutoff Data Year Selector -->
+        <div class="fg" style="margin-bottom:20px">
+          <label class="fg-label">Cutoff Data Year *</label>
+          <div style="padding:12px 16px; border:2px solid var(--brand); border-radius:14px; font-size:13px; font-weight:700; background:var(--brand-soft); color:var(--brand); display:flex; align-items:center; gap:8px">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            2026 Official Cutoffs (All 5 Rounds)
+          </div>
+        </div>
+
+        <!-- Locked Section: Percentile & Rank -->
+        <div id="editStatusWrap" style="margin-bottom:20px"></div>
+        
+        <div class="fg-row">
+          <div class="fg">
+            <label class="fg-label">JEE Percentile *</label>
+            <input type="number" class="fg-input" id="inPct" placeholder="e.g. 95.45" step="0.0001" min="0" max="100">
+          </div>
+          <div class="fg">
+            <label class="fg-label">JEE Category / CRL Rank *</label>
+            <input type="number" class="fg-input" id="inRank" placeholder="e.g. 15400" min="1">
+            <div class="fg-hint" style="font-size:11.5px; color:var(--muted); margin-top:6px">Enter your category-specific rank (e.g. OBC rank for OBC-NCL, SC rank for SC, General/CRL rank for OPEN)</div>
+          </div>
+        </div>
+
+        <!-- Save Profile Button -->
+        <div id="saveProfileWrap" class="save-profile-wrap" style="display:none; margin-top:10px">
+          <button class="pb-btn pb-btn-save" id="saveProfileBtn" onclick="saveProfileData()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+            Save & Lock
+          </button>
+          <span class="save-hint">⚠️ Uses 1 edit for Rank/Percentile</span>
+        </div>
+
+        <div style="margin: 24px 0; border-top: 1px dashed var(--stroke)"></div>
+
+        <!-- Editable Section -->
+        <div class="fg-row">
+          <div class="fg">
+            <label class="fg-label">Category / Seat Type *</label>
+            <select class="fg-select" id="inCategory">
+              <option value="OPEN">OPEN (General)</option>
+              <option value="OBC-NCL">OBC-NCL</option>
+              <option value="SC">SC</option>
+              <option value="ST">ST</option>
+              <option value="EWS">EWS</option>
+              <option value="OPEN (PwD)">OPEN (PwD)</option>
+              <option value="OBC-NCL (PwD)">OBC-NCL (PwD)</option>
+              <option value="SC (PwD)">SC (PwD)</option>
+              <option value="ST (PwD)">ST (PwD)</option>
+              <option value="EWS (PwD)">EWS (PwD)</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label class="fg-label">Gender Pool *</label>
+            <select class="fg-select" id="inGender">
+              <option value="Gender-Neutral">Gender-Neutral</option>
+              <option value="Female-only (including Supernumerary)">Female-only</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="fg">
+          <label class="fg-label">Home State * <span style="font-size:10px;color:var(--brand);font-weight:600;text-transform:none;letter-spacing:0">(Required — determines HS/OS quota)</span></label>
+          <select class="fg-select" id="inState">
+            <option value="">— Select Your Home State —</option>
+            <option value="Andhra Pradesh">Andhra Pradesh</option>
+            <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+            <option value="Assam">Assam</option>
+            <option value="Bihar">Bihar</option>
+            <option value="Chandigarh">Chandigarh</option>
+            <option value="Chhattisgarh">Chhattisgarh</option>
+            <option value="Daman & Diu">Daman & Diu</option>
+            <option value="Delhi">Delhi</option>
+            <option value="Goa">Goa</option>
+            <option value="Gujarat">Gujarat</option>
+            <option value="Haryana">Haryana</option>
+            <option value="Himachal Pradesh">Himachal Pradesh</option>
+            <option value="Jammu & Kashmir">Jammu & Kashmir</option>
+            <option value="Jharkhand">Jharkhand</option>
+            <option value="Karnataka">Karnataka</option>
+            <option value="Kerala">Kerala</option>
+            <option value="Madhya Pradesh">Madhya Pradesh</option>
+            <option value="Maharashtra">Maharashtra</option>
+            <option value="Manipur">Manipur</option>
+            <option value="Meghalaya">Meghalaya</option>
+            <option value="Mizoram">Mizoram</option>
+            <option value="Nagaland">Nagaland</option>
+            <option value="Odisha">Odisha</option>
+            <option value="Puducherry">Puducherry</option>
+            <option value="Punjab">Punjab</option>
+            <option value="Rajasthan">Rajasthan</option>
+            <option value="Sikkim">Sikkim</option>
+            <option value="Tamil Nadu">Tamil Nadu</option>
+            <option value="Telangana">Telangana</option>
+            <option value="Tripura">Tripura</option>
+            <option value="Uttar Pradesh">Uttar Pradesh</option>
+            <option value="Uttarakhand">Uttarakhand</option>
+            <option value="West Bengal">West Bengal</option>
+          </select>
+          <div class="fg-hint">NIT seats are split into Home State (HS) and Other State (OS) quotas. Your home state determines which quota applies.</div>
+        </div>
+
+        <div class="fg">
+          <label class="fg-label">Preferred Institute Types</label>
+          <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap:10px; margin-top:8px">
+            <label style="padding:12px; border:2px solid var(--stroke); border-radius:14px; font-size:13px; font-weight:700; text-align:center; cursor:pointer; transition:0.2s; background:var(--brand-soft); border-color:var(--brand); color:var(--brand); display:flex; align-items:center; justify-content:center; gap:8px" id="pill-NIT">
+              <input type="checkbox" name="instType" value="NIT" checked onchange="togglePill(this)" style="display:none"> NIT
+            </label>
+            <label style="padding:12px; border:2px solid var(--stroke); border-radius:14px; font-size:13px; font-weight:700; text-align:center; cursor:pointer; transition:0.2s; background:var(--brand-soft); border-color:var(--brand); color:var(--brand); display:flex; align-items:center; justify-content:center; gap:8px" id="pill-IIIT">
+              <input type="checkbox" name="instType" value="IIIT" checked onchange="togglePill(this)" style="display:none"> IIIT
+            </label>
+            <label style="padding:12px; border:2px solid var(--stroke); border-radius:14px; font-size:13px; font-weight:700; text-align:center; cursor:pointer; transition:0.2s; background:var(--brand-soft); border-color:var(--brand); color:var(--brand); display:flex; align-items:center; justify-content:center; gap:8px" id="pill-GFTI">
+              <input type="checkbox" name="instType" value="GFTI" checked onchange="togglePill(this)" style="display:none"> GFTI
+            </label>
+          </div>
+        </div>
+
+        <div class="pb-actions">
+          <button onclick="returnToDashboard()" class="pb-btn pb-btn-ghost">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right:8px"><path d="m15 18-6-6 6-6"/></svg>
+            Back to Dashboard
+          </button>
+          <button class="pb-btn pb-btn-primary" onclick="goStep(2)" id="predictBtn" disabled>
+            Next: Select Branches
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:8px"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+
+        <div id="dataLoader" class="pb-loader">
+          <div class="pb-spinner"></div>
+          <span>Loading JOSAA cutoff data...</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 2: BRANCHES -->
+    <div class="panel" id="panel2">
+      <div class="panel-card">
+        <div class="panel-title">Select Branch Preferences</div>
+        <div class="panel-desc">Choose branches categorized by field. Use "Select All" to pick entire categories at once.</div>
+
+        <div id="branchChips" class="branch-chips"></div>
+        <div id="branchContainer" class="branch-cats"></div>
+
+        <div class="pb-actions">
+          <button class="pb-btn pb-btn-ghost" onclick="goStep(1)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right:8px"><path d="m15 18-6-6 6-6"/></svg>
+            Back
+          </button>
+          <button class="pb-btn pb-btn-primary" onclick="goStep(3)">
+            Next: Find Colleges
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:8px"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 3: COLLEGES -->
+    <div class="panel" id="panel3">
+      <div class="panel-card">
+        <div class="panel-title">Best Fit Colleges</div>
+        <div class="panel-desc">Select colleges for your preference list. Aspirational colleges (above your rank) are auto-added to protect against auto-locking.</div>
+
+        <div class="filter-bar">
+          <button class="filter-chip active" data-f="all" onclick="filterColleges('all',this)">All</button>
+          <button class="filter-chip" data-f="reachable" onclick="filterColleges('reachable',this)">Reachable</button>
+          <button class="filter-chip" data-f="aspirational" onclick="filterColleges('aspirational',this)">Aspirational</button>
+          <button class="filter-chip" data-f="nit" onclick="filterColleges('nit',this)">NIT</button>
+          <button class="filter-chip" data-f="iiit" onclick="filterColleges('iiit',this)">IIIT</button>
+          <button class="filter-chip" data-f="gfti" onclick="filterColleges('gfti',this)">GFTI</button>
+        </div>
+        <div class="results-count" id="matchCount">0 colleges found</div>
+        <div class="college-grid" id="collegeGrid"></div>
+
+        <div class="pb-actions">
+          <button class="pb-btn pb-btn-ghost" onclick="goStep(2)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right:8px"><path d="m15 18-6-6 6-6"/></svg>
+            Back
+          </button>
+          <button class="pb-btn pb-btn-primary" onclick="goStep(4)">
+            Build Preference List
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:8px"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 4: FINAL LIST -->
+    <div class="panel" id="panel4">
+      <div class="panel-card" style="padding:0;overflow:visible;background:transparent;border:none;box-shadow:none">
+
+        <div class="sidebar-tab" style="padding:0 4px">
+          <button class="sidebar-tab-btn active" data-tab="list" onclick="switchSideTab('list')">Preference List</button>
+          <button class="sidebar-tab-btn" data-tab="aspirational" onclick="switchSideTab('aspirational')">Edit Aspirational</button>
+        </div>
+
+        <!-- TAB: Main List -->
+        <div class="sidebar-content active" id="side-list">
+          <div class="pref-container">
+            <div class="pref-list-wrap">
+              <div class="pref-list-head" style="display:flex; justify-content:space-between; align-items:center">
+                <div style="display:flex; align-items:baseline; gap:12px">
+                  <h3>Your Preference Order</h3>
+                  <span id="prefCount" style="font-size:12px;color:var(--muted);font-weight:700">0 colleges</span>
+                </div>
+                <button class="pb-btn pb-btn-ghost" onclick="sortPrefList()" style="padding:6px 12px; font-size:12px; border-radius:8px">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right:4px"><path d="m3 16 4 4 4-4"/><path d="M7 20V4"/><path d="m21 8-4-4-4 4"/><path d="M17 4v16"/></svg>
+                  Sort by Rank
+                </button>
+              </div>
+              <div class="excel-table-wrap final-list-table-wrap" style="margin-top:0; border-radius:0; border-left:none; border-right:none; border-bottom:none">
+                <table class="excel-table final-pref-table josaa-pref-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 40px">Drag</th>
+                      <th style="width: 60px; text-align: center">Choice</th>
+                      <th>Institute Name</th>
+                      <th>Branch</th>
+                      <th style="width: 140px">Type</th>
+                      <th style="width: 120px">Closing Rank</th>
+                      <th style="width: 70px; text-align: center">Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="prefListTbody"></tbody>
+                </table>
+              </div>
+            </div>
+            <div class="sugg-panel">
+              <div class="sugg-head">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right:8px; color:var(--gold)"><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 6a6 6 0 0 0-6 6c0 3.31 2.69 6 6 6s6-2.69 6-6a6 6 0 0 0-6-6Z"/></svg>
+                Suggestions
+              </div>
+              <div id="suggList"></div>
+            </div>
+          </div>
+
+          <div class="panel-card" style="margin-top:24px; padding:24px">
+            <div class="sugg-head" style="margin-bottom:16px; border-bottom:none">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right:8px; color:var(--brand)"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+              Search & Add Manually
+            </div>
+            <div class="fg" style="margin-bottom:20px; max-width:600px">
+              <div style="display:flex; gap:8px">
+                <input type="text" class="fg-input" id="manualSearchInputList" placeholder="Search by institute name or branch..." oninput="searchManualCollegesList()">
+                <button class="pb-btn pb-btn-primary" onclick="searchManualCollegesList()" style="padding:10px 24px">Search</button>
+              </div>
+            </div>
+            <div id="manualSearchResultsList" class="college-grid" style="display:grid; grid-template-columns:repeat(auto-fill, minmax(340px, 1fr)); gap:16px; max-height:400px; overflow-y:auto; padding-right:8px"></div>
+          </div>
+        </div> <!-- CLOSE side-list -->
+
+        <!-- TAB: Edit Aspirational -->
+        <div class="sidebar-content" id="side-aspirational">
+          <div class="panel-card">
+            <div class="panel-title" style="font-size:18px">Edit Aspirational Colleges</div>
+            <div class="panel-desc">We've added top-ranking national institutes as a safety net. You can manually search and add any other college below.</div>
+            
+            <!-- Manual Search -->
+            <div class="fg" style="margin-bottom:20px">
+              <label class="fg-label">Search Any College</label>
+              <div style="display:flex; gap:8px">
+                <input type="text" class="fg-input" id="manualSearchInput" placeholder="Enter institute name or branch..." oninput="searchManualColleges()">
+                <button class="pb-btn pb-btn-primary" onclick="searchManualColleges()" style="padding:10px 20px">Search</button>
+              </div>
+            </div>
+            
+            <div id="manualSearchResults" class="college-grid" style="margin-bottom:24px; max-height:240px; overflow-y:auto"></div>
+
+            <div id="aspGrid" class="college-grid" style="margin-bottom:24px"></div>
+
+            <div class="sugg-panel" style="margin-top:32px">
+              <div class="sugg-head">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right:8px; color:var(--gold)"><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 6a6 6 0 0 0-6 6c0 3.31 2.69 6 6 6s6-2.69 6-6a6 6 0 0 0-6-6Z"/></svg>
+                More Aspirational Suggestions
+              </div>
+              <div id="aspSuggestions" class="college-grid" style="display:grid; grid-template-columns:1fr; gap:12px"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Done Actions -->
+        <div class="pb-actions" style="margin-top:40px; justify-content: center; gap: 24px; flex-wrap: wrap">
+          <button class="pb-btn pb-btn-ghost" onclick="goStep(3)" style="padding: 16px 32px">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right:10px"><path d="m15 18-6-6 6-6"/></svg>
+            Edit College Selection
+          </button>
+          <button onclick="returnToDashboard()" class="pb-btn pb-btn-success" style="padding: 16px 32px">
+            Complete & Save List
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:10px"><path d="M20 6 9 17 4 12"/></svg>
+          </button>
+          <button class="pb-btn pb-btn-primary" onclick="exportPDF()" style="padding: 16px 32px; background: var(--ink)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right:10px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download PDF
+          </button>
+          <button class="pb-btn pb-btn-primary" onclick="exportExcel()" style="padding: 16px 32px; background: #16a34a">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right:10px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Excel
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- REPORT MODAL -->
+  <div class="pb-modal" id="reportModal">
+    <div class="pb-modal-card">
+      <div class="pb-modal-head">
+        <h3>Report to Admin</h3>
+        <button class="pb-modal-close" onclick="closeReportModal()">&times;</button>
+      </div>
+      <div class="pb-modal-body">
+        <p>Your edit limit has been reached. Please send a message to the admin to request an unlock or report an issue.</p>
+        <div class="fg">
+          <label class="fg-label">Message to Admin</label>
+          <textarea class="fg-input" id="reportMessage" style="min-height:120px; resize:vertical" placeholder="Describe why you need an unlock..."></textarea>
+        </div>
+      </div>
+      <div class="pb-modal-foot">
+        <button class="pb-btn pb-btn-ghost" onclick="closeReportModal()">Cancel</button>
+        <button class="pb-btn pb-btn-primary" id="submitReportBtn" onclick="submitEditRequest()">Send Request</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STUDENT DETAILS MODAL (Admin Only) -->
+  <div class="pb-modal" id="studentModal">
+    <div class="pb-modal-card" style="max-width: 560px">
+      <div class="pb-modal-head">
+        <h3 style="display:flex;align-items:center;gap:10px">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Student Details
+        </h3>
+        <button class="pb-modal-close" onclick="closeStudentModal()">&times;</button>
+      </div>
+      <div class="pb-modal-body">
+        <p style="color:var(--muted);font-size:13px;margin-bottom:20px;line-height:1.5">
+          Enter the student's details for whom you are creating this preference list.
+        </p>
+
+        <!-- Mode Toggle -->
+        <div style="display:flex;gap:10px;margin-bottom:24px">
+          <label id="studentModeExisting" style="flex:1;padding:12px;border:2px solid var(--brand);border-radius:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;font-size:13px;font-weight:700;background:var(--brand-soft);color:var(--brand);transition:0.2s">
+            <input type="radio" name="studentMode" value="existing" checked onchange="switchStudentMode('existing')" style="display:none">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            Select Existing
+          </label>
+          <label id="studentModeCustom" style="flex:1;padding:12px;border:2px solid var(--stroke);border-radius:14px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;font-size:13px;font-weight:700;background:transparent;color:var(--muted);transition:0.2s">
+            <input type="radio" name="studentMode" value="custom" onchange="switchStudentMode('custom')" style="display:none">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+            Custom Details
+          </label>
+        </div>
+
+        <!-- Existing User Search -->
+        <div id="studentExistingWrap">
+          <div class="fg" style="margin-bottom:16px">
+            <label class="fg-label">Search User by Name, Email or Phone</label>
+            <input type="text" class="fg-input" id="studentSearchInput" placeholder="Start typing to search..." oninput="searchExistingUsers()">
+          </div>
+          <div id="studentSearchResults" style="max-height:240px;overflow-y:auto;border-radius:16px"></div>
+          <div id="studentSelectedCard" style="display:none;margin-top:16px"></div>
+        </div>
+
+        <!-- Custom Details Form -->
+        <div id="studentCustomWrap" style="display:none">
+          <div class="fg" style="margin-bottom:16px">
+            <label class="fg-label">Student Name *</label>
+            <input type="text" class="fg-input" id="studentName" placeholder="Full name of the student">
+          </div>
+          <div class="fg" style="margin-bottom:16px">
+            <label class="fg-label">Email <span class="fg-optional">Optional</span></label>
+            <input type="email" class="fg-input" id="studentEmail" placeholder="student@example.com">
+          </div>
+          <div class="fg">
+            <label class="fg-label">Phone <span class="fg-optional">Optional</span></label>
+            <input type="tel" class="fg-input" id="studentPhone" placeholder="e.g. 9876543210">
+          </div>
+        </div>
+      </div>
+      <div class="pb-modal-foot">
+        <button class="pb-btn pb-btn-ghost" onclick="closeStudentModal()">Cancel</button>
+        <button class="pb-btn pb-btn-primary" id="submitStudentBtn" onclick="submitStudentInfo()">
+          Continue to Profile
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:6px"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEO Content Section: Crawlable keyword-rich content for search engine indexing -->
+  <article id="seo-content" style="max-width:900px;margin:60px auto 0;padding:40px 24px;border-top:1px solid #e5e7eb;color:#374151;font-size:14px;line-height:1.8">
+    <h2 style="font-size:22px;font-weight:800;color:#111827;margin-bottom:16px">JoSAA 2027 College Predictor — Which NIT, IIIT or GFTI Can I Get?</h2>
+    <p>The <strong>JoSAA College Predictor & Preference Builder</strong> by College Simplified helps you find which <strong>NIT, IIIT, or GFTI</strong> you can get admission to based on your <strong>JEE Main rank and percentile</strong>. Whether you scored 99 percentile, 95 percentile, 90 percentile, 85 percentile, or 80 percentile — our predictor matches your rank against real <strong>JoSAA closing rank cutoff data</strong> from all rounds to show you the best colleges.</p>
+    
+    <h3 style="font-size:17px;font-weight:700;color:#111827;margin:28px 0 12px">How Does the JoSAA Preference Builder Work?</h3>
+    <p>Enter your <strong>JEE Main rank, category (OPEN, OBC-NCL, SC, ST, EWS), gender pool,</strong> and <strong>home state</strong>. Our AI-powered engine instantly matches you with up to <strong>150 best-fit colleges</strong> — considering <strong>NIT Home State (HS) and Other State (OS) quotas</strong>, branch preferences, and round-wise closing rank trends. You can then drag, reorder, and export your preference list as <strong>PDF or Excel</strong> for official JoSAA choice filling.</p>
+
+    <h3 style="font-size:17px;font-weight:700;color:#111827;margin:28px 0 12px">Which College Can I Get With My JEE Percentile?</h3>
+    <!--seo:josaa-guide-->
+<p>Your options depend on your JEE Main rank, category, gender and home state. As a guide, these are the 2026 closing ranks for NIT Computer Science. Compare them with your own rank, which you can estimate from your <a href="/engineering/josaa_rank">percentile</a>.</p><div class="seo-tw"><table><caption>NIT Computer Science closing ranks, JoSAA 2026 (OPEN, Other State, gender-neutral)</caption><thead><tr><th scope="col">Institute</th><th scope="col">Round 1</th><th scope="col">Round 5</th></tr></thead><tbody>
+<tr><td>National Institute of Technology, Tiruchirappalli</td><td>1,317</td><td>1,373</td></tr>
+<tr><td>National Institute of Technology Karnataka, Surathkal</td><td>1,605</td><td>1,954</td></tr>
+<tr><td>National Institute of Technology, Warangal</td><td>2,238</td><td>2,581</td></tr>
+<tr><td>National Institute of Technology, Rourkela</td><td>3,606</td><td>4,266</td></tr>
+<tr><td>Motilal Nehru National Institute of Technology Allahabad</td><td>4,879</td><td>5,375</td></tr>
+<tr><td>National Institute of Technology Calicut</td><td>5,100</td><td>5,769</td></tr>
+<tr><td>Malaviya National Institute of Technology Jaipur</td><td>5,255</td><td>5,868</td></tr>
+<tr><td>Visvesvaraya National Institute of Technology, Nagpur</td><td>6,685</td><td>7,419</td></tr>
+<tr><td>National Institute of Technology Delhi</td><td>7,579</td><td>8,669</td></tr>
+<tr><td>National Institute of Technology, Kurukshetra</td><td>7,895</td><td>8,701</td></tr>
+<tr><td>Sardar Vallabhbhai National Institute of Technology, Surat</td><td>8,547</td><td>9,517</td></tr>
+<tr><td>National Institute of Technology, Jamshedpur</td><td>8,466</td><td>9,574</td></tr>
+<tr><td>Maulana Azad National Institute of Technology Bhopal</td><td>9,659</td><td>10,512</td></tr>
+<tr><td>National Institute of Technology Durgapur</td><td>10,642</td><td>12,281</td></tr>
+<tr><td>Dr. B R Ambedkar National Institute of Technology, Jalandhar</td><td>11,596</td><td>13,411</td></tr>
+<tr><td>National Institute of Technology Hamirpur</td><td>12,484</td><td>13,866</td></tr>
+<tr><td>National Institute of Technology, Silchar</td><td>12,260</td><td>13,993</td></tr>
+<tr><td>National Institute of Technology Raipur</td><td>14,698</td><td>16,439</td></tr>
+<tr><td>National Institute of Technology Goa</td><td>13,997</td><td>16,638</td></tr>
+<tr><td>National Institute of Technology Patna</td><td>15,178</td><td>17,282</td></tr>
+<tr><td>National Institute of Technology Puducherry</td><td>16,785</td><td>19,869</td></tr>
+<tr><td>National Institute of Technology, Uttarakhand</td><td>18,722</td><td>22,140</td></tr>
+<tr><td>National Institute of Technology, Andhra Pradesh</td><td>18,937</td><td>22,225</td></tr>
+<tr><td>National Institute of Technology Agartala</td><td>21,025</td><td>24,527</td></tr>
+<tr><td>National Institute of Technology, Srinagar</td><td>23,552</td><td>27,594</td></tr>
+<tr><td>National Institute of Technology Meghalaya</td><td>23,809</td><td>28,662</td></tr>
+<tr><td>National Institute of Technology Sikkim</td><td>26,500</td><td>31,060</td></tr>
+<tr><td>National Institute of Technology Arunachal Pradesh</td><td>29,057</td><td>31,966</td></tr>
+<tr><td>National Institute of Technology, Mizoram</td><td>35,052</td><td>41,038</td></tr>
+<tr><td>National Institute of Technology Nagaland</td><td>34,118</td><td>42,326</td></tr>
+<tr><td>National Institute of Technology, Manipur</td><td>31,407</td><td>43,239</td></tr>
+</tbody></table></div><p class="seo-src">Source: JoSAA 2026 closing ranks. Page updated 20 December 2026. <a href="/methodology">How we prepare the data</a>. Always confirm on the official portal before you decide.</p>
+<!--/seo:josaa-guide-->
+
+    <!--seo:josaa-nit-->
+<h3 style="font-size:17px;font-weight:700;color:#111827;margin:28px 0 12px">NITs in our JoSAA 2026 data (31)</h3><p style="font-size:12px;color:#4b5563;line-height:2">Dr. B R Ambedkar National Institute of Technology, Jalandhar · Malaviya National Institute of Technology Jaipur · Maulana Azad National Institute of Technology Bhopal · Motilal Nehru National Institute of Technology Allahabad · National Institute of Technology Agartala · National Institute of Technology Calicut · National Institute of Technology Delhi · National Institute of Technology Durgapur · National Institute of Technology Goa · National Institute of Technology Hamirpur · National Institute of Technology Karnataka, Surathkal · National Institute of Technology Meghalaya · National Institute of Technology Nagaland · National Institute of Technology Patna · National Institute of Technology Puducherry · National Institute of Technology Raipur · National Institute of Technology Sikkim · National Institute of Technology Arunachal Pradesh · National Institute of Technology, Jamshedpur · National Institute of Technology, Kurukshetra · National Institute of Technology, Manipur · National Institute of Technology, Mizoram · National Institute of Technology, Rourkela · National Institute of Technology, Silchar · National Institute of Technology, Srinagar · National Institute of Technology, Tiruchirappalli · National Institute of Technology, Uttarakhand · National Institute of Technology, Warangal · Sardar Vallabhbhai National Institute of Technology, Surat · Visvesvaraya National Institute of Technology, Nagpur · National Institute of Technology, Andhra Pradesh</p>
+<!--/seo:josaa-nit-->
+
+    <!--seo:josaa-iiit-->
+<h3 style="font-size:17px;font-weight:700;color:#111827;margin:28px 0 12px">IIITs in our JoSAA 2026 data (26)</h3><p style="font-size:12px;color:#4b5563;line-height:2">Atal Bihari Vajpayee Indian Institute of Information Technology &amp; Management Gwalior · Indian Institute of Information Technology (IIIT)Kota, Rajasthan · Indian Institute of Information Technology Guwahati · Indian Institute of Information Technology(IIIT) Kalyani, West Bengal · Indian Institute of Information Technology(IIIT) Kilohrad, Sonepat, Haryana · Indian Institute of Information Technology(IIIT) Una, Himachal Pradesh · Indian Institute of Information Technology (IIIT), Sri City, Chittoor · Indian Institute of Information Technology(IIIT), Vadodara, Gujrat · Indian Institute of Information Technology, Allahabad · Indian Institute of Information Technology, Design &amp; Manufacturing, Kancheepuram · Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design &amp; Manufacture Jabalpur · INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR · Indian Institute of Information Technology Tiruchirappalli · Indian Institute of Information Technology Lucknow · Indian Institute of Information Technology(IIIT) Dharwad · Indian Institute of Information Technology Design &amp; Manufacturing Kurnool, Andhra Pradesh · Indian Institute of Information Technology(IIIT) Kottayam · Indian Institute of Information Technology (IIIT) Ranchi · Indian Institute of Information Technology (IIIT) Nagpur · Indian Institute of Information Technology (IIIT) Pune · Indian Institute of Information Technology Bhagalpur · Indian Institute of Information Technology Bhopal · Indian Institute of Information Technology Surat · Indian Institute of Information Technology, Agartala · Indian institute of information technology, Raichur, Karnataka · Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD)</p>
+<!--/seo:josaa-iiit-->
+
+    <!--seo:josaa-gfti-->
+<h3 style="font-size:17px;font-weight:700;color:#111827;margin:28px 0 12px">GFTIs in our JoSAA 2026 data (56)</h3><p style="font-size:12px;color:#4b5563;line-height:2">Birla Institute of Technology, Mesra, Ranchi · Gurukula Kangri Vishwavidyalaya, Haridwar · Indian Institute of Carpet Technology, Bhadohi · Institute of Infrastructure, Technology, Research and Management-Ahmedabad · School of Studies of Engineering and Technology, Guru Ghasidas Vishwavidyalaya, Bilaspur · J.K. Institute of Applied Physics &amp; Technology, Department of Electronics &amp; Communication, University of Allahabad- Allahabad · National Institute of Electronics and Information Technology, Aurangabad (Maharashtra) · National Institute of Advanced Manufacturing Technology, Ranchi · Sant Longowal Institute of Engineering and Technology · Mizoram University, Aizawl · School of Engineering, Tezpur University, Napaam, Tezpur · School of Planning &amp; Architecture, Bhopal · School of Planning &amp; Architecture, New Delhi · School of Planning &amp; Architecture: Vijayawada · Shri Mata Vaishno Devi University, Katra, Jammu &amp; Kashmir · International Institute of Information Technology, Naya Raipur · University of Hyderabad · Punjab Engineering College, Chandigarh · Jawaharlal Nehru University, Delhi · International Institute of Information Technology, Bhubaneswar · Central institute of Technology Kokrajar, Assam · Puducherry Technological University, Puducherry · Ghani Khan Choudhary Institute of Engineering and Technology, Malda, West Bengal · Central University of Rajasthan, Rajasthan · National Institute of Food Technology Entrepreneurship and Management, Kundli · National Institute of Food Technology Entrepreneurship and Management, Thanjavur · North Eastern Regional Institute of Science and Technology, Nirjuli-791109 (Itanagar),Arunachal Pradesh · Indian Institute of Handloom Technology(IIHT), Varanasi · Chhattisgarh Swami Vivekanada Technical University, Bhilai (CSVTU Bhilai) · Institute of Chemical Technology, Mumbai: Indian Oil Odisha Campus, Bhubaneswar · North-Eastern Hill University, Shillong · Central University of Jammu · Institute of Engineering and Technology, Dr. H. S. Gour University. Sagar (A Central University) · Central University of Haryana · Birla Institute of Technology, Deoghar Off-Campus · Birla Institute of Technology, Patna Off-Campus · Indian Institute of Handloom Technology, Salem · Gati Shakti Vishwavidyalaya, Vadodara · CU Jharkhand · National Institute of Electronics and Information Technology, Ropar (Punjab) · National Institute of Electronics and Information Technology, Patna (Bihar) · National Institute of Electronics and Information Technology, Ajmer (Rajasthan) · National Institute of Electronics and Information Technology, Gorakhpur (UP) · Rajiv Gandhi National Aviation University, Fursatganj, Amethi (UP) · Islamic University of Science and Technology Kashmir · Shri G. S. Institute of Technology and Science Indore · National Institute of Technical Teachers Training and Research Bhopal · Central University of Karnataka · National Institute of Electronics and Information Technology, Agartala · National Institute of Electronics and Information Technology, Aizawl · National Institute of Electronics and Information Technology, Imphal · National Institute of Electronics and Information Technology, Calicut · National Institute of Electronics and Information Technology, Kohima · National Institute of Electronics and Information Technology, Srinagar · Central University of Punjab, Bathinda · Indian Institute of Engineering Science and Technology, Shibpur</p>
+<!--/seo:josaa-gfti-->
+
+    <h3 style="font-size:17px;font-weight:700;color:#111827;margin:28px 0 12px">Frequently Asked Questions About JoSAA Counselling</h3>
+    
+    <details style="margin:12px 0;border:1px solid #e5e7eb;border-radius:12px;padding:0">
+      <summary style="padding:14px 18px;cursor:pointer;font-weight:700;font-size:14px;color:#111827">How to fill JoSAA choice filling preferences 2027?</summary>
+      <p style="padding:0 18px 14px;margin:0;font-size:13px;color:#4b5563">For JoSAA 2027 choice filling: 1) Enter your JEE rank, category, gender and home state. 2) Select preferred branches (CSE, ECE, Mechanical etc). 3) Use our predictor to find matching colleges. 4) Order them with dream colleges first, safe colleges later. 5) Fill at least 50-80+ choices. 6) Export your list as PDF/Excel.</p>
+    </details>
+    <details style="margin:12px 0;border:1px solid #e5e7eb;border-radius:12px;padding:0">
+      <summary style="padding:14px 18px;cursor:pointer;font-weight:700;font-size:14px;color:#111827">What is the difference between Float, Slide and Freeze in JoSAA?</summary>
+      <p style="padding:0 18px 14px;margin:0;font-size:13px;color:#4b5563">Freeze means you accept your current seat and exit counselling permanently. Float means you accept your current seat but want to be upgraded to any higher-preference choice in subsequent rounds. Slide means you accept your current seat but are open to upgrade only within the same institute (different branch).</p>
+    </details>
+    <details style="margin:12px 0;border:1px solid #e5e7eb;border-radius:12px;padding:0">
+      <summary style="padding:14px 18px;cursor:pointer;font-weight:700;font-size:14px;color:#111827">What is NIT Home State (HS) and Other State (OS) quota?</summary>
+      <p style="padding:0 18px 14px;margin:0;font-size:13px;color:#4b5563">NITs reserve 50% seats for Home State (HS) candidates and 50% for Other State (OS) candidates. If you are from the same state as the NIT, you get HS quota with lower cutoffs. IIITs and GFTIs typically use All India (AI) or OS quota only.</p>
+    </details>
+    <details style="margin:12px 0;border:1px solid #e5e7eb;border-radius:12px;padding:0">
+      <summary style="padding:14px 18px;cursor:pointer;font-weight:700;font-size:14px;color:#111827">How many choices should I fill in JoSAA counselling?</summary>
+      <p style="padding:0 18px 14px;margin:0;font-size:13px;color:#4b5563">Fill at least 50 to 80+ choices. There is no penalty for adding more choices. A larger, diverse list maximizes your chances. Include a mix of dream, realistic, and safe colleges across different branches and institutes.</p>
+    </details>
+    <details style="margin:12px 0;border:1px solid #e5e7eb;border-radius:12px;padding:0">
+      <summary style="padding:14px 18px;cursor:pointer;font-weight:700;font-size:14px;color:#111827">Should I choose branch or college first in JoSAA?</summary>
+      <p style="padding:0 18px 14px;margin:0;font-size:13px;color:#4b5563">For tech/IT careers, a strong branch like CSE at a top NIT may be more valuable than a less-preferred branch at a newer IIT. For research/core engineering, the institute's reputation and facilities matter more. Our builder lets you sort by both.</p>
+    </details>
+    <details style="margin:12px 0;border:1px solid #e5e7eb;border-radius:12px;padding:0">
+      <summary style="padding:14px 18px;cursor:pointer;font-weight:700;font-size:14px;color:#111827">What is CSAB counselling and how is it different from JoSAA?</summary>
+      <p style="padding:0 18px 14px;margin:0;font-size:13px;color:#4b5563">CSAB (Central Seat Allocation Board) conducts special rounds after JoSAA to fill remaining vacant seats in NITs, IIITs, and GFTIs. If you didn't get a seat in JoSAA or want an upgrade, register for CSAB special rounds. Registration is separate.</p>
+    </details>
+
+    <p style="margin-top:24px;font-size:12px;color:#9ca3af;text-align:center">JoSAA College Predictor & Preference Builder — by <strong>College Simplified</strong> (Concept Simplified). Data based on official JoSAA cutoff records.</p>
+  </article>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+  <script src="/firebase_config.js"></script>
+  <script src="/shared_auth.js"></script>
+  <script src="/josaa-preference-builder.js"></script>
+</body>
+</html>

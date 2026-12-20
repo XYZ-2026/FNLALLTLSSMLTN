@@ -44,7 +44,7 @@
     .ob-body { padding: 28px 32px 24px; }
     .ob-step-label { font-size: .82rem; color: var(--muted); font-weight: 600; }
     .ob-step-label b { color: var(--ink); font-weight: 700; }
-    .ob-progress { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0 26px; }
+    .ob-progress { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 10px 0 26px; }
     .ob-progress span { height: 6px; border-radius: 6px; background: #f1f1f1; position: relative; overflow: hidden; }
     .ob-progress span::after { content: ''; position: absolute; inset: 0; background: var(--brand); transform: scaleX(0); transform-origin: left; transition: transform .35s ease; }
     .ob-progress span.on::after { transform: scaleX(1); }
@@ -135,12 +135,20 @@
   <main class="ob-wrap">
     <div class="ob-card">
       <div class="ob-body">
-        <p class="ob-step-label" id="stepLabel" aria-live="polite">Step <b>1</b> of 3 · About you</p>
-        <div class="ob-progress" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
+        <p class="ob-step-label" id="stepLabel" aria-live="polite">Step <b>1</b> of 4 · Your stream</p>
+        <div class="ob-progress" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div>
 
         <!-- STEP 1 -->
-        <section class="ob-pane active" id="pane1" aria-labelledby="h1a">
-          <h1 id="h1a">First, a little <span>about you</span></h1>
+        <section class="ob-pane active" id="pane1" aria-labelledby="h1s">
+          <h1 id="h1s">Engineering or <span>commerce?</span></h1>
+          <p class="ob-sub">We'll show you the exams, colleges and dates for the one you pick. You can switch later from the menu.</p>
+          <div class="opts" id="streamList"></div>
+          <p class="err" id="err1" role="alert"></p>
+        </section>
+
+        <!-- STEP 2 -->
+        <section class="ob-pane" id="pane2" aria-labelledby="h1a">
+          <h1 id="h1a">Now, a little <span>about you</span></h1>
           <p class="ob-sub">Four quick details, so we know who we're helping.</p>
           <div class="field">
             <label class="f" for="obName">Your name</label>
@@ -165,23 +173,23 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
             <span>We use your WhatsApp number only to send you admission updates and to help with your counselling. Only the College Simplified team can see it, and we don't share it. See our <a href="/privacy" target="_blank">Privacy Policy</a>.</span>
           </div>
-          <p class="err" id="err1" role="alert"></p>
-        </section>
-
-        <!-- STEP 2 -->
-        <section class="ob-pane" id="pane2" aria-labelledby="h1b">
-          <h1 id="h1b">Which admissions are <span>you aiming for?</span></h1>
-          <p class="ob-sub">Pick one or more. Not sure yet? Pick everything that could fit.</p>
-          <div class="opts" id="trackList"></div>
           <p class="err" id="err2" role="alert"></p>
         </section>
 
         <!-- STEP 3 -->
-        <section class="ob-pane" id="pane3" aria-labelledby="h1c">
+        <section class="ob-pane" id="pane3" aria-labelledby="h1b">
+          <h1 id="h1b">Which admissions are <span>you aiming for?</span></h1>
+          <p class="ob-sub">Pick one or more. Not sure yet? Pick everything that could fit.</p>
+          <div class="opts" id="trackList"></div>
+          <p class="err" id="err3" role="alert"></p>
+        </section>
+
+        <!-- STEP 4 -->
+        <section class="ob-pane" id="pane4" aria-labelledby="h1c">
           <h1 id="h1c">Any entrance exams <span>on your list?</span></h1>
           <p class="ob-sub">Pick the ones you might take. None yet is fine too; you can add them later.</p>
           <div class="ex-scroll" id="examList"><p class="ob-sub">Loading exams…</p></div>
-          <p class="err" id="err3" role="alert"></p>
+          <p class="err" id="err4" role="alert"></p>
         </section>
       </div>
 
@@ -201,14 +209,19 @@
   <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
-  <script src="firebase_config.js?v=2"></script>
-  <script src="shared_auth.js?v=2"></script>
+  <script src="firebase_config.js?v=3"></script>
+  <script src="shared_auth.js?v=3"></script>
   <script>
     'use strict';
     (function () {
       var params = new URLSearchParams(window.location.search);
       var rawBack = params.get('redirect') || '';
       var BACK = /^\/(?![\/\\])/.test(rawBack) && !/^\/onboarding/.test(rawBack) ? rawBack : '/';
+      // the page they came from, unless it is for the other stream or just the common home page
+      function destination(stream) {
+        var of = csStreamOfPath(BACK.split(/[?#]/)[0]);
+        return BACK === '/' || (of && of !== stream) ? CS_STREAMS[stream].home : BACK;
+      }
 
       var session = getSession();
       if (!session || !session.id) {
@@ -217,7 +230,26 @@
       }
       initAuth({ requireLogin: false });
 
-      var TRACKS = [
+      var STREAMS = [
+        { id: 'engineering', name: 'Engineering', desc: 'B.E. and B.Tech: JEE, MHT-CET, JoSAA, COMEDK and Direct Second Year.',
+          icon: '<path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>' },
+        { id: 'commerce', name: 'Commerce', desc: 'BBA, BMS, B.Com, IPM and law, plus CA, CS, CMA and CFA.',
+          icon: '<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/>' }
+      ];
+      // commerce ids are the stream slugs of /commerce/streams, which /api/commerce-exams uses too
+      var COMMERCE_TRACKS = [
+        { id: 'commerce', name: 'BBA, BMS, B.Com and IPM', desc: 'Commerce, management and finance degrees.',
+          icon: '<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/>' },
+        { id: 'professional', name: 'CA, CS, CMA, CFA or ACCA', desc: 'Professional courses, alongside or after a degree.',
+          icon: '<circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/>' },
+        { id: 'law', name: 'Law', desc: 'Integrated BBA LL.B. and BA LL.B. degrees.',
+          icon: '<path d="M12 3v18M5 8l7-3 7 3M3 14l2-6 2 6a2.5 2.5 0 0 1-4 0zM17 14l2-6 2 6a2.5 2.5 0 0 1-4 0zM8 21h8"/>' },
+        { id: 'arts', name: 'Media, arts and psychology', desc: 'BMM, mass communication and humanities degrees.',
+          icon: '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>' },
+        { id: 'extra', name: 'Design and more', desc: 'Design, architecture, vocational and actuarial courses.',
+          icon: '<circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z"/>' }
+      ];
+      var ENGINEERING_TRACKS = [
         { id: 'mhtcet', name: 'Maharashtra CAP (MHT-CET)', desc: 'Government, aided and private engineering colleges in Maharashtra.',
           icon: '<path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>' },
         { id: 'josaa', name: 'IITs, NITs and IIITs (JoSAA / CSAB)', desc: 'All-India seats through JEE Main and JEE Advanced.',
@@ -240,10 +272,20 @@
         { slug: 'viteee', name: 'VITEEE', acceptedBy: 'VIT campuses', tracks: ['private'] }
       ];
       var TICK = '<span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>';
-      var LABELS = ['About you', 'Admissions', 'Exams'];
+      var FALLBACK_COMMERCE_EXAMS = [
+        { slug: 'cuet-ug', name: 'CUET UG', acceptedBy: 'Delhi University and other central universities', tracks: ['commerce', 'arts'] },
+        { slug: 'ipmat-indore', name: 'IPMAT Indore', acceptedBy: 'IIM Indore', tracks: ['commerce'] },
+        { slug: 'npat', name: 'NPAT', acceptedBy: 'NMIMS', tracks: ['commerce', 'arts'] },
+        { slug: 'mah-bba-bms-cet', name: 'MAH BBA/BMS CET', acceptedBy: 'Colleges in Maharashtra', tracks: ['commerce'] },
+        { slug: 'xet', name: 'XET', acceptedBy: 'St. Xavier’s College, Mumbai', tracks: ['commerce', 'arts'] }
+      ];
+      var LABELS = ['Your stream', 'About you', 'Admissions', 'Exams'];
+      var LAST = LABELS.length;
 
-      var state = { step: 1, tracks: [], exams: [] };
-      var examsData = null;
+      // Start on the stream they were browsing; they confirm or change it in step 1
+      var state = { step: 1, stream: csUserStream(session) || csStreamOfPath(BACK.split(/[?#]/)[0]) || csLastStream(), tracks: [], exams: [] };
+      var examsData = {}; // by stream
+      function tracks() { return state.stream === 'commerce' ? COMMERCE_TRACKS : ENGINEERING_TRACKS; }
       var $ = function (id) { return document.getElementById(id); };
 
       /* ── Prefill ── */
@@ -258,8 +300,11 @@
           if (!$('obSchool').value && u.school) $('obSchool').value = u.school;
           if (!$('obCity').value && u.city) $('obCity').value = u.city;
           if (!$('obPhone').value && (u.whatsapp || u.phone)) { $('obPhone').value = formatLocal(u.whatsapp || u.phone); updatePhoneHint(); }
-          if (Array.isArray(u.targets) && !state.tracks.length) { state.tracks = u.targets.slice(); renderTracks(); }
-          if (Array.isArray(u.exams) && !state.exams.length) { state.exams = u.exams.slice(); if (state.step === 3) renderExams(); }
+          if (state.step > 1 || !csUserStream(u)) return; // saved picks belong to the saved stream
+          state.stream = csUserStream(u); renderStreams();
+          if (Array.isArray(u.targets) && !state.tracks.length) state.tracks = u.targets.slice();
+          if (Array.isArray(u.exams) && !state.exams.length) state.exams = u.exams.slice();
+          renderTracks();
         }).catch(function () {});
       }
 
@@ -283,40 +328,55 @@
       $('obPhone').addEventListener('input', updatePhoneHint);
       $('obPhone').addEventListener('blur', function () { if (validPhone(this.value)) this.value = formatLocal(this.value); });
 
-      /* ── Step 2 ── */
+      /* ── Options ── */
       function optHtml(id, title, sub, icon, on, attr) {
         return '<button type="button" class="opt" data-' + attr + '="' + escAuth(id) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
           (icon ? '<span class="opt-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + icon + '</svg></span>' : '') +
           '<span class="opt-t"><b>' + escAuth(title) + '</b>' + (sub ? '<span>' + escAuth(sub) + '</span>' : '') + '</span>' + TICK + '</button>';
       }
+      function renderStreams() {
+        $('streamList').innerHTML = STREAMS.map(function (t) { return optHtml(t.id, t.name, t.desc, t.icon, state.stream === t.id, 'stream'); }).join('');
+      }
+      $('streamList').addEventListener('click', function (e) {
+        var b = e.target.closest('[data-stream]'); if (!b) return;
+        var pick = b.getAttribute('data-stream');
+        if (pick !== state.stream) { state.stream = pick; state.tracks = []; state.exams = []; state.showAll = false; renderTracks(); }
+        $('streamList').querySelectorAll('[data-stream]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        $('err1').textContent = '';
+        loadExams(); // warm up while they fill the next steps
+      });
+      renderStreams();
+
       function renderTracks() {
-        $('trackList').innerHTML = TRACKS.map(function (t) { return optHtml(t.id, t.name, t.desc, t.icon, state.tracks.indexOf(t.id) > -1, 'track'); }).join('');
+        $('trackList').innerHTML = tracks().map(function (t) { return optHtml(t.id, t.name, t.desc, t.icon, state.tracks.indexOf(t.id) > -1, 'track'); }).join('');
       }
       function toggle(arr, v) { var i = arr.indexOf(v); if (i > -1) arr.splice(i, 1); else arr.push(v); }
       $('trackList').addEventListener('click', function (e) {
         var b = e.target.closest('[data-track]'); if (!b) return;
         toggle(state.tracks, b.getAttribute('data-track'));
         b.setAttribute('aria-pressed', state.tracks.indexOf(b.getAttribute('data-track')) > -1 ? 'true' : 'false');
-        $('err2').textContent = '';
+        $('err3').textContent = '';
       });
       renderTracks();
 
-      /* ── Step 3 ── */
+      /* ── Exams ── */
       function loadExams() {
-        if (examsData) return Promise.resolve(examsData);
-        return fetch('/api/exams', { headers: { Accept: 'application/json' } })
+        var st = state.stream || 'engineering', fallback = st === 'commerce' ? FALLBACK_COMMERCE_EXAMS : FALLBACK_EXAMS;
+        if (examsData[st]) return Promise.resolve(examsData[st]);
+        return fetch(st === 'commerce' ? '/api/commerce-exams' : '/api/exams', { headers: { Accept: 'application/json' } })
           .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-          .then(function (j) { examsData = (j && j.exams && j.exams.length) ? j.exams : FALLBACK_EXAMS; return examsData; })
-          .catch(function () { examsData = FALLBACK_EXAMS; return examsData; });
+          .then(function (j) { return (examsData[st] = (j && j.exams && j.exams.length) ? j.exams : fallback); })
+          .catch(function () { return (examsData[st] = fallback); });
       }
       function renderExams() {
         // Postgraduate-only exams (GATE, JAM...) are not for this journey
-        var list = (examsData || []).filter(function (x) { return x.level !== 'PG'; });
+        var list = (examsData[state.stream] || []).filter(function (x) { return x.level !== 'PG'; });
         var fits = list.filter(function (x) { return (x.tracks || []).some(function (t) { return state.tracks.indexOf(t) > -1; }); });
         var more = list.filter(function (x) { return fits.indexOf(x) < 0; });
         var card = function (x) { return optHtml(x.slug, x.name, x.acceptedBy ? 'Accepted by ' + x.acceptedBy : '', '', state.exams.indexOf(x.slug) > -1, 'exam'); };
         var html = '';
         if (state.tracks.length === 1 && state.tracks[0] === 'dse') html += '<p class="ex-note">Direct Second Year admission is on your Diploma marks, so you don’t need an entrance test for it. Add any exam below if you plan to take one anyway.</p>';
+        if (state.tracks.length === 1 && state.tracks[0] === 'professional') html += '<p class="ex-note">CA, CS, CMA, CFA and ACCA have their own registration and exams, so you don’t need a college entrance test for them. Add any exam below if you also plan to apply for a degree.</p>';
         if (fits.length) html += '<p class="ex-group">Fits your choices</p><div class="ex-grid">' + fits.map(card).join('') + '</div>';
         // keep the list short: the first few, plus anything already picked, until they ask for the rest
         var LIMIT = 8, extra = state.showAll ? [] : more.filter(function (x, i) { return i >= LIMIT && state.exams.indexOf(x.slug) < 0; });
@@ -333,34 +393,34 @@
         b.setAttribute('aria-pressed', state.exams.indexOf(b.getAttribute('data-exam')) > -1 ? 'true' : 'false');
         updateNextLabel();
       });
-      loadExams(); // warm up while they fill step 1
+      if (state.stream) loadExams(); // warm up while they fill the first steps
 
       /* ── Navigation ── */
       function updateNextLabel() {
-        $('nextTxt').textContent = state.step < 3 ? 'Next' : (state.exams.length ? 'Finish' : 'Skip and finish');
+        $('nextTxt').textContent = state.step < LAST ? 'Next' : (state.exams.length ? 'Finish' : 'Skip and finish');
       }
       function go(step) {
         state.step = step;
-        [1, 2, 3].forEach(function (n) { $('pane' + n).classList.toggle('active', n === step); });
+        [1, 2, 3, 4].forEach(function (n) { $('pane' + n).classList.toggle('active', n === step); });
         document.querySelectorAll('.ob-progress span').forEach(function (s, i) { s.classList.toggle('on', i < step); });
-        $('stepLabel').innerHTML = 'Step <b>' + step + '</b> of 3 · ' + LABELS[step - 1];
+        $('stepLabel').innerHTML = 'Step <b>' + step + '</b> of ' + LAST + ' · ' + LABELS[step - 1];
         $('backBtn').hidden = step === 1;
         $('footMeta').hidden = step !== 1;
         updateNextLabel();
-        if (step === 3) loadExams().then(renderExams);
+        if (step === LAST) loadExams().then(renderExams);
         var h = $('pane' + step).querySelector('h1');
         if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
 
-      function check1() {
+      function checkAbout() {
         var name = $('obName').value.trim(), phone = $('obPhone').value, city = $('obCity').value.trim();
         ['obName', 'obPhone', 'obCity'].forEach(function (id) { $(id).removeAttribute('aria-invalid'); });
-        var bad = function (id, msg) { $(id).setAttribute('aria-invalid', 'true'); $(id).focus(); $('err1').textContent = msg; return false; };
+        var bad = function (id, msg) { $(id).setAttribute('aria-invalid', 'true'); $(id).focus(); $('err2').textContent = msg; return false; };
         if (name.length < 2) return bad('obName', 'Please enter your name.');
         if (!validPhone(phone)) return bad('obPhone', 'Please enter a 10-digit Indian mobile number.');
         if (!city) return bad('obCity', 'Please enter your home town.');
-        $('err1').textContent = '';
+        $('err2').textContent = '';
         return true;
       }
 
@@ -374,6 +434,7 @@
           whatsapp: '+91' + d,
           school: $('obSchool').value.trim(),
           city: $('obCity').value.trim(),
+          stream: state.stream,
           targets: state.tracks.slice(),
           exams: state.exams.slice(),
           onboardedAt: new Date().toISOString()
@@ -381,25 +442,29 @@
         var res = await authApi('updateUser', Object.assign({ id: session.id }, profile));
         if (!res || !res.ok) {
           btn.disabled = false; updateNextLabel();
-          $('err3').textContent = (res && res.error) || 'Could not save. Please check your connection and try again.';
+          $('err4').textContent = (res && res.error) || 'Could not save. Please check your connection and try again.';
           return;
         }
         var s = getSession() || session;
         Object.keys(profile).forEach(function (k) { s[k] = profile[k]; });
         setSession(s);
-        try { if (typeof logUserPortalActivity === 'function') logUserPortalActivity('onboarding_complete', 'targets=' + profile.targets.join(',') + '; exams=' + profile.exams.join(',')); } catch (e) {}
-        window.location.href = BACK;
+        try { if (typeof logUserPortalActivity === 'function') logUserPortalActivity('onboarding_complete', 'stream=' + profile.stream + '; targets=' + profile.targets.join(',') + '; exams=' + profile.exams.join(',')); } catch (e) {}
+        window.location.href = destination(profile.stream);
       }
 
       $('nextBtn').addEventListener('click', function () {
-        if (state.step === 1) { if (check1()) go(2); }
-        else if (state.step === 2) {
-          if (!state.tracks.length) { $('err2').textContent = 'Pick at least one, or everything that could fit.'; return; }
-          go(3);
+        if (state.step === 1) {
+          if (!state.stream) { $('err1').textContent = 'Pick engineering or commerce to continue.'; return; }
+          go(2);
+        }
+        else if (state.step === 2) { if (checkAbout()) go(3); }
+        else if (state.step === 3) {
+          if (!state.tracks.length) { $('err3').textContent = 'Pick at least one, or everything that could fit.'; return; }
+          go(4);
         } else finish();
       });
       $('backBtn').addEventListener('click', function () { if (state.step > 1) go(state.step - 1); });
-      document.getElementById('pane1').addEventListener('keydown', function (e) {
+      document.getElementById('pane2').addEventListener('keydown', function (e) {
         if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); $('nextBtn').click(); }
       });
     })();

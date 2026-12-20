@@ -478,9 +478,9 @@ async function loadData() {
     
     // Fetch data.json, college-data.json, and jee_data.json concurrently
     const [res1, res2, res3] = await Promise.all([
-      fetch('CUTOFFS 2026/mhtcet_round1.json'),
-      fetch('college-data.json'),
-      fetch('jee_data.json')
+      fetch('/CUTOFFS 2026/mhtcet_round1.json'),
+      fetch('/college-data.json'),
+      fetch('/jee_data.json')
     ]);
     const j1 = await res1.json();
     const j2 = await res2.json();

@@ -6,7 +6,7 @@ import { getData } from './data.mjs';
 import { homePage, examsHub, examPage, prepPage, calendarPage, collegesHub, collegePage, streamsHub, streamPage, formsPage, notFoundPage } from './pages.mjs';
 import { proHub, proPage } from './professional.mjs';
 
-export const config = { path: ['/commerce', '/commerce/*'] };
+export const config = { path: ['/commerce', '/commerce/*', '/api/commerce-exams'] };
 
 function route(p, d) {
   if (p === '/commerce') return homePage(d);
@@ -30,6 +30,18 @@ function route(p, d) {
   return null;
 }
 
+// Entrance exams as JSON for the sign-up journey (onboarding.html); same shape as /api/exams.
+// tracks are the stream slugs (commerce, law, arts, extra, science) whose programmes use the exam.
+function examsJson(d) {
+  return JSON.stringify({
+    exams: d.exams.map((e) => ({
+      slug: e.slug, name: e.name, fullName: e.fullName,
+      acceptedBy: e.colleges.slice(0, 3).map((x) => (x.college && x.college.short) || x.name).join(', ') + (e.colleges.length > 3 ? ` and ${e.colleges.length - 3} more` : ''),
+      tracks: d.streams.filter((s) => s.examList.some((x) => x.name === e.name)).map((s) => s.slug),
+    })),
+  });
+}
+
 export default async function handler(req) {
   if (req.method !== 'GET' && req.method !== 'HEAD') return new Response('Method not allowed', { status: 405, headers: { Allow: 'GET, HEAD' } });
   const url = new URL(req.url);
@@ -43,6 +55,8 @@ export default async function handler(req) {
     return new Response('Commerce data is unavailable right now. Please try again shortly.', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Retry-After': '60' } });
   }
   const headers = { 'Cache-Control': 'public, max-age=0, must-revalidate', 'Netlify-CDN-Cache-Control': 'public, s-maxage=300, stale-while-revalidate=3600', 'X-Content-Type-Options': 'nosniff', 'Content-Type': 'text/html; charset=utf-8' };
+
+  if (p === '/api/commerce-exams') return new Response(req.method === 'HEAD' ? null : examsJson(d), { headers: { ...headers, 'Content-Type': 'application/json; charset=utf-8' } });
 
   let html, status = 200;
   try {
